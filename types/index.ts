@@ -9,14 +9,12 @@ export interface AITool {
   pricing: 'free' | 'freemium' | 'paid' | 'free-trial';
   features: string[];
   imageUrl?: string;
-  rating?: number;
   featured?: boolean;
   dateAdded: string;
   lastUpdated: string;
 }
 
 export type Category =
-  | 'text-generation'
   | 'image-generation'
   | 'video-generation'
   | 'audio-generation'

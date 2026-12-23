@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import SearchBar from './SearchBar';
+import AdSlot from './AdSlot';
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -31,7 +32,7 @@ export default function Header() {
               href="/trending"
               className="text-gray-600 hover:text-gray-900 font-medium"
             >
-              Trending
+              Featured
             </Link>
             <Link
               href="/new"
@@ -49,6 +50,7 @@ export default function Header() {
           {/* Mobile menu button */}
           <button
             className="md:hidden p-2 rounded-lg hover:bg-gray-100"
+            aria-label="Toggle menu"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
             <svg
@@ -94,7 +96,7 @@ export default function Header() {
               href="/trending"
               className="block py-2 text-gray-600 hover:text-gray-900"
             >
-              Trending
+              Featured
             </Link>
             <Link
               href="/new"
@@ -106,19 +108,8 @@ export default function Header() {
         )}
       </div>
 
-      {/* AdSense Ad - Header Banner */}
-      <div className="bg-gray-50 py-2">
-        <div className="max-w-7xl mx-auto px-4 text-center">
-          <ins
-            className="adsbygoogle"
-            style={{ display: 'block' }}
-            data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
-            data-ad-slot="1234567890"
-            data-ad-format="horizontal"
-            data-full-width-responsive="true"
-          />
-        </div>
-      </div>
+      {/* AdSense banner (renders only when NEXT_PUBLIC_ADSENSE_CLIENT is configured) */}
+      <AdSlot format="horizontal" wrapperClassName="bg-gray-50 py-2 border-t border-gray-100" />
     </header>
   );
 }

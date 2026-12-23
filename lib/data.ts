@@ -22,17 +22,9 @@ export function getFeaturedTools(): AITool[] {
 }
 
 export function getLatestTools(limit: number = 10): AITool[] {
-  const tools = getAllTools();
+  const tools = [...getAllTools()];
   return tools
     .sort((a, b) => new Date(b.dateAdded).getTime() - new Date(a.dateAdded).getTime())
-    .slice(0, limit);
-}
-
-export function getTopRatedTools(limit: number = 10): AITool[] {
-  const tools = getAllTools();
-  return tools
-    .filter((tool) => tool.rating)
-    .sort((a, b) => (b.rating || 0) - (a.rating || 0))
     .slice(0, limit);
 }
 
@@ -75,9 +67,19 @@ export function getToolsByTag(tag: string): AITool[] {
   return tools.filter((tool) => tool.tags.includes(tag));
 }
 
+function sharedTagCount(a: AITool, b: AITool): number {
+  return a.tags.filter((tag) => b.tags.includes(tag)).length;
+}
+
 export function getRelatedTools(tool: AITool, limit: number = 4): AITool[] {
-  const allTools = getAllTools();
-  return allTools
-    .filter((t) => t.id !== tool.id && t.category === tool.category)
-    .slice(0, limit);
+  return getAllTools()
+    .filter((t) => t.id !== tool.id)
+    .map((t) => ({
+      tool: t,
+      score: sharedTagCount(tool, t) * 2 + (t.category === tool.category ? 1 : 0),
+    }))
+    .filter((item) => item.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map((item) => item.tool);
 }

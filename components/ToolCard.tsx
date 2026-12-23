@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { AITool } from '@/types';
+import { withBase } from '@/lib/site';
 
 interface ToolCardProps {
   tool: AITool;
@@ -28,7 +29,7 @@ export default function ToolCard({ tool }: ToolCardProps) {
         {tool.imageUrl && (
           <div className="relative h-48 w-full bg-gray-100">
             <Image
-              src={tool.imageUrl}
+              src={withBase(tool.imageUrl)}
               alt={tool.name}
               fill
               className="object-cover"
@@ -49,18 +50,12 @@ export default function ToolCard({ tool }: ToolCardProps) {
             <h3 className="text-lg font-semibold text-gray-900 line-clamp-1">
               {tool.name}
             </h3>
-            {tool.rating && (
-              <div className="flex items-center space-x-1 text-sm">
-                <span className="text-yellow-500">★</span>
-                <span className="text-gray-600">{tool.rating}</span>
-              </div>
-            )}
           </div>
 
           {/* Category */}
           <div className="mb-2">
             <span className="text-xs text-gray-500 uppercase tracking-wide">
-              {tool.category.replace('-', ' ')}
+              {tool.category.replace(/-/g, ' ')}
             </span>
           </div>
 

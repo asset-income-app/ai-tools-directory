@@ -1,12 +1,5 @@
 [
   {
-    "id": "text-generation",
-    "name": "Text Generation",
-    "description": "AI-powered tools for generating articles, stories, and written content",
-    "icon": "📝",
-    "slug": "text-generation"
-  },
-  {
     "id": "image-generation",
     "name": "Image Generation",
     "description": "Create stunning images, artwork, and visual content with AI",

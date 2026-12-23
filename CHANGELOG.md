@@ -1,109 +1,41 @@
-# AI Tools Directory - Change Log
+# Changelog
 
-## Version 1.0.0 (2024-03-28)
+## 2026-12-23 — Launch-ready overhaul
 
-### Added
-- Initial project setup with Next.js 14, TypeScript, and Tailwind CSS
-- Complete directory structure with 200 AI tools
-- 15 categories: text-generation, image-generation, video-generation, audio-generation, code-assistant, writing-assistant, design-tools, chatbots, research-tools, productivity, marketing, education, data-analysis, automation, other
+### Data cleanup
+- Removed 5 duplicate/misleading listings (synthesia-translate, synthesia-labs, invideo-ai, resemble-clone, elevenlabs-dubbing) → **121 tools**
+- Removed the empty `text-generation` category → **14 categories**
+- Removed fabricated `rating` field from all tools (no fake review scores)
+- Curated `featured` down from 48 to 16 editor-picked tools
+- Fixed Cursor URL; all tool images now self-hosted at `/images/tools/<id>.jpg`
 
-### Features
-- **Home Page**
-  - Hero section with search functionality
-  - Featured AI tools section (10 tools)
-  - Categories navigation grid
-  - Latest tools section (8 tools)
-  - Statistics section (500+ tools, 15+ categories, 10K+ visitors)
+### Visuals & assets
+- Generated 121 branded cover cards (800x450 JPEG) with per-category color gradients and initials — replaces unreliable third-party hotlinked images
+- Added `public/og-image.png` (1200x630) and `app/icon.svg` favicon
+- Removed unused `public/schema.json`
 
-- **Category Pages** (`/category/[slug]`)
-  - Dynamic routing for all 15 categories
-  - Tool count display
-  - Grid layout for tools
-  - Category icons and descriptions
+### Pages & content
+- Home: real stats (121 tools / 14 categories / tag count), 8 featured tools, CTAs
+- Tool pages: metadata + canonical, Open Graph image, 4 auto-generated FAQs, related tools scored by shared tags + category, breadcrumbs
+- Category pages: CollectionPage + ItemList JSON-LD, breadcrumbs
+- New static pages: `/about/`, `/contact/`, `/submit/`, `/privacy/` (AdSense-compliant cookie disclosure)
+- `/trending/` renamed in UI to **Featured AI Tools**; `/new/` = New AI Tools; `/search/` split into server page + client component with `noindex`
 
-- **Tool Detail Pages** (`/tool/[id]`)
-  - Detailed tool information
-  - Large image display
-  - Pricing badges
-  - Feature list
-  - Tags with links
-  - Related tools sidebar
-  - Breadcrumb navigation
+### SEO
+- `lib/site.ts` central config: `SITE_URL`, `BASE_PATH`, `absUrl()`, `withBase()`
+- `sitemap.ts` now uses canonical `SITE_URL`, includes all static pages, categories and tools with trailing slashes
+- `robots.ts` points to the real sitemap URL; disallows `/search/`
+- JSON-LD: `WebSite` + `Organization` (site-wide), `SoftwareApplication` + `BreadcrumbList` + `FAQPage` (tool pages), `CollectionPage` + `ItemList` + `BreadcrumbList` (category pages)
+- IndexNow verification key added to `public/`
 
-- **Search Functionality** (`/search?q=query`)
-  - Real-time search across tool names, descriptions, and tags
-  - Tag-based filtering (`/search?tag=tagname`)
-  - Result count display
-
-- **Additional Pages**
-  - `/categories` - All categories overview
-  - `/trending` - Top-rated tools (ranked)
-  - `/new` - Recently added tools
-
-- **SEO Optimization**
-  - Dynamic meta tags for all pages
-  - Open Graph tags for social sharing
-  - Structured data (schema.json)
-  - Automatic sitemap generation
-  - robots.txt configuration
-  - Semantic HTML structure
-
-- **Google AdSense Integration**
-  - Header banner ad
-  - Footer banner ad
-  - In-content ads (multiple positions)
-  - Sidebar vertical ads
-  - Auto-responsive ad units
-
-- **Responsive Design**
-  - Mobile-first approach
-  - Tablet and desktop optimizations
-  - Flexible grid layouts
-  - Mobile navigation menu
-
-### Technical Details
-- **Framework**: Next.js 14.2.5 with App Router
-- **Styling**: Tailwind CSS 3.4.6
-- **Language**: TypeScript 5.5.3
-- **Deployment**: Static site generation (SSG)
-- **Performance**: 
-  - Static exports for fast loading
-  - Image optimization with Next.js Image component
-  - Lazy loading for images
-
-### Data Structure
-- 200 AI tools in JSON format
-- 15 category definitions
-- Each tool includes:
-  - Basic info: id, name, descriptions
-  - Categorization: category, tags
-  - Pricing: free/freemium/paid/free-trial
-  - Features list (4-6 features)
-  - Rating (3.5-5.0)
-  - Featured flag
-  - Date tracking: dateAdded, lastUpdated
+### Monetization & compliance
+- `components/AdSlot.tsx`: ads render only when `NEXT_PUBLIC_ADSENSE_CLIENT` is set — no placeholder-ca-pub units in production by default
+- AdSense script loaded in `app/layout.tsx` only when configured
+- Removed hardcoded `ca-pub-XXXXXXXXXXXXXXXX` from Header/Footer
 
 ### Deployment
-- Configured for Vercel deployment
-- Static export for CDN distribution
-- Custom headers for security and caching
-- Region-specific deployment (US East)
+- `next.config.js`: optional `basePath` via `NEXT_PUBLIC_BASE_PATH` for GitHub Pages sub-path hosting
+- Docs rewritten for 121 tools / 14 categories and real env vars
 
----
-
-## Upcoming Features
-- Newsletter subscription
-- User reviews and ratings
-- Tool comparison feature
-- Bookmarking functionality
-- Admin panel for content management
-- Analytics integration
-- A/B testing for layouts
-
-## Known Issues
-- None at initial release
-
-## Notes
-- AdSense publisher ID needs to be replaced with actual ID (currently placeholder)
-- Some tools may need updated URLs or descriptions
-- Rating system is static (not user-generated yet)
+## 2025-07-24 — Initial import
+- Initial directory with tools data, category pages, search and static export config

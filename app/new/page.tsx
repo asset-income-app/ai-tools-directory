@@ -1,9 +1,14 @@
+import type { Metadata } from 'next';
 import { Header, Footer, ToolCard } from '@/components';
 import { getLatestTools } from '@/lib/data';
 
-export const metadata = {
-  title: 'New AI Tools - AI Tools Directory',
-  description: 'Discover the latest AI tools added to our directory. Stay updated with newest AI applications.',
+export const metadata: Metadata = {
+  title: 'New AI Tools',
+  description:
+    'Discover the latest AI tools added to our directory. Stay updated with the newest AI applications.',
+  alternates: {
+    canonical: '/new/',
+  },
 };
 
 export default function NewPage() {

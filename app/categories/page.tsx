@@ -1,9 +1,14 @@
-import { Header, Footer, CategoryNav } from '@/components';
+import type { Metadata } from 'next';
+import { Header, Footer, CategoryNav, AdSlot } from '@/components';
 import { getAllCategories } from '@/lib/data';
 
-export const metadata = {
-  title: 'All Categories - AI Tools Directory',
-  description: 'Browse all AI tool categories including text generation, image generation, video tools, and more.',
+export const metadata: Metadata = {
+  title: 'All Categories',
+  description:
+    'Browse all AI tool categories including chatbots, image generation, video tools, audio, coding assistants, and more.',
+  alternates: {
+    canonical: '/categories/',
+  },
 };
 
 export default function CategoriesPage() {
@@ -22,7 +27,8 @@ export default function CategoriesPage() {
                 All Categories
               </h1>
               <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                Browse AI tools by category. Find the perfect tool for your specific needs.
+                Browse {categories.length} categories of AI tools. Find the
+                perfect tool for your specific needs.
               </p>
             </div>
           </div>
@@ -34,6 +40,8 @@ export default function CategoriesPage() {
             <CategoryNav categories={categories} showAll={true} />
           </div>
         </section>
+
+        <AdSlot format="horizontal" wrapperClassName="bg-white py-4" />
       </main>
 
       <Footer />

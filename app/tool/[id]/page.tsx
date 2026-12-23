@@ -1,14 +1,39 @@
-import { Header, Footer, ToolCard } from '@/components';
-import { getToolById, getRelatedTools, getAllTools } from '@/lib/data';
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { Header, Footer, AdSlot } from '@/components';
+import {
+  getToolById,
+  getRelatedTools,
+  getAllTools,
+  getCategoryById,
+} from '@/lib/data';
+import { absUrl, withBase } from '@/lib/site';
+import { buildPricingAnswer, ToolFaq } from '@/lib/tool-content';
 
 interface ToolPageProps {
   params: {
     id: string;
   };
 }
+
+const schemaCategoryMap: Record<string, string> = {
+  chatbots: 'CommunicationApplication',
+  'image-generation': 'DesignApplication',
+  'video-generation': 'MultimediaApplication',
+  'audio-generation': 'MultimediaApplication',
+  'code-assistant': 'DeveloperApplication',
+  'writing-assistant': 'BusinessApplication',
+  'design-tools': 'DesignApplication',
+  'research-tools': 'EducationalApplication',
+  productivity: 'BusinessApplication',
+  marketing: 'BusinessApplication',
+  education: 'EducationalApplication',
+  'data-analysis': 'DeveloperApplication',
+  automation: 'BusinessApplication',
+  other: 'UtilitiesApplication',
+};
 
 export async function generateStaticParams() {
   const tools = getAllTools();
@@ -17,7 +42,7 @@ export async function generateStaticParams() {
   }));
 }
 
-export async function generateMetadata({ params }: ToolPageProps) {
+export async function generateMetadata({ params }: ToolPageProps): Promise<Metadata> {
   const tool = getToolById(params.id);
 
   if (!tool) {
@@ -26,15 +51,59 @@ export async function generateMetadata({ params }: ToolPageProps) {
     };
   }
 
+  const category = getCategoryById(tool.category);
+  const title = `${tool.name} — Features, Pricing & Alternatives`;
+  const description = `${tool.shortDescription}. ${tool.name} is listed under ${category?.name ?? tool.category} in our AI tools directory.`;
+
   return {
-    title: `${tool.name} - AI Tools Directory`,
-    description: tool.description,
+    title,
+    description,
+    alternates: {
+      canonical: `/tool/${tool.id}/`,
+    },
     openGraph: {
-      title: tool.name,
-      description: tool.shortDescription,
-      images: tool.imageUrl ? [tool.imageUrl] : [],
+      type: 'website',
+      title: `${tool.name} — AI Tools Directory`,
+      description,
+      url: absUrl(`/tool/${tool.id}/`),
+      images: tool.imageUrl
+        ? [{ url: absUrl(tool.imageUrl), width: 800, height: 450, alt: tool.name }]
+        : [],
     },
   };
+}
+
+function buildFaqs(toolName: string, description: string, pricing: string, categoryName: string, tags: string[], relatedNames: string[]): ToolFaq[] {
+  const faqs: ToolFaq[] = [];
+
+  faqs.push({
+    q: `What is ${toolName}?`,
+    a: description,
+  });
+
+  faqs.push({
+    q: `Is ${toolName} free?`,
+    a: buildPricingAnswer(toolName, pricing),
+  });
+
+  faqs.push({
+    q: `Who is ${toolName} best for?`,
+    a: `${toolName} is listed in the ${categoryName} category. Its tags cover ${tags
+      .slice(0, 4)
+      .map((t) => t.replace(/-/g, ' '))
+      .join(', ')}, so it is a good fit if those capabilities match your workflow. Browse the ${categoryName} category for similar options.`,
+  });
+
+  if (relatedNames.length > 0) {
+    faqs.push({
+      q: `What are alternatives to ${toolName}?`,
+      a: `Popular alternatives in our directory include ${relatedNames.join(
+        ', '
+      )}. Compare their features, pricing models, and tags on our directory to pick the best fit for your needs.`,
+    });
+  }
+
+  return faqs;
 }
 
 export default function ToolPage({ params }: ToolPageProps) {
@@ -44,7 +113,18 @@ export default function ToolPage({ params }: ToolPageProps) {
     notFound();
   }
 
+  const category = getCategoryById(tool.category);
+  const categoryName = category?.name ?? tool.category;
+  const categorySlug = category?.slug ?? tool.category;
   const relatedTools = getRelatedTools(tool);
+  const faqs = buildFaqs(
+    tool.name,
+    tool.description,
+    tool.pricing,
+    categoryName,
+    tool.tags,
+    relatedTools.map((t) => t.name)
+  );
 
   const pricingColors = {
     free: 'bg-green-100 text-green-800',
@@ -58,6 +138,67 @@ export default function ToolPage({ params }: ToolPageProps) {
     freemium: 'Freemium',
     paid: 'Paid',
     'free-trial': 'Free Trial',
+  };
+
+  const toolUrl = absUrl(`/tool/${tool.id}/`);
+
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'SoftwareApplication',
+        name: tool.name,
+        description: tool.description,
+        url: tool.url,
+        ...(tool.imageUrl ? { image: absUrl(tool.imageUrl) } : {}),
+        applicationCategory:
+          schemaCategoryMap[tool.category] ?? 'UtilitiesApplication',
+        operatingSystem: 'Web',
+        ...(tool.pricing === 'free' || tool.pricing === 'freemium'
+          ? {
+              offers: {
+                '@type': 'Offer',
+                price: '0',
+                priceCurrency: 'USD',
+              },
+            }
+          : {}),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Home',
+            item: absUrl('/'),
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: categoryName,
+            item: absUrl(`/category/${categorySlug}/`),
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: tool.name,
+            item: toolUrl,
+          },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((faq) => ({
+          '@type': 'Question',
+          name: faq.q,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.a,
+          },
+        })),
+      },
+    ],
   };
 
   return (
@@ -74,10 +215,10 @@ export default function ToolPage({ params }: ToolPageProps) {
               </Link>
               <span className="text-gray-400">/</span>
               <Link
-                href={`/category/${tool.category}`}
+                href={`/category/${categorySlug}`}
                 className="text-gray-500 hover:text-gray-900"
               >
-                {tool.category.replace('-', ' ')}
+                {categoryName}
               </Link>
               <span className="text-gray-400">/</span>
               <span className="text-gray-900 font-medium">{tool.name}</span>
@@ -94,9 +235,9 @@ export default function ToolPage({ params }: ToolPageProps) {
                 {/* Hero Image */}
                 {tool.imageUrl && (
                   <div className="bg-white rounded-xl shadow-sm overflow-hidden mb-6">
-                    <div className="relative h-96">
+                    <div className="relative h-72 sm:h-96">
                       <Image
-                        src={tool.imageUrl}
+                        src={withBase(tool.imageUrl)}
                         alt={tool.name}
                         fill
                         className="object-cover"
@@ -126,14 +267,12 @@ export default function ToolPage({ params }: ToolPageProps) {
                         >
                           {pricingLabels[tool.pricing]}
                         </span>
-                        {tool.rating && (
-                          <div className="flex items-center space-x-1">
-                            <span className="text-yellow-500 text-lg">★</span>
-                            <span className="text-gray-700 font-medium">
-                              {tool.rating}
-                            </span>
-                          </div>
-                        )}
+                        <Link
+                          href={`/category/${categorySlug}`}
+                          className="text-sm text-primary-600 hover:text-primary-700"
+                        >
+                          {categoryName}
+                        </Link>
                       </div>
                     </div>
                   </div>
@@ -144,7 +283,7 @@ export default function ToolPage({ params }: ToolPageProps) {
                     {tool.tags.map((tag) => (
                       <Link
                         key={tag}
-                        href={`/search?tag=${tag}`}
+                        href={`/search?tag=${encodeURIComponent(tag)}`}
                         className="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-lg hover:bg-gray-200"
                       >
                         {tag}
@@ -202,32 +341,37 @@ export default function ToolPage({ params }: ToolPageProps) {
                   </ul>
                 </div>
 
-                {/* AdSense - In Content */}
+                {/* FAQ */}
                 <div className="bg-white rounded-xl shadow-sm p-6 mb-6">
-                  <ins
-                    className="adsbygoogle"
-                    style={{ display: 'block' }}
-                    data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
-                    data-ad-slot="5555555555"
-                    data-ad-format="auto"
-                    data-full-width-responsive="true"
-                  />
+                  <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                    Frequently Asked Questions
+                  </h2>
+                  <div className="space-y-5">
+                    {faqs.map((faq) => (
+                      <div key={faq.q}>
+                        <h3 className="text-lg font-semibold text-gray-900 mb-1">
+                          {faq.q}
+                        </h3>
+                        <p className="text-gray-600">{faq.a}</p>
+                      </div>
+                    ))}
+                  </div>
                 </div>
+
+                {/* AdSense - In Content */}
+                <AdSlot
+                  format="rectangle"
+                  wrapperClassName="bg-white rounded-xl shadow-sm p-6 mb-6"
+                />
               </div>
 
               {/* Sidebar */}
               <div className="lg:col-span-1">
                 {/* AdSense - Sidebar */}
-                <div className="bg-white rounded-xl shadow-sm p-6 mb-6">
-                  <ins
-                    className="adsbygoogle"
-                    style={{ display: 'block' }}
-                    data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
-                    data-ad-slot="6666666666"
-                    data-ad-format="vertical"
-                    data-full-width-responsive="true"
-                  />
-                </div>
+                <AdSlot
+                  format="vertical"
+                  wrapperClassName="bg-white rounded-xl shadow-sm p-6 mb-6"
+                />
 
                 {/* Related Tools */}
                 {relatedTools.length > 0 && (
@@ -246,7 +390,7 @@ export default function ToolPage({ params }: ToolPageProps) {
                             {relatedTool.imageUrl && (
                               <div className="relative w-16 h-16 rounded-lg overflow-hidden flex-shrink-0">
                                 <Image
-                                  src={relatedTool.imageUrl}
+                                  src={withBase(relatedTool.imageUrl)}
                                   alt={relatedTool.name}
                                   fill
                                   className="object-cover"
@@ -274,6 +418,10 @@ export default function ToolPage({ params }: ToolPageProps) {
       </main>
 
       <Footer />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     </>
   );
 }

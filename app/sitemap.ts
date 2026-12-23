@@ -1,15 +1,15 @@
 import { MetadataRoute } from 'next';
 import { getAllTools, getAllCategories } from '@/lib/data';
+import { absUrl } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://ai-tools-directory.com';
-
   const tools = getAllTools();
   const categories = getAllCategories();
+  const now = new Date();
 
   // Tool pages
   const toolPages = tools.map((tool) => ({
-    url: `${baseUrl}/tool/${tool.id}`,
+    url: absUrl(`/tool/${tool.id}/`),
     lastModified: new Date(tool.lastUpdated),
     changeFrequency: 'weekly' as const,
     priority: 0.8,
@@ -17,8 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Category pages
   const categoryPages = categories.map((category) => ({
-    url: `${baseUrl}/category/${category.slug}`,
-    lastModified: new Date(),
+    url: absUrl(`/category/${category.slug}/`),
+    lastModified: now,
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -26,28 +26,52 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Static pages
   const staticPages = [
     {
-      url: baseUrl,
-      lastModified: new Date(),
+      url: absUrl('/'),
+      lastModified: now,
       changeFrequency: 'daily' as const,
       priority: 1,
     },
     {
-      url: `${baseUrl}/categories`,
-      lastModified: new Date(),
+      url: absUrl('/categories/'),
+      lastModified: now,
       changeFrequency: 'weekly' as const,
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/trending`,
-      lastModified: new Date(),
-      changeFrequency: 'daily' as const,
-      priority: 0.8,
+      url: absUrl('/trending/'),
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.7,
     },
     {
-      url: `${baseUrl}/new`,
-      lastModified: new Date(),
-      changeFrequency: 'daily' as const,
-      priority: 0.8,
+      url: absUrl('/new/'),
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.7,
+    },
+    {
+      url: absUrl('/about/'),
+      lastModified: now,
+      changeFrequency: 'monthly' as const,
+      priority: 0.4,
+    },
+    {
+      url: absUrl('/contact/'),
+      lastModified: now,
+      changeFrequency: 'monthly' as const,
+      priority: 0.3,
+    },
+    {
+      url: absUrl('/submit/'),
+      lastModified: now,
+      changeFrequency: 'monthly' as const,
+      priority: 0.3,
+    },
+    {
+      url: absUrl('/privacy/'),
+      lastModified: now,
+      changeFrequency: 'yearly' as const,
+      priority: 0.2,
     },
   ];
 

@@ -1,154 +1,130 @@
 # AI Tools Directory
 
-A comprehensive directory of AI-powered applications for content creation, image generation, video production, coding assistance, and more.
+A curated directory of **121 AI tools** across **14 categories** — chatbots, image generation, video, audio, coding assistants, writing, productivity and more. Static site built with Next.js 14 and exported to plain HTML for free hosting.
 
-## 🚀 Features
+Live site: https://asset-income-app.github.io/ai-tools-directory/
 
-- **200+ AI Tools**: Curated collection of the best AI tools
-- **15 Categories**: From text generation to automation
-- **SEO Optimized**: Meta tags, sitemaps, structured data
-- **Google AdSense Ready**: Multiple ad placements
-- **Responsive Design**: Works on all devices
-- **Fast Performance**: Static site generation
+## Features
 
-## 📂 Project Structure
+- **121 AI Tools / 14 Categories** — every listing has pricing model, tags, features, pros and cons, and a locally hosted cover image
+- **SEO Optimized** — per-page metadata & canonical URLs, Open Graph / Twitter cards, JSON-LD (`SoftwareApplication`, `FAQPage`, `BreadcrumbList`, `CollectionPage`), `sitemap.xml`, `robots.txt`, IndexNow key
+- **Content-rich tool pages** — auto-generated FAQ, related tools by shared tags/category, breadcrumb navigation
+- **Compliant & monetization-ready** — About, Contact, Submit, Privacy pages; Google AdSense slots only render when `NEXT_PUBLIC_ADSENSE_CLIENT` is configured (no placeholder ads)
+- **Fully static** — `output: 'export'`, no server needed; deployable to GitHub Pages, Cloudflare Pages, Vercel, or any static host
+- **Responsive** — mobile navigation and adaptive grids
+
+## Project Structure
 
 ```
-d:\haiwai-wanzhan1\
-├── app/                    # Next.js App Router pages
-│   ├── categories/         # All categories page
-│   ├── category/[slug]/    # Category detail pages
-│   ├── tool/[id]/          # Tool detail pages
-│   ├── search/             # Search results page
-│   ├── trending/           # Top-rated tools
-│   ├── new/                # Recently added tools
-│   ├── layout.tsx          # Root layout
-│   ├── page.tsx            # Home page
-│   ├── robots.ts           # robots.txt generation
-│   └── sitemap.ts          # sitemap.xml generation
-├── components/             # React components
-│   ├── Header.tsx
-│   ├── Footer.tsx
-│   ├── ToolCard.tsx
-│   ├── SearchBar.tsx
-│   └── CategoryNav.tsx
-├── data/                   # JSON data files
-│   ├── tools.json          # 200 AI tools
-│   └── categories.json     # 15 categories
-├── lib/                    # Utility functions
-│   └── data.ts             # Data fetching helpers
-├── types/                  # TypeScript types
-│   └── index.ts
-└── public/                 # Static assets
-    └── schema.json         # Structured data
+ai-tools-directory/
+├── app/
+│   ├── page.tsx                  # Home (stats, featured, latest)
+│   ├── categories/               # All categories
+│   ├── category/[slug]/          # Category detail + CollectionPage JSON-LD
+│   ├── tool/[id]/                # Tool detail + SoftwareApplication/FAQ JSON-LD
+│   ├── search/                   # Client-side search (noindex)
+│   ├── trending/                 # Featured AI Tools
+│   ├── new/                      # New AI Tools
+│   ├── about/ contact/ submit/ privacy/
+│   ├── layout.tsx                # Root metadata, JSON-LD, optional AdSense script
+│   ├── icon.svg  robots.ts  sitemap.ts
+├── components/                   # Header, Footer, ToolCard, SearchBar, CategoryNav, AdSlot
+├── data/
+│   ├── tools.json                # 121 tools
+│   └── categories.json           # 14 categories
+├── lib/
+│   ├── data.ts                   # Data helpers (categories, featured, related tools)
+│   ├── site.ts                   # SITE_URL, BASE_PATH, withBase(), absUrl(), ADSENSE_CLIENT
+│   └── tool-content.ts           # FAQ / pricing copy generators
+├── public/
+│   ├── images/tools/<id>.jpg     # 121 generated cover cards (800x450)
+│   ├── og-image.png              # 1200x630 social preview
+│   └── <indexnow-key>.txt        # IndexNow verification key
+└── types/index.ts
 ```
 
-## 🛠 Tech Stack
+## Tech Stack
 
-- **Framework**: Next.js 14.2.5
-- **Language**: TypeScript 5.5.3
-- **Styling**: Tailwind CSS 3.4.6
-- **Deployment**: Vercel (Static Export)
+- **Framework**: Next.js 14.2.5 (App Router, static export)
+- **Language**: TypeScript 5.5
+- **Styling**: Tailwind CSS 3.4
+- **Hosting**: GitHub Pages (primary), any static host otherwise
 
-## 📊 SEO Features
-
-- ✅ Dynamic meta tags
-- ✅ Open Graph tags
-- ✅ Structured data (Schema.org)
-- ✅ Automatic sitemap generation
-- ✅ robots.txt configuration
-- ✅ Semantic HTML
-- ✅ Optimized URLs
-
-## 💰 Monetization
-
-- Google AdSense integration
-- Multiple ad placements:
-  - Header banner
-  - Footer banner
-  - In-content ads
-  - Sidebar vertical ads
-  - Responsive ad units
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js 18+
-- npm or yarn
-
-### Installation
+## Getting Started
 
 ```bash
-# Install dependencies
 npm install
-
-# Run development server
-npm run dev
-
-# Build for production
-npm run build
-
-# Export static site
-npm run build
+npm run dev      # local dev at http://localhost:3000
+npm run build    # static export to out/
+npm run lint
 ```
 
 ### Environment Variables
 
-Create a `.env.local` file:
+All optional — sensible defaults are built in.
 
 ```env
-NEXT_PUBLIC_SITE_URL=https://your-domain.com
-NEXT_PUBLIC_ADSENSE_ID=ca-pub-XXXXXXXXXXXXXXXX
+# Canonical site origin (used for canonical URLs, OG tags, sitemap)
+NEXT_PUBLIC_SITE_URL=https://asset-income-app.github.io/ai-tools-directory
+
+# Sub-path deployment (e.g. GitHub Pages project sites). Leave empty for a root domain.
+NEXT_PUBLIC_BASE_PATH=/ai-tools-directory
+
+# Google AdSense — when empty, no ad units or script are rendered
+NEXT_PUBLIC_ADSENSE_CLIENT=ca-pub-XXXXXXXXXXXXXXXX
+NEXT_PUBLIC_ADSENSE_SLOT=1234567890
 ```
 
-## 📝 Deployment
+## Deployment
 
-### Vercel (Recommended)
-
-1. Push code to GitHub
-2. Connect repository to Vercel
-3. Configure environment variables
-4. Deploy automatically
-
-### Manual Deployment
+### GitHub Pages (free)
 
 ```bash
+NEXT_PUBLIC_SITE_URL=https://<user>.github.io/<repo> \
+NEXT_PUBLIC_BASE_PATH=/<repo> \
 npm run build
-# Upload 'out' folder to any static hosting
+# push the contents of out/ to the gh-pages branch of the repository
 ```
 
-## 📈 Target Market
+Then enable Pages for the `gh-pages` branch in repository Settings → Pages (or via the API).
 
-- **Primary**: United States
-- **Secondary**: Canada, UK, Australia
-- **Language**: English
+### Cloudflare Pages / Vercel (optional)
 
-## 🎯 Goals
+- Build command: `npm run build`
+- Output directory: `out`
+- For a root domain, leave `NEXT_PUBLIC_BASE_PATH` empty and set `NEXT_PUBLIC_SITE_URL` to the domain.
 
-- Drive organic traffic through SEO
-- Generate ad revenue via AdSense
-- Provide value to users seeking AI tools
-- Establish authority in AI tools niche
+See [DEPLOYMENT.md](./DEPLOYMENT.md) for the full manual.
 
-## 📅 Update Frequency
+## Data Model
 
-- New tools: Weekly
-- Content updates: Bi-weekly
-- Technical updates: Monthly
+`data/tools.json` — each tool:
 
-## 📄 License
+```json
+{
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "description": "...",
+  "longDescription": "...",
+  "category": "chatbots",
+  "pricing": "freemium",
+  "url": "https://chat.openai.com",
+  "imageUrl": "/images/tools/chatgpt.jpg",
+  "tags": ["chatbot", "writing", "assistant"],
+  "features": ["..."],
+  "pros": ["..."],
+  "cons": ["..."],
+  "featured": true,
+  "lastUpdated": "2026-12-23"
+}
+```
 
-MIT License - feel free to use for your own projects
+`pricing` is one of `free | freemium | paid | free-trial`. Categories live in `data/categories.json` (slug, name, description, icon, color).
 
-## 🤝 Contributing
+## Contributing
 
-Contributions welcome! Please read our guidelines before submitting PRs.
+Suggest a tool or report a correction via GitHub Issues on the repository (see the `/submit/` page on the live site).
 
-## 📧 Contact
+## License
 
-For questions or suggestions, please open an issue on GitHub.
-
----
-
-Built with ❤️ for the AI community
+MIT

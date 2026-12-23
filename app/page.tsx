@@ -1,10 +1,31 @@
-import { Header, Footer, ToolCard, CategoryNav } from '@/components';
-import { getFeaturedTools, getLatestTools, getAllCategories } from '@/lib/data';
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { Header, Footer, ToolCard, CategoryNav, AdSlot } from '@/components';
+import {
+  getFeaturedTools,
+  getLatestTools,
+  getAllCategories,
+  getAllTools,
+  getAllTags,
+} from '@/lib/data';
+
+export const metadata: Metadata = {
+  title: {
+    absolute: 'AI Tools Directory - Find the Best AI Tools for Your Needs',
+  },
+  description:
+    'Discover and compare curated AI tools across chatbots, image generation, video, audio, coding, writing, design, research, marketing and productivity categories.',
+  alternates: {
+    canonical: '/',
+  },
+};
 
 export default function Home() {
   const featuredTools = getFeaturedTools();
   const latestTools = getLatestTools(8);
   const categories = getAllCategories();
+  const totalTools = getAllTools().length;
+  const totalTags = getAllTags().length;
 
   return (
     <>
@@ -20,41 +41,30 @@ export default function Home() {
                 <span className="text-primary-600">AI Tools</span>
               </h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-                Comprehensive directory of AI-powered applications for content
-                creation, image generation, coding assistance, and more. Find
-                the perfect tool for your needs.
+                A hand-curated directory of AI-powered applications for content
+                creation, image generation, coding assistance, and more. Compare
+                pricing models, key features, and alternatives in one place.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <a
+                <Link
                   href="/categories"
                   className="px-6 py-3 bg-primary-600 text-white rounded-lg font-semibold hover:bg-primary-700 transition-colors"
                 >
                   Browse Categories
-                </a>
-                <a
+                </Link>
+                <Link
                   href="/trending"
                   className="px-6 py-3 bg-white text-primary-600 border-2 border-primary-600 rounded-lg font-semibold hover:bg-primary-50 transition-colors"
                 >
-                  View Trending
-                </a>
+                  View Featured
+                </Link>
               </div>
             </div>
           </div>
         </section>
 
         {/* AdSense - After Hero */}
-        <div className="bg-gray-50 py-4">
-          <div className="max-w-7xl mx-auto px-4 text-center">
-            <ins
-              className="adsbygoogle"
-              style={{ display: 'block' }}
-              data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
-              data-ad-slot="1111111111"
-              data-ad-format="auto"
-              data-full-width-responsive="true"
-            />
-          </div>
-        </div>
+        <AdSlot format="horizontal" wrapperClassName="bg-gray-50 py-4" />
 
         {/* Featured Tools */}
         <section className="py-12">
@@ -65,19 +75,19 @@ export default function Home() {
                   Featured AI Tools
                 </h2>
                 <p className="text-gray-600 mt-2">
-                  Top-rated and most popular AI tools
+                  Editor-picked tools worth trying first
                 </p>
               </div>
-              <a
+              <Link
                 href="/trending"
                 className="text-primary-600 hover:text-primary-700 font-medium"
               >
                 View all →
-              </a>
+              </Link>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-              {featuredTools.map((tool) => (
+              {featuredTools.slice(0, 8).map((tool) => (
                 <ToolCard key={tool.id} tool={tool} />
               ))}
             </div>
@@ -96,12 +106,12 @@ export default function Home() {
                   Find AI tools for your specific needs
                 </p>
               </div>
-              <a
+              <Link
                 href="/categories"
                 className="text-primary-600 hover:text-primary-700 font-medium"
               >
                 View all categories →
-              </a>
+              </Link>
             </div>
 
             <CategoryNav categories={categories} />
@@ -109,18 +119,7 @@ export default function Home() {
         </section>
 
         {/* AdSense - Middle Content */}
-        <div className="bg-white py-4">
-          <div className="max-w-7xl mx-auto px-4 text-center">
-            <ins
-              className="adsbygoogle"
-              style={{ display: 'block' }}
-              data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
-              data-ad-slot="2222222222"
-              data-ad-format="auto"
-              data-full-width-responsive="true"
-            />
-          </div>
-        </div>
+        <AdSlot format="horizontal" wrapperClassName="bg-white py-4" />
 
         {/* Latest Tools */}
         <section className="py-12">
@@ -134,12 +133,12 @@ export default function Home() {
                   Recently added to our directory
                 </p>
               </div>
-              <a
+              <Link
                 href="/new"
                 className="text-primary-600 hover:text-primary-700 font-medium"
               >
                 View all →
-              </a>
+              </Link>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
@@ -155,16 +154,16 @@ export default function Home() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
               <div>
-                <div className="text-4xl font-bold mb-2">500+</div>
+                <div className="text-4xl font-bold mb-2">{totalTools}</div>
                 <div className="text-primary-100">AI Tools Listed</div>
               </div>
               <div>
-                <div className="text-4xl font-bold mb-2">15+</div>
+                <div className="text-4xl font-bold mb-2">{categories.length}</div>
                 <div className="text-primary-100">Categories</div>
               </div>
               <div>
-                <div className="text-4xl font-bold mb-2">10K+</div>
-                <div className="text-primary-100">Monthly Visitors</div>
+                <div className="text-4xl font-bold mb-2">{totalTags}</div>
+                <div className="text-primary-100">Topics &amp; Tags</div>
               </div>
             </div>
           </div>

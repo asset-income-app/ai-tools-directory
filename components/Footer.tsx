@@ -1,4 +1,6 @@
 import Link from 'next/link';
+import AdSlot from './AdSlot';
+import { GITHUB_REPO } from '@/lib/site';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -16,8 +18,8 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm text-gray-400">
-              Discover the best AI tools for your needs. Comprehensive directory
-              of AI-powered applications and services.
+              Discover the best AI tools for your needs. A hand-curated
+              directory of AI-powered applications and services.
             </p>
           </div>
 
@@ -26,8 +28,8 @@ export default function Footer() {
             <h3 className="text-white font-semibold mb-4">Categories</h3>
             <ul className="space-y-2">
               <li>
-                <Link href="/category/text-generation" className="hover:text-white">
-                  Text Generation
+                <Link href="/category/chatbots" className="hover:text-white">
+                  Chatbots
                 </Link>
               </li>
               <li>
@@ -115,13 +117,12 @@ export default function Footer() {
               © {currentYear} AI Tools Directory. All rights reserved.
             </p>
             <div className="flex space-x-4 mt-4 md:mt-0">
-              <a href="#" className="text-gray-400 hover:text-white">
-                Twitter
-              </a>
-              <a href="#" className="text-gray-400 hover:text-white">
-                LinkedIn
-              </a>
-              <a href="#" className="text-gray-400 hover:text-white">
+              <a
+                href={GITHUB_REPO}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-400 hover:text-white"
+              >
                 GitHub
               </a>
             </div>
@@ -129,19 +130,8 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* AdSense Ad - Footer */}
-      <div className="bg-gray-800 py-4">
-        <div className="max-w-7xl mx-auto px-4 text-center">
-          <ins
-            className="adsbygoogle"
-            style={{ display: 'block' }}
-            data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
-            data-ad-slot="0987654321"
-            data-ad-format="horizontal"
-            data-full-width-responsive="true"
-          />
-        </div>
-      </div>
+      {/* AdSense footer banner (renders only when configured) */}
+      <AdSlot format="horizontal" wrapperClassName="bg-gray-800 py-4" />
     </footer>
   );
 }

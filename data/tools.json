@@ -5,12 +5,23 @@
     "description": "ChatGPT is an AI-powered language model developed by OpenAI, designed to assist with a wide range of tasks including answering questions, writing essays, coding assistance, and more. It uses advanced natural language processing to understand and generate human-like text responses.",
     "shortDescription": "Advanced AI chatbot for conversation, writing, and problem-solving",
     "category": "chatbots",
-    "tags": ["chatbot", "text-generation", "conversational-ai", "openai", "gpt"],
+    "tags": [
+      "chatbot",
+      "text-generation",
+      "conversational-ai",
+      "openai",
+      "gpt"
+    ],
     "url": "https://chat.openai.com",
     "pricing": "freemium",
-    "features": ["Natural conversation", "Code generation", "Text analysis", "Multi-language support", "Context retention"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=ChatGPT%20interface&image_size=landscape_16_9",
-    "rating": 4.8,
+    "features": [
+      "Natural conversation",
+      "Code generation",
+      "Text analysis",
+      "Multi-language support",
+      "Context retention"
+    ],
+    "imageUrl": "/images/tools/chatgpt.jpg",
     "featured": true,
     "dateAdded": "2024-01-15",
     "lastUpdated": "2024-03-20"
@@ -21,12 +32,21 @@
     "description": "Claude is an AI assistant created by Anthropic, known for its helpfulness, harmlessness, and honesty. It excels at thoughtful dialogue, content creation, and complex reasoning tasks while maintaining ethical guidelines.",
     "shortDescription": "Helpful, harmless, and honest AI assistant by Anthropic",
     "category": "chatbots",
-    "tags": ["chatbot", "anthropic", "conversational-ai", "ethical-ai"],
+    "tags": [
+      "chatbot",
+      "anthropic",
+      "conversational-ai",
+      "ethical-ai"
+    ],
     "url": "https://claude.ai",
     "pricing": "freemium",
-    "features": ["Ethical AI design", "Long-form content", "Analysis tasks", "Coding assistance"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude%20interface&image_size=landscape_16_9",
-    "rating": 4.7,
+    "features": [
+      "Ethical AI design",
+      "Long-form content",
+      "Analysis tasks",
+      "Coding assistance"
+    ],
+    "imageUrl": "/images/tools/claude.jpg",
     "featured": true,
     "dateAdded": "2024-02-01",
     "lastUpdated": "2024-03-22"
@@ -37,12 +57,22 @@
     "description": "Google Gemini is a powerful AI model that can understand and combine different types of information including text, images, and more. It's designed to be highly capable and efficient across a wide range of tasks.",
     "shortDescription": "Google's most capable AI model for multimodal tasks",
     "category": "chatbots",
-    "tags": ["google", "chatbot", "multimodal", "ai-model", "conversational"],
+    "tags": [
+      "google",
+      "chatbot",
+      "multimodal",
+      "ai-model",
+      "conversational"
+    ],
     "url": "https://gemini.google.com",
     "pricing": "freemium",
-    "features": ["Multimodal understanding", "Google integration", "Real-time information", "Code generation"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Google%20Gemini%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
+    "features": [
+      "Multimodal understanding",
+      "Google integration",
+      "Real-time information",
+      "Code generation"
+    ],
+    "imageUrl": "/images/tools/gemini.jpg",
     "featured": true,
     "dateAdded": "2024-01-20",
     "lastUpdated": "2024-03-18"
@@ -53,12 +83,21 @@
     "description": "Midjourney is an independent research lab producing a proprietary AI that creates images from textual descriptions. It's widely recognized for producing highly artistic and creative AI-generated artwork.",
     "shortDescription": "AI-powered image generation with artistic style",
     "category": "image-generation",
-    "tags": ["image-generation", "art", "design", "creative-tools"],
+    "tags": [
+      "image-generation",
+      "art",
+      "design",
+      "creative-tools"
+    ],
     "url": "https://midjourney.com",
     "pricing": "paid",
-    "features": ["Artistic image generation", "Style variations", "High resolution", "Community showcase"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Midjourney%20interface&image_size=landscape_16_9",
-    "rating": 4.9,
+    "features": [
+      "Artistic image generation",
+      "Style variations",
+      "High resolution",
+      "Community showcase"
+    ],
+    "imageUrl": "/images/tools/midjourney.jpg",
     "featured": true,
     "dateAdded": "2024-01-10",
     "lastUpdated": "2024-03-15"
@@ -69,12 +108,21 @@
     "description": "DALL-E 3 is OpenAI's most advanced image generation model, capable of creating highly detailed and accurate images from natural language descriptions. It excels at understanding complex prompts and generating photorealistic images.",
     "shortDescription": "OpenAI's advanced image generation from text descriptions",
     "category": "image-generation",
-    "tags": ["image-generation", "openai", "text-to-image", "photorealistic"],
+    "tags": [
+      "image-generation",
+      "openai",
+      "text-to-image",
+      "photorealistic"
+    ],
     "url": "https://openai.com/dall-e-3",
     "pricing": "paid",
-    "features": ["Text-to-image", "Photorealistic output", "Complex prompt understanding", "Safety features"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=DALL-E%203%20interface&image_size=landscape_16_9",
-    "rating": 4.7,
+    "features": [
+      "Text-to-image",
+      "Photorealistic output",
+      "Complex prompt understanding",
+      "Safety features"
+    ],
+    "imageUrl": "/images/tools/dalle-3.jpg",
     "featured": true,
     "dateAdded": "2024-01-05",
     "lastUpdated": "2024-03-12"
@@ -85,12 +133,21 @@
     "description": "Stable Diffusion is an open-source deep learning model released by Stability AI for generating detailed images based on text descriptions. It can also be used for tasks like inpainting, outpainting, and image-to-image translations.",
     "shortDescription": "Open-source AI image generation model",
     "category": "image-generation",
-    "tags": ["image-generation", "open-source", "stable-diffusion", "ai-art"],
+    "tags": [
+      "image-generation",
+      "open-source",
+      "stable-diffusion",
+      "ai-art"
+    ],
     "url": "https://stability.ai",
     "pricing": "freemium",
-    "features": ["Open source", "Local deployment", "Customizable", "Community models"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Stable%20Diffusion%20interface&image_size=landscape_16_9",
-    "rating": 4.8,
+    "features": [
+      "Open source",
+      "Local deployment",
+      "Customizable",
+      "Community models"
+    ],
+    "imageUrl": "/images/tools/stable-diffusion.jpg",
     "featured": true,
     "dateAdded": "2024-01-12",
     "lastUpdated": "2024-03-20"
@@ -101,12 +158,21 @@
     "description": "GitHub Copilot is an AI coding assistant that helps you write code faster and with less work. It draws context from comments and code to suggest individual lines and whole functions instantly.",
     "shortDescription": "AI pair programmer that suggests code in real-time",
     "category": "code-assistant",
-    "tags": ["coding", "developer-tools", "ai-coding", "github"],
+    "tags": [
+      "coding",
+      "developer-tools",
+      "ai-coding",
+      "github"
+    ],
     "url": "https://github.com/features/copilot",
     "pricing": "paid",
-    "features": ["Code completion", "Multi-language support", "IDE integration", "Context-aware suggestions"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=GitHub%20Copilot%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
+    "features": [
+      "Code completion",
+      "Multi-language support",
+      "IDE integration",
+      "Context-aware suggestions"
+    ],
+    "imageUrl": "/images/tools/github-copilot.jpg",
     "featured": true,
     "dateAdded": "2024-01-08",
     "lastUpdated": "2024-03-10"
@@ -117,12 +183,21 @@
     "description": "Cursor is an AI-first code editor designed for pair-programming with AI. It features a chat interface for asking questions about your codebase, and can generate, edit, and improve code.",
     "shortDescription": "AI-first code editor with intelligent pair programming",
     "category": "code-assistant",
-    "tags": ["coding", "ide", "ai-editor", "developer-tools"],
-    "url": "https://cursor.sh",
+    "tags": [
+      "coding",
+      "ide",
+      "ai-editor",
+      "developer-tools"
+    ],
+    "url": "https://cursor.com",
     "pricing": "freemium",
-    "features": ["AI chat in editor", "Code generation", "Bug fixing", "Code explanation"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cursor%20interface&image_size=landscape_16_9",
-    "rating": 4.7,
+    "features": [
+      "AI chat in editor",
+      "Code generation",
+      "Bug fixing",
+      "Code explanation"
+    ],
+    "imageUrl": "/images/tools/cursor.jpg",
     "featured": true,
     "dateAdded": "2024-02-10",
     "lastUpdated": "2024-03-25"
@@ -133,12 +208,21 @@
     "description": "Runway is an applied AI research company building tools for the next era of art, entertainment, and human creativity. Their video generation tools enable creators to produce professional-quality video content using AI.",
     "shortDescription": "AI video generation and editing tools for creators",
     "category": "video-generation",
-    "tags": ["video-generation", "video-editing", "ai-video", "creative-tools"],
+    "tags": [
+      "video-generation",
+      "video-editing",
+      "ai-video",
+      "creative-tools"
+    ],
     "url": "https://runwayml.com",
     "pricing": "freemium",
-    "features": ["Video generation", "Video editing", "Motion tracking", "Text to video"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Runway%20ML%20interface&image_size=landscape_16_9",
-    "rating": 4.8,
+    "features": [
+      "Video generation",
+      "Video editing",
+      "Motion tracking",
+      "Text to video"
+    ],
+    "imageUrl": "/images/tools/runway-ml.jpg",
     "featured": true,
     "dateAdded": "2024-01-18",
     "lastUpdated": "2024-03-22"
@@ -149,12 +233,21 @@
     "description": "Pika is an AI-powered idea-to-video platform that transforms your creative ideas into dynamic video content. It specializes in generating short-form videos from text prompts and images.",
     "shortDescription": "AI video generator for creative video content",
     "category": "video-generation",
-    "tags": ["video-generation", "ai-video", "text-to-video", "creative"],
+    "tags": [
+      "video-generation",
+      "ai-video",
+      "text-to-video",
+      "creative"
+    ],
     "url": "https://pika.art",
     "pricing": "freemium",
-    "features": ["Text to video", "Image to video", "Video editing", "Creative templates"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Pika%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Text to video",
+      "Image to video",
+      "Video editing",
+      "Creative templates"
+    ],
+    "imageUrl": "/images/tools/pika.jpg",
     "featured": true,
     "dateAdded": "2024-02-15",
     "lastUpdated": "2024-03-28"
@@ -165,12 +258,21 @@
     "description": "Jasper is an AI writing tool that helps you create content faster. It can generate blog posts, marketing copy, social media content, and more while maintaining your brand voice.",
     "shortDescription": "AI writing assistant for marketing and content creation",
     "category": "writing-assistant",
-    "tags": ["writing", "content-creation", "marketing", "copywriting"],
+    "tags": [
+      "writing",
+      "content-creation",
+      "marketing",
+      "copywriting"
+    ],
     "url": "https://jasper.ai",
     "pricing": "paid",
-    "features": ["Content generation", "Brand voice", "SEO optimization", "Multi-language"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Jasper%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Content generation",
+      "Brand voice",
+      "SEO optimization",
+      "Multi-language"
+    ],
+    "imageUrl": "/images/tools/jasper.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
     "lastUpdated": "2024-03-15"
@@ -181,12 +283,21 @@
     "description": "Copy.ai is an AI-powered copywriting tool that helps marketers, sales teams, and business owners create high-quality marketing copy in seconds. It offers templates for various content types.",
     "shortDescription": "AI copywriting tool for marketing content",
     "category": "writing-assistant",
-    "tags": ["copywriting", "marketing", "content-creation", "ai-writing"],
+    "tags": [
+      "copywriting",
+      "marketing",
+      "content-creation",
+      "ai-writing"
+    ],
     "url": "https://copy.ai",
     "pricing": "freemium",
-    "features": ["Copy templates", "Marketing copy", "Blog posts", "Social media content"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Copy.ai%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Copy templates",
+      "Marketing copy",
+      "Blog posts",
+      "Social media content"
+    ],
+    "imageUrl": "/images/tools/copy-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
     "lastUpdated": "2024-03-12"
@@ -197,13 +308,22 @@
     "description": "Grammarly is an AI-powered writing assistant that helps you write clear, effective, and mistake-free content. It offers real-time suggestions for grammar, spelling, punctuation, and style.",
     "shortDescription": "AI writing assistant for grammar and style",
     "category": "writing-assistant",
-    "tags": ["grammar", "writing", "editing", "proofreading"],
+    "tags": [
+      "grammar",
+      "writing",
+      "editing",
+      "proofreading"
+    ],
     "url": "https://grammarly.com",
     "pricing": "freemium",
-    "features": ["Grammar checking", "Style suggestions", "Plagiarism detection", "Tone adjustment"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Grammarly%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": false,
+    "features": [
+      "Grammar checking",
+      "Style suggestions",
+      "Plagiarism detection",
+      "Tone adjustment"
+    ],
+    "imageUrl": "/images/tools/grammarly.jpg",
+    "featured": true,
     "dateAdded": "2024-01-20",
     "lastUpdated": "2024-03-18"
   },
@@ -213,13 +333,22 @@
     "description": "Canva AI integrates artificial intelligence into Canva's design platform, offering features like Magic Design, AI image generation, and smart editing tools to create professional designs quickly.",
     "shortDescription": "AI-powered design tools integrated in Canva",
     "category": "design-tools",
-    "tags": ["design", "graphic-design", "image-generation", "canva"],
+    "tags": [
+      "design",
+      "graphic-design",
+      "image-generation",
+      "canva"
+    ],
     "url": "https://canva.com/ai-image-generator",
     "pricing": "freemium",
-    "features": ["Magic Design", "AI image generation", "Smart editing", "Template library"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Canva%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": false,
+    "features": [
+      "Magic Design",
+      "AI image generation",
+      "Smart editing",
+      "Template library"
+    ],
+    "imageUrl": "/images/tools/canva-ai.jpg",
+    "featured": true,
     "dateAdded": "2024-02-12",
     "lastUpdated": "2024-03-20"
   },
@@ -229,12 +358,21 @@
     "description": "Figma AI brings artificial intelligence capabilities to the Figma design platform, enabling designers to generate UI designs, write copy, and automate repetitive tasks directly in their design workflow.",
     "shortDescription": "AI features for UI/UX design in Figma",
     "category": "design-tools",
-    "tags": ["design", "ui-design", "figma", "ai-design"],
+    "tags": [
+      "design",
+      "ui-design",
+      "figma",
+      "ai-design"
+    ],
     "url": "https://figma.com/ai",
     "pricing": "free",
-    "features": ["UI generation", "Copy writing", "Layer renaming", "Background removal"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Figma%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "UI generation",
+      "Copy writing",
+      "Layer renaming",
+      "Background removal"
+    ],
+    "imageUrl": "/images/tools/figma-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-20",
     "lastUpdated": "2024-03-25"
@@ -245,13 +383,22 @@
     "description": "ElevenLabs offers advanced AI voice synthesis technology that can generate natural-sounding speech in multiple languages. It's ideal for creating voiceovers, audiobooks, and audio content.",
     "shortDescription": "AI voice synthesis and text-to-speech platform",
     "category": "audio-generation",
-    "tags": ["voice-synthesis", "text-to-speech", "audio", "voiceover"],
+    "tags": [
+      "voice-synthesis",
+      "text-to-speech",
+      "audio",
+      "voiceover"
+    ],
     "url": "https://elevenlabs.io",
     "pricing": "freemium",
-    "features": ["Voice cloning", "Multiple languages", "Natural voices", "Voice library"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=ElevenLabs%20interface&image_size=landscape_16_9",
-    "rating": 4.7,
-    "featured": false,
+    "features": [
+      "Voice cloning",
+      "Multiple languages",
+      "Natural voices",
+      "Voice library"
+    ],
+    "imageUrl": "/images/tools/eleven-labs.jpg",
+    "featured": true,
     "dateAdded": "2024-01-28",
     "lastUpdated": "2024-03-22"
   },
@@ -261,12 +408,21 @@
     "description": "Murf.ai is an AI-powered text-to-speech platform that creates realistic voiceovers for videos, presentations, and e-learning content. It offers a variety of natural-sounding AI voices.",
     "shortDescription": "AI voiceover generator for videos and presentations",
     "category": "audio-generation",
-    "tags": ["voiceover", "text-to-speech", "video", "presentation"],
+    "tags": [
+      "voiceover",
+      "text-to-speech",
+      "video",
+      "presentation"
+    ],
     "url": "https://murf.ai",
     "pricing": "freemium",
-    "features": ["AI voices", "Voice customization", "Multiple languages", "Video editing"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Murf.ai%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "AI voices",
+      "Voice customization",
+      "Multiple languages",
+      "Video editing"
+    ],
+    "imageUrl": "/images/tools/murf-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
     "lastUpdated": "2024-03-18"
@@ -277,13 +433,22 @@
     "description": "Suno AI creates original music and songs using artificial intelligence. Users can generate full songs with vocals and instrumentation from simple text prompts, making music creation accessible to everyone.",
     "shortDescription": "AI music and song generation platform",
     "category": "audio-generation",
-    "tags": ["music-generation", "ai-music", "song-creation", "audio"],
+    "tags": [
+      "music-generation",
+      "ai-music",
+      "song-creation",
+      "audio"
+    ],
     "url": "https://suno.ai",
     "pricing": "freemium",
-    "features": ["Song generation", "Music composition", "Vocals", "Multiple genres"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Suno%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": false,
+    "features": [
+      "Song generation",
+      "Music composition",
+      "Vocals",
+      "Multiple genres"
+    ],
+    "imageUrl": "/images/tools/suno-ai.jpg",
+    "featured": true,
     "dateAdded": "2024-03-01",
     "lastUpdated": "2024-03-28"
   },
@@ -293,13 +458,22 @@
     "description": "Notion AI is an integrated AI assistant within Notion that helps you write faster, think bigger, and augment your creativity. It can generate content, summarize notes, and assist with brainstorming.",
     "shortDescription": "AI assistant integrated into Notion workspace",
     "category": "productivity",
-    "tags": ["productivity", "notes", "writing", "notion"],
+    "tags": [
+      "productivity",
+      "notes",
+      "writing",
+      "notion"
+    ],
     "url": "https://notion.so/product/ai",
     "pricing": "paid",
-    "features": ["Content generation", "Summarization", "Brainstorming", "Translation"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Notion%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": false,
+    "features": [
+      "Content generation",
+      "Summarization",
+      "Brainstorming",
+      "Translation"
+    ],
+    "imageUrl": "/images/tools/notion-ai.jpg",
+    "featured": true,
     "dateAdded": "2024-02-25",
     "lastUpdated": "2024-03-20"
   },
@@ -309,12 +483,21 @@
     "description": "Perplexity AI is an AI-powered search engine and research tool that provides direct answers to questions with citations. It combines search capabilities with AI to deliver comprehensive research results.",
     "shortDescription": "AI-powered search engine with real-time information",
     "category": "research-tools",
-    "tags": ["search", "research", "ai-search", "information"],
+    "tags": [
+      "search",
+      "research",
+      "ai-search",
+      "information"
+    ],
     "url": "https://perplexity.ai",
     "pricing": "freemium",
-    "features": ["AI search", "Cited sources", "Real-time data", "Follow-up questions"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Perplexity%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.7,
+    "features": [
+      "AI search",
+      "Cited sources",
+      "Real-time data",
+      "Follow-up questions"
+    ],
+    "imageUrl": "/images/tools/perplexity-ai.jpg",
     "featured": true,
     "dateAdded": "2024-01-22",
     "lastUpdated": "2024-03-26"
@@ -325,13 +508,22 @@
     "description": "Microsoft Copilot is an AI assistant integrated across Microsoft products including Windows, Office, and Edge. It helps with writing, coding, data analysis, and productivity tasks within the Microsoft ecosystem.",
     "shortDescription": "AI assistant integrated across Microsoft products",
     "category": "productivity",
-    "tags": ["microsoft", "productivity", "office", "windows"],
+    "tags": [
+      "microsoft",
+      "productivity",
+      "office",
+      "windows"
+    ],
     "url": "https://copilot.microsoft.com",
     "pricing": "freemium",
-    "features": ["Microsoft integration", "Writing assistance", "Data analysis", "Image generation"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Microsoft%20Copilot%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "Microsoft integration",
+      "Writing assistance",
+      "Data analysis",
+      "Image generation"
+    ],
+    "imageUrl": "/images/tools/microsoft-copilot.jpg",
+    "featured": false,
     "dateAdded": "2024-02-01",
     "lastUpdated": "2024-03-24"
   },
@@ -341,13 +533,22 @@
     "description": "Leonardo AI is a creative AI platform that specializes in generating production-quality images and assets. It offers tools for image generation, editing, and creating consistent visual content for various industries.",
     "shortDescription": "AI image generation platform for creative professionals",
     "category": "image-generation",
-    "tags": ["image-generation", "creative", "design", "ai-art"],
+    "tags": [
+      "image-generation",
+      "creative",
+      "design",
+      "ai-art"
+    ],
     "url": "https://leonardo.ai",
     "pricing": "freemium",
-    "features": ["Image generation", "Model fine-tuning", "Canvas editing", "Texture generation"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Leonardo%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "Image generation",
+      "Model fine-tuning",
+      "Canvas editing",
+      "Texture generation"
+    ],
+    "imageUrl": "/images/tools/leonardo-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-01-15",
     "lastUpdated": "2024-03-20"
   },
@@ -357,13 +558,22 @@
     "description": "Ideogram is an AI image generation tool that excels at rendering text within images. It's particularly good at creating typography, logos, and designs that require accurate text rendering.",
     "shortDescription": "AI image generator specializing in text rendering",
     "category": "image-generation",
-    "tags": ["image-generation", "text-rendering", "design", "typography"],
+    "tags": [
+      "image-generation",
+      "text-rendering",
+      "design",
+      "typography"
+    ],
     "url": "https://ideogram.ai",
     "pricing": "freemium",
-    "features": ["Text rendering", "Logo design", "High quality", "Creative styles"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Ideogram%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "Text rendering",
+      "Logo design",
+      "High quality",
+      "Creative styles"
+    ],
+    "imageUrl": "/images/tools/ideogram.jpg",
+    "featured": false,
     "dateAdded": "2024-02-10",
     "lastUpdated": "2024-03-22"
   },
@@ -373,13 +583,22 @@
     "description": "Synthesia is an AI video generation platform that creates videos with AI avatars. Users can generate professional videos in multiple languages without cameras, actors, or microphones.",
     "shortDescription": "AI video generation with realistic avatars",
     "category": "video-generation",
-    "tags": ["video-generation", "avatar", "ai-video", "enterprise"],
+    "tags": [
+      "video-generation",
+      "avatar",
+      "ai-video",
+      "enterprise"
+    ],
     "url": "https://synthesia.io",
     "pricing": "paid",
-    "features": ["AI avatars", "Multi-language", "Video templates", "Custom branding"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Synthesia%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "AI avatars",
+      "Multi-language",
+      "Video templates",
+      "Custom branding"
+    ],
+    "imageUrl": "/images/tools/synthesia.jpg",
+    "featured": false,
     "dateAdded": "2024-01-18",
     "lastUpdated": "2024-03-25"
   },
@@ -389,13 +608,22 @@
     "description": "HeyGen is an AI video generator that creates professional videos with realistic AI avatars. It enables users to create spokesperson videos without filming, offering customizable avatars and voices.",
     "shortDescription": "AI video creation with customizable avatars",
     "category": "video-generation",
-    "tags": ["video-generation", "avatar", "ai-video", "marketing"],
+    "tags": [
+      "video-generation",
+      "avatar",
+      "ai-video",
+      "marketing"
+    ],
     "url": "https://heygen.com",
     "pricing": "freemium",
-    "features": ["AI avatars", "Voice cloning", "Multi-language", "Video templates"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=HeyGen%20interface&image_size=landscape_16_9",
-    "rating": 4.7,
-    "featured": true,
+    "features": [
+      "AI avatars",
+      "Voice cloning",
+      "Multi-language",
+      "Video templates"
+    ],
+    "imageUrl": "/images/tools/heygen.jpg",
+    "featured": false,
     "dateAdded": "2024-02-05",
     "lastUpdated": "2024-03-28"
   },
@@ -405,12 +633,21 @@
     "description": "InVideo is an AI-powered video creation platform that helps users create professional videos quickly. It offers templates, stock footage, and AI features for generating and editing video content.",
     "shortDescription": "AI video editor and creator with templates",
     "category": "video-generation",
-    "tags": ["video-generation", "video-editing", "templates", "marketing"],
+    "tags": [
+      "video-generation",
+      "video-editing",
+      "templates",
+      "marketing"
+    ],
     "url": "https://invideo.io",
     "pricing": "freemium",
-    "features": ["Video templates", "AI editing", "Stock footage", "Text to video"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=InVideo%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Video templates",
+      "AI editing",
+      "Stock footage",
+      "Text to video"
+    ],
+    "imageUrl": "/images/tools/invideo.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
     "lastUpdated": "2024-03-20"
@@ -421,13 +658,22 @@
     "description": "Descript is an AI-powered video and podcast editor that makes editing as easy as editing a document. It offers transcription, overdub, and automatic editing features for audio and video content.",
     "shortDescription": "AI-powered video and podcast editor",
     "category": "video-generation",
-    "tags": ["video-editing", "podcast", "transcription", "audio"],
+    "tags": [
+      "video-editing",
+      "podcast",
+      "transcription",
+      "audio"
+    ],
     "url": "https://descript.com",
     "pricing": "freemium",
-    "features": ["Transcription", "Overdub", "Screen recording", "Automatic editing"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Descript%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "Transcription",
+      "Overdub",
+      "Screen recording",
+      "Automatic editing"
+    ],
+    "imageUrl": "/images/tools/descript.jpg",
+    "featured": false,
     "dateAdded": "2024-02-08",
     "lastUpdated": "2024-03-24"
   },
@@ -437,13 +683,22 @@
     "description": "OpenAI Whisper is an automatic speech recognition system that transcribes audio in multiple languages. It's designed to be highly accurate and can handle various audio qualities and accents.",
     "shortDescription": "AI-powered speech recognition and transcription",
     "category": "audio-generation",
-    "tags": ["speech-recognition", "transcription", "openai", "multilingual"],
+    "tags": [
+      "speech-recognition",
+      "transcription",
+      "openai",
+      "multilingual"
+    ],
     "url": "https://openai.com/research/whisper",
     "pricing": "free",
-    "features": ["Speech recognition", "Multilingual", "High accuracy", "Open source"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=OpenAI%20Whisper%20interface&image_size=landscape_16_9",
-    "rating": 4.7,
-    "featured": true,
+    "features": [
+      "Speech recognition",
+      "Multilingual",
+      "High accuracy",
+      "Open source"
+    ],
+    "imageUrl": "/images/tools/whisper.jpg",
+    "featured": false,
     "dateAdded": "2024-01-12",
     "lastUpdated": "2024-03-18"
   },
@@ -453,12 +708,21 @@
     "description": "Play.ht is an AI text-to-speech platform that creates ultra-realistic voiceovers. It offers a wide range of AI voices and is used for creating podcasts, audiobooks, and video voiceovers.",
     "shortDescription": "Ultra-realistic AI text-to-speech generator",
     "category": "audio-generation",
-    "tags": ["text-to-speech", "voiceover", "audio", "podcast"],
+    "tags": [
+      "text-to-speech",
+      "voiceover",
+      "audio",
+      "podcast"
+    ],
     "url": "https://play.ht",
     "pricing": "freemium",
-    "features": ["Realistic voices", "Voice cloning", "Multiple languages", "Audio player"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Play.ht%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Realistic voices",
+      "Voice cloning",
+      "Multiple languages",
+      "Audio player"
+    ],
+    "imageUrl": "/images/tools/playht.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
     "lastUpdated": "2024-03-22"
@@ -469,12 +733,21 @@
     "description": "Resemble AI is a voice AI platform that creates realistic synthetic voices. It offers voice cloning, voice conversion, and AI voice generation for various applications including entertainment and enterprise.",
     "shortDescription": "AI voice cloning and synthesis platform",
     "category": "audio-generation",
-    "tags": ["voice-cloning", "voice-synthesis", "audio", "enterprise"],
+    "tags": [
+      "voice-cloning",
+      "voice-synthesis",
+      "audio",
+      "enterprise"
+    ],
     "url": "https://resemble.ai",
     "pricing": "paid",
-    "features": ["Voice cloning", "Voice conversion", "Enterprise ready", "API access"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Resemble%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Voice cloning",
+      "Voice conversion",
+      "Enterprise ready",
+      "API access"
+    ],
+    "imageUrl": "/images/tools/resemble-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
     "lastUpdated": "2024-03-15"
@@ -485,12 +758,21 @@
     "description": "Tabnine is an AI code completion tool that helps developers write code faster. It supports multiple programming languages and IDEs, providing intelligent code suggestions based on context.",
     "shortDescription": "AI code completion assistant for developers",
     "category": "code-assistant",
-    "tags": ["coding", "code-completion", "developer-tools", "ide"],
+    "tags": [
+      "coding",
+      "code-completion",
+      "developer-tools",
+      "ide"
+    ],
     "url": "https://tabnine.com",
     "pricing": "freemium",
-    "features": ["Code completion", "Multi-language", "IDE integration", "Privacy focused"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Tabnine%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Code completion",
+      "Multi-language",
+      "IDE integration",
+      "Privacy focused"
+    ],
+    "imageUrl": "/images/tools/tabnine.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
     "lastUpdated": "2024-03-20"
@@ -501,12 +783,21 @@
     "description": "Replit GhostWriter is an AI coding assistant integrated into the Replit IDE. It helps developers write, debug, and understand code with real-time suggestions and explanations.",
     "shortDescription": "AI coding assistant in Replit IDE",
     "category": "code-assistant",
-    "tags": ["coding", "ide", "ai-assistant", "replit"],
+    "tags": [
+      "coding",
+      "ide",
+      "ai-assistant",
+      "replit"
+    ],
     "url": "https://replit.com/ai",
     "pricing": "freemium",
-    "features": ["Code completion", "Debugging help", "Code explanation", "Browser-based"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Replit%20GhostWriter%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Code completion",
+      "Debugging help",
+      "Code explanation",
+      "Browser-based"
+    ],
+    "imageUrl": "/images/tools/replit-ghostwriter.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
     "lastUpdated": "2024-03-25"
@@ -517,12 +808,21 @@
     "description": "Amazon CodeWhisperer is an AI coding companion that provides code recommendations based on context. It helps developers write code faster and more securely within their IDE.",
     "shortDescription": "AWS AI coding assistant with security focus",
     "category": "code-assistant",
-    "tags": ["coding", "aws", "developer-tools", "security"],
+    "tags": [
+      "coding",
+      "aws",
+      "developer-tools",
+      "security"
+    ],
     "url": "https://aws.amazon.com/codewhisperer",
     "pricing": "free",
-    "features": ["Code suggestions", "Security scans", "AWS integration", "Reference tracking"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Amazon%20CodeWhisperer%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Code suggestions",
+      "Security scans",
+      "AWS integration",
+      "Reference tracking"
+    ],
+    "imageUrl": "/images/tools/amazon-codewhisperer.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
     "lastUpdated": "2024-03-22"
@@ -533,12 +833,21 @@
     "description": "Wordtune is an AI writing assistant that helps you rewrite and improve your text. It offers suggestions for clarity, tone, and style, making your writing more effective and engaging.",
     "shortDescription": "AI writing assistant for rewriting and improving text",
     "category": "writing-assistant",
-    "tags": ["writing", "rewriting", "editing", "grammar"],
+    "tags": [
+      "writing",
+      "rewriting",
+      "editing",
+      "grammar"
+    ],
     "url": "https://wordtune.com",
     "pricing": "freemium",
-    "features": ["Rewriting", "Tone adjustment", "Sentence expansion", "Grammar correction"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Wordtune%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Rewriting",
+      "Tone adjustment",
+      "Sentence expansion",
+      "Grammar correction"
+    ],
+    "imageUrl": "/images/tools/wordtune.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
     "lastUpdated": "2024-03-20"
@@ -549,12 +858,21 @@
     "description": "ProWritingAid is a comprehensive writing assistant that checks grammar, style, and readability. It offers in-depth analysis and suggestions for improving writing across various genres and formats.",
     "shortDescription": "Comprehensive writing assistant for style and grammar",
     "category": "writing-assistant",
-    "tags": ["writing", "grammar", "editing", "style"],
+    "tags": [
+      "writing",
+      "grammar",
+      "editing",
+      "style"
+    ],
     "url": "https://prowritingaid.com",
     "pricing": "freemium",
-    "features": ["Grammar checking", "Style analysis", "Readability score", "Writing reports"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=ProWritingAid%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Grammar checking",
+      "Style analysis",
+      "Readability score",
+      "Writing reports"
+    ],
+    "imageUrl": "/images/tools/prowritingaid.jpg",
     "featured": false,
     "dateAdded": "2024-01-30",
     "lastUpdated": "2024-03-18"
@@ -565,12 +883,21 @@
     "description": "Hemingway Editor is a writing tool that helps you make your writing bold and clear. It highlights complex sentences, passive voice, and common errors to improve readability.",
     "shortDescription": "Writing tool for clear and bold prose",
     "category": "writing-assistant",
-    "tags": ["writing", "editing", "readability", "clarity"],
+    "tags": [
+      "writing",
+      "editing",
+      "readability",
+      "clarity"
+    ],
     "url": "https://hemingwayapp.com",
     "pricing": "free",
-    "features": ["Readability scoring", "Highlighting issues", "Writing tips", "Simple interface"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Hemingway%20Editor%20interface&image_size=landscape_16_9",
-    "rating": 4.2,
+    "features": [
+      "Readability scoring",
+      "Highlighting issues",
+      "Writing tips",
+      "Simple interface"
+    ],
+    "imageUrl": "/images/tools/hemingway-editor.jpg",
     "featured": false,
     "dateAdded": "2024-02-22",
     "lastUpdated": "2024-03-25"
@@ -581,12 +908,21 @@
     "description": "Uizard is an AI-powered design tool that helps you create wireframes, mockups, and prototypes quickly. It can transform hand-drawn sketches into digital designs automatically.",
     "shortDescription": "AI design tool for wireframes and mockups",
     "category": "design-tools",
-    "tags": ["design", "wireframing", "mockups", "prototyping"],
+    "tags": [
+      "design",
+      "wireframing",
+      "mockups",
+      "prototyping"
+    ],
     "url": "https://uizard.io",
     "pricing": "freemium",
-    "features": ["Sketch to design", "Wireframe generation", "UI components", "Prototyping"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Uizard%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Sketch to design",
+      "Wireframe generation",
+      "UI components",
+      "Prototyping"
+    ],
+    "imageUrl": "/images/tools/uizard.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
     "lastUpdated": "2024-03-22"
@@ -597,13 +933,22 @@
     "description": "Galileo AI is a generative AI tool for UI design that creates editable UI designs from text descriptions. It helps designers ideate and create interfaces quickly using natural language.",
     "shortDescription": "AI UI design generator from text descriptions",
     "category": "design-tools",
-    "tags": ["ui-design", "generative-ai", "interface-design", "prototyping"],
+    "tags": [
+      "ui-design",
+      "generative-ai",
+      "interface-design",
+      "prototyping"
+    ],
     "url": "https://usegalileo.ai",
     "pricing": "freemium",
-    "features": ["Text to UI", "Design editing", "Component library", "Rapid prototyping"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Galileo%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "Text to UI",
+      "Design editing",
+      "Component library",
+      "Rapid prototyping"
+    ],
+    "imageUrl": "/images/tools/galileo-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-02-10",
     "lastUpdated": "2024-03-26"
   },
@@ -613,12 +958,21 @@
     "description": "Designs.ai is an integrated AI platform for creating designs, videos, and mockups. It offers tools for logo design, video creation, and graphic design using artificial intelligence.",
     "shortDescription": "AI platform for design, video, and mockup creation",
     "category": "design-tools",
-    "tags": ["design", "video-creation", "logo-maker", "mockups"],
+    "tags": [
+      "design",
+      "video-creation",
+      "logo-maker",
+      "mockups"
+    ],
     "url": "https://designs.ai",
     "pricing": "freemium",
-    "features": ["Logo maker", "Video creator", "Design tools", "Mockup generator"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Designs.ai%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Logo maker",
+      "Video creator",
+      "Design tools",
+      "Mockup generator"
+    ],
+    "imageUrl": "/images/tools/designs-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-18",
     "lastUpdated": "2024-03-20"
@@ -629,13 +983,22 @@
     "description": "Adobe Firefly is Adobe's generative AI tool for creating images, effects, and designs. It integrates with Adobe Creative Cloud and offers features for image generation, editing, and creative effects.",
     "shortDescription": "Adobe's generative AI for creative workflows",
     "category": "design-tools",
-    "tags": ["adobe", "image-generation", "design", "creative-cloud"],
+    "tags": [
+      "adobe",
+      "image-generation",
+      "design",
+      "creative-cloud"
+    ],
     "url": "https://firefly.adobe.com",
     "pricing": "freemium",
-    "features": ["Image generation", "Generative fill", "Text effects", "Adobe integration"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Adobe%20Firefly%20interface&image_size=landscape_16_9",
-    "rating": 4.7,
-    "featured": true,
+    "features": [
+      "Image generation",
+      "Generative fill",
+      "Text effects",
+      "Adobe integration"
+    ],
+    "imageUrl": "/images/tools/adobe-firefly.jpg",
+    "featured": false,
     "dateAdded": "2024-02-01",
     "lastUpdated": "2024-03-28"
   },
@@ -645,12 +1008,21 @@
     "description": "Bing Image Creator is Microsoft's AI image generation tool powered by DALL-E. It allows users to create images from text descriptions directly in Bing and Microsoft Edge.",
     "shortDescription": "Microsoft's AI image generator using DALL-E",
     "category": "image-generation",
-    "tags": ["microsoft", "image-generation", "dall-e", "creative"],
+    "tags": [
+      "microsoft",
+      "image-generation",
+      "dall-e",
+      "creative"
+    ],
     "url": "https://bing.com/images/create",
     "pricing": "free",
-    "features": ["Text to image", "DALL-E powered", "Easy to use", "Microsoft integration"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Bing%20Image%20Creator%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Text to image",
+      "DALL-E powered",
+      "Easy to use",
+      "Microsoft integration"
+    ],
+    "imageUrl": "/images/tools/bing-image-creator.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
     "lastUpdated": "2024-03-22"
@@ -661,13 +1033,22 @@
     "description": "Elicit is an AI research assistant that helps automate research workflows. It can find relevant papers, summarize key information, and extract data from scientific literature.",
     "shortDescription": "AI research assistant for literature review",
     "category": "research-tools",
-    "tags": ["research", "literature-review", "academic", "paper-analysis"],
+    "tags": [
+      "research",
+      "literature-review",
+      "academic",
+      "paper-analysis"
+    ],
     "url": "https://elicit.com",
     "pricing": "freemium",
-    "features": ["Literature search", "Paper summarization", "Data extraction", "Research workflows"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Elicit%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "Literature search",
+      "Paper summarization",
+      "Data extraction",
+      "Research workflows"
+    ],
+    "imageUrl": "/images/tools/elicit.jpg",
+    "featured": false,
     "dateAdded": "2024-02-08",
     "lastUpdated": "2024-03-24"
   },
@@ -677,13 +1058,22 @@
     "description": "Consensus is an AI-powered search engine for scientific research. It helps users find and understand academic papers, providing direct answers backed by scientific evidence.",
     "shortDescription": "AI search engine for scientific research",
     "category": "research-tools",
-    "tags": ["research", "scientific-search", "academic", "evidence-based"],
+    "tags": [
+      "research",
+      "scientific-search",
+      "academic",
+      "evidence-based"
+    ],
     "url": "https://consensus.app",
     "pricing": "freemium",
-    "features": ["Scientific search", "Paper analysis", "Evidence extraction", "Citation management"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Consensus%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "Scientific search",
+      "Paper analysis",
+      "Evidence extraction",
+      "Citation management"
+    ],
+    "imageUrl": "/images/tools/consensus.jpg",
+    "featured": false,
     "dateAdded": "2024-01-28",
     "lastUpdated": "2024-03-26"
   },
@@ -693,12 +1083,21 @@
     "description": "Scite.ai is an AI-powered platform that helps researchers discover and understand scientific articles. It shows how publications have been cited, providing context for research findings.",
     "shortDescription": "AI tool for analyzing scientific citations",
     "category": "research-tools",
-    "tags": ["research", "citations", "academic", "paper-analysis"],
+    "tags": [
+      "research",
+      "citations",
+      "academic",
+      "paper-analysis"
+    ],
     "url": "https://scite.ai",
     "pricing": "freemium",
-    "features": ["Citation analysis", "Smart citations", "Research discovery", "Reference checking"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Scite.ai%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Citation analysis",
+      "Smart citations",
+      "Research discovery",
+      "Reference checking"
+    ],
+    "imageUrl": "/images/tools/scite-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
     "lastUpdated": "2024-03-20"
@@ -709,12 +1108,21 @@
     "description": "Semantic Scholar is a free AI-powered research tool for finding academic papers. It uses AI to understand research papers and helps scholars discover relevant scientific literature.",
     "shortDescription": "AI-powered academic search engine",
     "category": "research-tools",
-    "tags": ["research", "academic-search", "papers", "ai-powered"],
+    "tags": [
+      "research",
+      "academic-search",
+      "papers",
+      "ai-powered"
+    ],
     "url": "https://semanticscholar.org",
     "pricing": "free",
-    "features": ["Paper search", "AI understanding", "Citation graph", "Research feeds"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Semantic%20Scholar%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Paper search",
+      "AI understanding",
+      "Citation graph",
+      "Research feeds"
+    ],
+    "imageUrl": "/images/tools/semantic-scholar.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
     "lastUpdated": "2024-03-22"
@@ -725,13 +1133,22 @@
     "description": "Otter.ai is an AI meeting assistant that records and transcribes meetings in real-time. It generates notes, captures slides, and creates searchable transcripts for easy reference.",
     "shortDescription": "AI meeting transcription and notes assistant",
     "category": "productivity",
-    "tags": ["transcription", "meetings", "notes", "collaboration"],
+    "tags": [
+      "transcription",
+      "meetings",
+      "notes",
+      "collaboration"
+    ],
     "url": "https://otter.ai",
     "pricing": "freemium",
-    "features": ["Meeting transcription", "Real-time notes", "Slide capture", "Searchable transcripts"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Otter.ai%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "Meeting transcription",
+      "Real-time notes",
+      "Slide capture",
+      "Searchable transcripts"
+    ],
+    "imageUrl": "/images/tools/otter-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-02-05",
     "lastUpdated": "2024-03-24"
   },
@@ -741,12 +1158,21 @@
     "description": "Fireflies.ai is an AI voice assistant that records, transcribes, and summarizes meetings. It integrates with popular video conferencing platforms to automate meeting documentation.",
     "shortDescription": "AI meeting recorder and transcription tool",
     "category": "productivity",
-    "tags": ["transcription", "meetings", "voice-assistant", "automation"],
+    "tags": [
+      "transcription",
+      "meetings",
+      "voice-assistant",
+      "automation"
+    ],
     "url": "https://fireflies.ai",
     "pricing": "freemium",
-    "features": ["Meeting recording", "AI transcription", "Summarization", "Integration"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Fireflies.ai%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Meeting recording",
+      "AI transcription",
+      "Summarization",
+      "Integration"
+    ],
+    "imageUrl": "/images/tools/fireflies-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
     "lastUpdated": "2024-03-20"
@@ -757,13 +1183,22 @@
     "description": "Reclaim.ai is an AI calendar assistant that automatically schedules your tasks, habits, and breaks. It optimizes your calendar to protect time for important work and personal commitments.",
     "shortDescription": "AI calendar assistant for smart scheduling",
     "category": "productivity",
-    "tags": ["calendar", "scheduling", "time-management", "automation"],
+    "tags": [
+      "calendar",
+      "scheduling",
+      "time-management",
+      "automation"
+    ],
     "url": "https://reclaim.ai",
     "pricing": "freemium",
-    "features": ["Smart scheduling", "Calendar optimization", "Habit tracking", "Meeting protection"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Reclaim.ai%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "Smart scheduling",
+      "Calendar optimization",
+      "Habit tracking",
+      "Meeting protection"
+    ],
+    "imageUrl": "/images/tools/reclaim-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-02-12",
     "lastUpdated": "2024-03-26"
   },
@@ -773,13 +1208,22 @@
     "description": "Motion is an AI-powered productivity tool that automatically plans your day. It schedules tasks, manages projects, and optimizes your calendar to maximize productivity.",
     "shortDescription": "AI calendar and task manager that plans your day",
     "category": "productivity",
-    "tags": ["calendar", "task-management", "productivity", "planning"],
+    "tags": [
+      "calendar",
+      "task-management",
+      "productivity",
+      "planning"
+    ],
     "url": "https://usemotion.com",
     "pricing": "paid",
-    "features": ["Auto scheduling", "Task management", "Calendar sync", "Priority optimization"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Motion%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "Auto scheduling",
+      "Task management",
+      "Calendar sync",
+      "Priority optimization"
+    ],
+    "imageUrl": "/images/tools/motion-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-01-30",
     "lastUpdated": "2024-03-28"
   },
@@ -789,13 +1233,22 @@
     "description": "Surfer SEO is an AI-powered SEO tool that helps optimize content for search engines. It analyzes top-ranking pages and provides recommendations for improving your content's SEO performance.",
     "shortDescription": "AI SEO tool for content optimization",
     "category": "marketing",
-    "tags": ["seo", "content-optimization", "marketing", "keyword-research"],
+    "tags": [
+      "seo",
+      "content-optimization",
+      "marketing",
+      "keyword-research"
+    ],
     "url": "https://surferseo.com",
     "pricing": "paid",
-    "features": ["Content editor", "SERP analysis", "Keyword research", "SEO audit"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Surfer%20SEO%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "Content editor",
+      "SERP analysis",
+      "Keyword research",
+      "SEO audit"
+    ],
+    "imageUrl": "/images/tools/surfer-seo.jpg",
+    "featured": false,
     "dateAdded": "2024-02-08",
     "lastUpdated": "2024-03-24"
   },
@@ -805,12 +1258,21 @@
     "description": "Clearscope is an AI content optimization platform that helps you create SEO-optimized content. It analyzes search results to provide recommendations for keywords and content structure.",
     "shortDescription": "AI content optimization for SEO",
     "category": "marketing",
-    "tags": ["seo", "content-optimization", "marketing", "keyword-analysis"],
+    "tags": [
+      "seo",
+      "content-optimization",
+      "marketing",
+      "keyword-analysis"
+    ],
     "url": "https://clearscope.io",
     "pricing": "paid",
-    "features": ["Content optimization", "Keyword analysis", "Content grading", "Competitor analysis"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Clearscope%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Content optimization",
+      "Keyword analysis",
+      "Content grading",
+      "Competitor analysis"
+    ],
+    "imageUrl": "/images/tools/clearscope.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
     "lastUpdated": "2024-03-20"
@@ -821,12 +1283,21 @@
     "description": "MarketMuse is an AI content planning and optimization platform. It helps content teams create comprehensive, authoritative content that ranks well in search engines.",
     "shortDescription": "AI content strategy and planning platform",
     "category": "marketing",
-    "tags": ["content-strategy", "seo", "marketing", "planning"],
+    "tags": [
+      "content-strategy",
+      "seo",
+      "marketing",
+      "planning"
+    ],
     "url": "https://marketmuse.com",
     "pricing": "paid",
-    "features": ["Content planning", "Gap analysis", "Content briefs", "Performance tracking"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=MarketMuse%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Content planning",
+      "Gap analysis",
+      "Content briefs",
+      "Performance tracking"
+    ],
+    "imageUrl": "/images/tools/marketmuse.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
     "lastUpdated": "2024-03-22"
@@ -837,12 +1308,21 @@
     "description": "Phrasee is an AI platform for generating marketing language that resonates with audiences. It creates optimized subject lines, headlines, and copy for email and social media campaigns.",
     "shortDescription": "AI-powered marketing language generation",
     "category": "marketing",
-    "tags": ["marketing", "copywriting", "email", "optimization"],
+    "tags": [
+      "marketing",
+      "copywriting",
+      "email",
+      "optimization"
+    ],
     "url": "https://phrasee.co",
     "pricing": "paid",
-    "features": ["Language generation", "Email optimization", "A/B testing", "Brand voice"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Phrasee%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Language generation",
+      "Email optimization",
+      "A/B testing",
+      "Brand voice"
+    ],
+    "imageUrl": "/images/tools/phrasee.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
     "lastUpdated": "2024-03-18"
@@ -853,13 +1333,22 @@
     "description": "Drift is a conversational marketing platform with AI-powered chatbots. It helps businesses engage website visitors, qualify leads, and provide customer support through automated conversations.",
     "shortDescription": "AI chatbot for conversational marketing",
     "category": "marketing",
-    "tags": ["chatbot", "marketing", "sales", "conversational"],
+    "tags": [
+      "chatbot",
+      "marketing",
+      "sales",
+      "conversational"
+    ],
     "url": "https://drift.com",
     "pricing": "paid",
-    "features": ["AI chatbots", "Lead qualification", "Live chat", "CRM integration"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Drift%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "AI chatbots",
+      "Lead qualification",
+      "Live chat",
+      "CRM integration"
+    ],
+    "imageUrl": "/images/tools/drift.jpg",
+    "featured": false,
     "dateAdded": "2024-02-05",
     "lastUpdated": "2024-03-25"
   },
@@ -869,12 +1358,21 @@
     "description": "Coursebox is an AI-powered course creation platform that helps educators and trainers build courses quickly. It generates course structure, content, and assessments automatically.",
     "shortDescription": "AI course creator for educators",
     "category": "education",
-    "tags": ["education", "course-creation", "e-learning", "training"],
+    "tags": [
+      "education",
+      "course-creation",
+      "e-learning",
+      "training"
+    ],
     "url": "https://coursebox.io",
     "pricing": "freemium",
-    "features": ["Course generation", "Assessment creation", "Content suggestions", "Templates"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Coursebox%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Course generation",
+      "Assessment creation",
+      "Content suggestions",
+      "Templates"
+    ],
+    "imageUrl": "/images/tools/coursebox.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
     "lastUpdated": "2024-03-22"
@@ -885,13 +1383,22 @@
     "description": "Gradescope is an AI-powered grading platform that helps instructors grade assignments faster. It uses AI to group similar answers and streamline the grading process.",
     "shortDescription": "AI-assisted grading platform for educators",
     "category": "education",
-    "tags": ["education", "grading", "assessment", "academic"],
+    "tags": [
+      "education",
+      "grading",
+      "assessment",
+      "academic"
+    ],
     "url": "https://gradescope.com",
     "pricing": "freemium",
-    "features": ["AI grading", "Answer grouping", "Rubric creation", "Analytics"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Gradescope%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "AI grading",
+      "Answer grouping",
+      "Rubric creation",
+      "Analytics"
+    ],
+    "imageUrl": "/images/tools/gradescope.jpg",
+    "featured": false,
     "dateAdded": "2024-02-12",
     "lastUpdated": "2024-03-26"
   },
@@ -901,12 +1408,21 @@
     "description": "Squirrel AI is an adaptive learning platform that uses AI to personalize education. It creates individualized learning paths for students based on their performance and knowledge gaps.",
     "shortDescription": "AI adaptive learning system for personalized education",
     "category": "education",
-    "tags": ["education", "adaptive-learning", "personalization", "k-12"],
+    "tags": [
+      "education",
+      "adaptive-learning",
+      "personalization",
+      "k-12"
+    ],
     "url": "https://squirrelai.com",
     "pricing": "paid",
-    "features": ["Adaptive learning", "Personalized paths", "Knowledge mapping", "Progress tracking"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Squirrel%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.2,
+    "features": [
+      "Adaptive learning",
+      "Personalized paths",
+      "Knowledge mapping",
+      "Progress tracking"
+    ],
+    "imageUrl": "/images/tools/squirrel-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
     "lastUpdated": "2024-03-20"
@@ -917,12 +1433,21 @@
     "description": "Cognii provides AI-powered educational technology for assessment and tutoring. It uses natural language processing to evaluate written responses and provide personalized feedback.",
     "shortDescription": "AI assessment and tutoring for education",
     "category": "education",
-    "tags": ["education", "assessment", "tutoring", "nlp"],
+    "tags": [
+      "education",
+      "assessment",
+      "tutoring",
+      "nlp"
+    ],
     "url": "https://cognii.com",
     "pricing": "paid",
-    "features": ["Essay scoring", "Personalized feedback", "Tutoring", "Analytics"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cognii%20interface&image_size=landscape_16_9",
-    "rating": 4.1,
+    "features": [
+      "Essay scoring",
+      "Personalized feedback",
+      "Tutoring",
+      "Analytics"
+    ],
+    "imageUrl": "/images/tools/cognii.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
     "lastUpdated": "2024-03-24"
@@ -933,13 +1458,22 @@
     "description": "Julius AI is a data analysis platform that uses AI to analyze and visualize data. It enables users to ask questions about their data in natural language and get instant insights.",
     "shortDescription": "AI data analyst for natural language queries",
     "category": "data-analysis",
-    "tags": ["data-analysis", "visualization", "business-intelligence", "analytics"],
+    "tags": [
+      "data-analysis",
+      "visualization",
+      "business-intelligence",
+      "analytics"
+    ],
     "url": "https://julius.ai",
     "pricing": "freemium",
-    "features": ["Natural language queries", "Data visualization", "Statistical analysis", "Report generation"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Julius%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "Natural language queries",
+      "Data visualization",
+      "Statistical analysis",
+      "Report generation"
+    ],
+    "imageUrl": "/images/tools/julius-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-01-30",
     "lastUpdated": "2024-03-28"
   },
@@ -949,12 +1483,21 @@
     "description": "Obviously AI is an AI-powered data analytics platform that helps non-technical users build machine learning models. It enables quick predictions and insights from business data.",
     "shortDescription": "No-code AI for predictive analytics",
     "category": "data-analysis",
-    "tags": ["data-analysis", "machine-learning", "predictions", "no-code"],
+    "tags": [
+      "data-analysis",
+      "machine-learning",
+      "predictions",
+      "no-code"
+    ],
     "url": "https://obviously.ai",
     "pricing": "freemium",
-    "features": ["Predictive modeling", "No-code AI", "Data integration", "Real-time predictions"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Obviously%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Predictive modeling",
+      "No-code AI",
+      "Data integration",
+      "Real-time predictions"
+    ],
+    "imageUrl": "/images/tools/obviously-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
     "lastUpdated": "2024-03-22"
@@ -965,12 +1508,21 @@
     "description": "Akkio is a no-code AI platform for data analysis and prediction. It enables users to build and deploy machine learning models without coding, making AI accessible to business users.",
     "shortDescription": "No-code AI platform for data analysis",
     "category": "data-analysis",
-    "tags": ["data-analysis", "no-code", "machine-learning", "predictions"],
+    "tags": [
+      "data-analysis",
+      "no-code",
+      "machine-learning",
+      "predictions"
+    ],
     "url": "https://akkio.com",
     "pricing": "freemium",
-    "features": ["No-code ML", "Data analysis", "Predictions", "Visualization"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Akkio%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "No-code ML",
+      "Data analysis",
+      "Predictions",
+      "Visualization"
+    ],
+    "imageUrl": "/images/tools/akkio.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
     "lastUpdated": "2024-03-20"
@@ -981,12 +1533,21 @@
     "description": "MonkeyLearn is an AI platform for text analysis and data extraction. It helps businesses process and analyze text data using machine learning models for classification and extraction.",
     "shortDescription": "AI text analysis and data extraction platform",
     "category": "data-analysis",
-    "tags": ["text-analysis", "nlp", "data-extraction", "machine-learning"],
+    "tags": [
+      "text-analysis",
+      "nlp",
+      "data-extraction",
+      "machine-learning"
+    ],
     "url": "https://monkeylearn.com",
     "pricing": "freemium",
-    "features": ["Text classification", "Entity extraction", "Sentiment analysis", "API access"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=MonkeyLearn%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Text classification",
+      "Entity extraction",
+      "Sentiment analysis",
+      "API access"
+    ],
+    "imageUrl": "/images/tools/monkeylearn.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
     "lastUpdated": "2024-03-25"
@@ -997,13 +1558,22 @@
     "description": "Zapier AI integrates artificial intelligence into Zapier's automation platform. It helps users create automated workflows using natural language and AI-powered suggestions.",
     "shortDescription": "AI-powered automation and workflow builder",
     "category": "automation",
-    "tags": ["automation", "workflow", "integration", "no-code"],
+    "tags": [
+      "automation",
+      "workflow",
+      "integration",
+      "no-code"
+    ],
     "url": "https://zapier.com/ai",
     "pricing": "freemium",
-    "features": ["AI workflow creation", "Natural language automation", "App integration", "Smart suggestions"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zapier%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.7,
-    "featured": true,
+    "features": [
+      "AI workflow creation",
+      "Natural language automation",
+      "App integration",
+      "Smart suggestions"
+    ],
+    "imageUrl": "/images/tools/zapier-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-01-28",
     "lastUpdated": "2024-03-26"
   },
@@ -1013,13 +1583,22 @@
     "description": "Make is a visual automation platform that connects apps and automates workflows. It enables users to create complex automations without coding, integrating with hundreds of applications.",
     "shortDescription": "Visual automation platform for workflow integration",
     "category": "automation",
-    "tags": ["automation", "workflow", "integration", "no-code"],
+    "tags": [
+      "automation",
+      "workflow",
+      "integration",
+      "no-code"
+    ],
     "url": "https://make.com",
     "pricing": "freemium",
-    "features": ["Visual builder", "App integration", "Complex workflows", "API connector"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Make%20automation%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "Visual builder",
+      "App integration",
+      "Complex workflows",
+      "API connector"
+    ],
+    "imageUrl": "/images/tools/make.jpg",
+    "featured": false,
     "dateAdded": "2024-02-05",
     "lastUpdated": "2024-03-24"
   },
@@ -1029,12 +1608,21 @@
     "description": "Bardeen is an AI automation tool that helps automate repetitive tasks in the browser. It uses AI to create automations from natural language descriptions and manual actions.",
     "shortDescription": "AI browser automation for repetitive tasks",
     "category": "automation",
-    "tags": ["automation", "browser", "productivity", "no-code"],
+    "tags": [
+      "automation",
+      "browser",
+      "productivity",
+      "no-code"
+    ],
     "url": "https://bardeen.ai",
     "pricing": "freemium",
-    "features": ["Browser automation", "Natural language", "Task scheduling", "Data extraction"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Bardeen%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Browser automation",
+      "Natural language",
+      "Task scheduling",
+      "Data extraction"
+    ],
+    "imageUrl": "/images/tools/bardeen.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
     "lastUpdated": "2024-03-22"
@@ -1045,12 +1633,21 @@
     "description": "n8n is an open-source workflow automation tool that connects various services and APIs. It enables users to build automated workflows with a visual interface and extensive integration options.",
     "shortDescription": "Open-source workflow automation platform",
     "category": "automation",
-    "tags": ["automation", "workflow", "open-source", "integration"],
+    "tags": [
+      "automation",
+      "workflow",
+      "open-source",
+      "integration"
+    ],
     "url": "https://n8n.io",
     "pricing": "freemium",
-    "features": ["Open source", "Visual workflow", "Self-hosted", "API integration"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=n8n%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Open source",
+      "Visual workflow",
+      "Self-hosted",
+      "API integration"
+    ],
+    "imageUrl": "/images/tools/n8n.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
     "lastUpdated": "2024-03-28"
@@ -1061,12 +1658,21 @@
     "description": "Jasper Art is an AI image generation tool by Jasper. It creates unique images from text descriptions for marketing and content creation purposes.",
     "shortDescription": "AI image generator by Jasper for marketing",
     "category": "image-generation",
-    "tags": ["image-generation", "jasper", "marketing", "creative"],
+    "tags": [
+      "image-generation",
+      "jasper",
+      "marketing",
+      "creative"
+    ],
     "url": "https://jasper.ai/art",
     "pricing": "paid",
-    "features": ["Text to image", "Marketing focused", "High quality", "Brand consistency"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Jasper%20Art%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Text to image",
+      "Marketing focused",
+      "High quality",
+      "Brand consistency"
+    ],
+    "imageUrl": "/images/tools/jasper-art.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
     "lastUpdated": "2024-03-26"
@@ -1077,13 +1683,22 @@
     "description": "Chatsonic is an AI writing assistant by Writesonic that helps create content with real-time data. It can generate various types of content including blogs, ads, and social media posts.",
     "shortDescription": "AI writing assistant with real-time data",
     "category": "writing-assistant",
-    "tags": ["writing", "real-time", "content-creation", "chatbot"],
+    "tags": [
+      "writing",
+      "real-time",
+      "content-creation",
+      "chatbot"
+    ],
     "url": "https://writesonic.com/chatsonic",
     "pricing": "freemium",
-    "features": ["Real-time data", "Content generation", "Voice commands", "Image generation"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Chatsonic%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "Real-time data",
+      "Content generation",
+      "Voice commands",
+      "Image generation"
+    ],
+    "imageUrl": "/images/tools/chatsonic.jpg",
+    "featured": false,
     "dateAdded": "2024-01-28",
     "lastUpdated": "2024-03-28"
   },
@@ -1093,12 +1708,21 @@
     "description": "Moonbeam AI is a writing assistant specialized for long-form content. It helps writers create essays, articles, and stories with AI-powered suggestions and generation.",
     "shortDescription": "AI writing assistant for long-form content",
     "category": "writing-assistant",
-    "tags": ["writing", "long-form", "essays", "content-creation"],
+    "tags": [
+      "writing",
+      "long-form",
+      "essays",
+      "content-creation"
+    ],
     "url": "https://moonbeam.ai",
     "pricing": "freemium",
-    "features": ["Long-form writing", "Essay generation", "AI suggestions", "Multiple formats"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Moonbeam%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Long-form writing",
+      "Essay generation",
+      "AI suggestions",
+      "Multiple formats"
+    ],
+    "imageUrl": "/images/tools/moonbeam-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-20",
     "lastUpdated": "2024-03-24"
@@ -1109,12 +1733,21 @@
     "description": "Close is an AI-powered CRM and sales engagement platform. It helps sales teams manage leads, automate outreach, and close deals faster with intelligent automation.",
     "shortDescription": "AI CRM for sales teams",
     "category": "other",
-    "tags": ["crm", "sales", "automation", "productivity"],
+    "tags": [
+      "crm",
+      "sales",
+      "automation",
+      "productivity"
+    ],
     "url": "https://close.com",
     "pricing": "paid",
-    "features": ["AI-powered CRM", "Lead management", "Email automation", "Sales insights"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Close%20CRM%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
+    "features": [
+      "AI-powered CRM",
+      "Lead management",
+      "Email automation",
+      "Sales insights"
+    ],
+    "imageUrl": "/images/tools/close-chat.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
     "lastUpdated": "2024-03-22"
@@ -1125,12 +1758,21 @@
     "description": "People Data Labs provides AI-powered data enrichment APIs. It helps businesses enrich their data with accurate and up-to-date information using artificial intelligence.",
     "shortDescription": "AI data enrichment API",
     "category": "data-analysis",
-    "tags": ["data-enrichment", "api", "b2b", "data-quality"],
+    "tags": [
+      "data-enrichment",
+      "api",
+      "b2b",
+      "data-quality"
+    ],
     "url": "https://peopledatalabs.com",
     "pricing": "paid",
-    "features": ["Data enrichment", "API access", "Real-time updates", "Data verification"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=People%20Data%20Labs%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Data enrichment",
+      "API access",
+      "Real-time updates",
+      "Data verification"
+    ],
+    "imageUrl": "/images/tools/people-data-labs.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
     "lastUpdated": "2024-03-26"
@@ -1141,12 +1783,21 @@
     "description": "Lensa AI is a photo editing app that uses AI to enhance selfies and portraits. It offers features like background removal, retouching, and artistic filters.",
     "shortDescription": "AI photo editor for selfies and portraits",
     "category": "image-generation",
-    "tags": ["photo-editing", "ai-portraits", "selfie", "mobile"],
+    "tags": [
+      "photo-editing",
+      "ai-portraits",
+      "selfie",
+      "mobile"
+    ],
     "url": "https://lensa.ai",
     "pricing": "freemium",
-    "features": ["AI photo editing", "Portrait enhancement", "Background removal", "Artistic filters"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Lensa%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "AI photo editing",
+      "Portrait enhancement",
+      "Background removal",
+      "Artistic filters"
+    ],
+    "imageUrl": "/images/tools/lensa-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
     "lastUpdated": "2024-03-20"
@@ -1157,31 +1808,24 @@
     "description": "FaceApp is an AI-powered photo transformation app. It can change facial expressions, age, hairstyle, and apply various filters to photos using neural networks.",
     "shortDescription": "AI photo transformation and face editing",
     "category": "image-generation",
-    "tags": ["photo-editing", "face-transformation", "ai-filters", "mobile"],
+    "tags": [
+      "photo-editing",
+      "face-transformation",
+      "ai-filters",
+      "mobile"
+    ],
     "url": "https://faceapp.com",
     "pricing": "freemium",
-    "features": ["Face transformation", "Age progression", "Style filters", "Easy to use"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=FaceApp%20interface&image_size=landscape_16_9",
-    "rating": 4.2,
+    "features": [
+      "Face transformation",
+      "Age progression",
+      "Style filters",
+      "Easy to use"
+    ],
+    "imageUrl": "/images/tools/faceapp.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
     "lastUpdated": "2024-03-24"
-  },
-  {
-    "id": "resemble-clone",
-    "name": "Resemble Clone",
-    "description": "Resemble Clone is a voice cloning service by Resemble AI. It allows users to create custom AI voices from small audio samples for various applications.",
-    "shortDescription": "AI voice cloning from audio samples",
-    "category": "audio-generation",
-    "tags": ["voice-cloning", "custom-voices", "audio", "synthesis"],
-    "url": "https://resemble.ai/clone",
-    "pricing": "paid",
-    "features": ["Voice cloning", "Custom voice creation", "High fidelity", "API access"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Resemble%20Clone%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
-    "featured": false,
-    "dateAdded": "2024-01-30",
-    "lastUpdated": "2024-03-22"
   },
   {
     "id": "mem-ai",
@@ -1189,13 +1833,22 @@
     "description": "Mem AI is an AI-powered notes and knowledge management platform. It helps users organize, search, and connect their notes using artificial intelligence.",
     "shortDescription": "AI-powered notes and knowledge management",
     "category": "productivity",
-    "tags": ["notes", "knowledge-management", "organization", "search"],
+    "tags": [
+      "notes",
+      "knowledge-management",
+      "organization",
+      "search"
+    ],
     "url": "https://mem.ai",
     "pricing": "freemium",
-    "features": ["AI organization", "Smart search", "Knowledge graph", "Auto tagging"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Mem%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "AI organization",
+      "Smart search",
+      "Knowledge graph",
+      "Auto tagging"
+    ],
+    "imageUrl": "/images/tools/mem-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-02-18",
     "lastUpdated": "2024-03-26"
   },
@@ -1205,12 +1858,21 @@
     "description": "Reflect is an AI-powered note-taking app that helps users capture and connect ideas. It uses AI to link related notes and surface relevant information.",
     "shortDescription": "AI note-taking with intelligent linking",
     "category": "productivity",
-    "tags": ["notes", "productivity", "knowledge-management", "linking"],
+    "tags": [
+      "notes",
+      "productivity",
+      "knowledge-management",
+      "linking"
+    ],
     "url": "https://reflect.app",
     "pricing": "paid",
-    "features": ["AI linking", "Networked notes", "Backlinks", "Search"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Reflect%20notes%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "AI linking",
+      "Networked notes",
+      "Backlinks",
+      "Search"
+    ],
+    "imageUrl": "/images/tools/reflect-notes.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
     "lastUpdated": "2024-03-24"
@@ -1221,13 +1883,22 @@
     "description": "Tana is an AI-powered productivity and knowledge management tool. It combines notes, tasks, and databases with AI capabilities for intelligent organization.",
     "shortDescription": "AI productivity and knowledge tool",
     "category": "productivity",
-    "tags": ["productivity", "knowledge-management", "organization", "ai"],
+    "tags": [
+      "productivity",
+      "knowledge-management",
+      "organization",
+      "ai"
+    ],
     "url": "https://tana.inc",
     "pricing": "paid",
-    "features": ["AI organization", "Smart linking", "Supertags", "Flexible structure"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Tana%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "AI organization",
+      "Smart linking",
+      "Supertags",
+      "Flexible structure"
+    ],
+    "imageUrl": "/images/tools/tana.jpg",
+    "featured": false,
     "dateAdded": "2024-02-22",
     "lastUpdated": "2024-03-28"
   },
@@ -1237,12 +1908,21 @@
     "description": "Craft AI integrates artificial intelligence into the Craft document editor. It helps users write, edit, and format documents with AI-powered assistance.",
     "shortDescription": "AI writing in Craft documents",
     "category": "productivity",
-    "tags": ["writing", "documents", "productivity", "editor"],
+    "tags": [
+      "writing",
+      "documents",
+      "productivity",
+      "editor"
+    ],
     "url": "https://craft.do/ai",
     "pricing": "freemium",
-    "features": ["AI writing", "Document editing", "Formatting", "Templates"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Craft%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "AI writing",
+      "Document editing",
+      "Formatting",
+      "Templates"
+    ],
+    "imageUrl": "/images/tools/craft-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
     "lastUpdated": "2024-03-22"
@@ -1253,12 +1933,21 @@
     "description": "LoopGPT is an AI-powered autonomous agent system. It enables AI models to work autonomously through loops of thought and action to accomplish complex tasks.",
     "shortDescription": "Autonomous AI agent system",
     "category": "automation",
-    "tags": ["autonomous-agents", "automation", "ai-model", "developer-tools"],
+    "tags": [
+      "autonomous-agents",
+      "automation",
+      "ai-model",
+      "developer-tools"
+    ],
     "url": "https://loopgpt.com",
     "pricing": "freemium",
-    "features": ["Autonomous agents", "Loop-based execution", "Task automation", "API access"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=LoopGPT%20interface&image_size=landscape_16_9",
-    "rating": 4.2,
+    "features": [
+      "Autonomous agents",
+      "Loop-based execution",
+      "Task automation",
+      "API access"
+    ],
+    "imageUrl": "/images/tools/loopgpt.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
     "lastUpdated": "2024-03-25"
@@ -1269,12 +1958,21 @@
     "description": "BabyAGI is an AI-powered autonomous task management system. It uses AI to create, prioritize, and execute tasks autonomously based on objectives.",
     "shortDescription": "Autonomous task management AI",
     "category": "automation",
-    "tags": ["autonomous", "task-management", "ai-agent", "open-source"],
+    "tags": [
+      "autonomous",
+      "task-management",
+      "ai-agent",
+      "open-source"
+    ],
     "url": "https://github.com/yoheinakajima/babyagi",
     "pricing": "free",
-    "features": ["Autonomous tasks", "Task prioritization", "Open source", "AI-driven"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BabyAGI%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Autonomous tasks",
+      "Task prioritization",
+      "Open source",
+      "AI-driven"
+    ],
+    "imageUrl": "/images/tools/babyagi.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
     "lastUpdated": "2024-03-20"
@@ -1285,13 +1983,22 @@
     "description": "AutoGPT is an autonomous AI agent that can accomplish tasks by itself. It uses GPT-4 to plan and execute multi-step tasks without constant human guidance.",
     "shortDescription": "Autonomous AI agent for task execution",
     "category": "automation",
-    "tags": ["autonomous-agent", "gpt-4", "automation", "open-source"],
+    "tags": [
+      "autonomous-agent",
+      "gpt-4",
+      "automation",
+      "open-source"
+    ],
     "url": "https://github.com/Significant-Gravitas/Auto-GPT",
     "pricing": "free",
-    "features": ["Autonomous execution", "Self-prompting", "Task planning", "Open source"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=AutoGPT%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
-    "featured": true,
+    "features": [
+      "Autonomous execution",
+      "Self-prompting",
+      "Task planning",
+      "Open source"
+    ],
+    "imageUrl": "/images/tools/autogpt.jpg",
+    "featured": false,
     "dateAdded": "2024-02-05",
     "lastUpdated": "2024-03-24"
   },
@@ -1301,12 +2008,21 @@
     "description": "AgentGPT is a web platform for deploying autonomous AI agents. Users can configure AI agents to achieve goals by breaking them into tasks and executing them.",
     "shortDescription": "Platform for autonomous AI agents",
     "category": "automation",
-    "tags": ["autonomous-agents", "platform", "ai", "web-based"],
+    "tags": [
+      "autonomous-agents",
+      "platform",
+      "ai",
+      "web-based"
+    ],
     "url": "https://agentgpt.reworkd.ai",
     "pricing": "freemium",
-    "features": ["Agent deployment", "Task execution", "Web interface", "Goal setting"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=AgentGPT%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Agent deployment",
+      "Task execution",
+      "Web interface",
+      "Goal setting"
+    ],
+    "imageUrl": "/images/tools/agentgpt.jpg",
     "featured": false,
     "dateAdded": "2024-01-30",
     "lastUpdated": "2024-03-26"
@@ -1317,13 +2033,22 @@
     "description": "Superhuman AI brings artificial intelligence to email management. It helps users write faster, summarize threads, and manage their inbox more efficiently.",
     "shortDescription": "AI-powered email client for productivity",
     "category": "productivity",
-    "tags": ["email", "productivity", "ai-assistant", "communication"],
+    "tags": [
+      "email",
+      "productivity",
+      "ai-assistant",
+      "communication"
+    ],
     "url": "https://superhuman.com/ai",
     "pricing": "paid",
-    "features": ["AI email writing", "Smart summarization", "Auto replies", "Fast search"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Superhuman%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.7,
-    "featured": true,
+    "features": [
+      "AI email writing",
+      "Smart summarization",
+      "Auto replies",
+      "Fast search"
+    ],
+    "imageUrl": "/images/tools/superhuman-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-02-08",
     "lastUpdated": "2024-03-28"
   },
@@ -1333,12 +2058,21 @@
     "description": "Shortwave is an AI-powered email client designed for productivity. It uses AI to help users write, summarize, and organize their email communications.",
     "shortDescription": "AI email client for productivity",
     "category": "productivity",
-    "tags": ["email", "productivity", "ai-assistant", "organization"],
+    "tags": [
+      "email",
+      "productivity",
+      "ai-assistant",
+      "organization"
+    ],
     "url": "https://shortwave.com",
     "pricing": "freemium",
-    "features": ["AI writing", "Email summarization", "Smart organization", "Collaboration"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Shortwave%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "AI writing",
+      "Email summarization",
+      "Smart organization",
+      "Collaboration"
+    ],
+    "imageUrl": "/images/tools/shortwave.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
     "lastUpdated": "2024-03-24"
@@ -1349,12 +2083,21 @@
     "description": "Superseek is an AI-powered customer support platform. It helps businesses provide instant answers and support through AI-driven knowledge bases and chatbots.",
     "shortDescription": "AI customer support platform",
     "category": "other",
-    "tags": ["customer-support", "chatbot", "knowledge-base", "automation"],
+    "tags": [
+      "customer-support",
+      "chatbot",
+      "knowledge-base",
+      "automation"
+    ],
     "url": "https://superseek.ai",
     "pricing": "paid",
-    "features": ["AI chatbot", "Knowledge base", "Instant answers", "Multi-channel support"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Superseek%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "AI chatbot",
+      "Knowledge base",
+      "Instant answers",
+      "Multi-channel support"
+    ],
+    "imageUrl": "/images/tools/superseek.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
     "lastUpdated": "2024-03-22"
@@ -1365,12 +2108,21 @@
     "description": "ParallelDots provides AI solutions for retail and CPG industries. It offers computer vision and analytics tools for shelf monitoring and retail intelligence.",
     "shortDescription": "AI solutions for retail analytics",
     "category": "data-analysis",
-    "tags": ["retail", "computer-vision", "analytics", "cpg"],
+    "tags": [
+      "retail",
+      "computer-vision",
+      "analytics",
+      "cpg"
+    ],
     "url": "https://paralleldots.com",
     "pricing": "paid",
-    "features": ["Shelf monitoring", "Computer vision", "Retail analytics", "Image recognition"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=ParallelDots%20interface&image_size=landscape_16_9",
-    "rating": 4.2,
+    "features": [
+      "Shelf monitoring",
+      "Computer vision",
+      "Retail analytics",
+      "Image recognition"
+    ],
+    "imageUrl": "/images/tools/paralleldots.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
     "lastUpdated": "2024-03-20"
@@ -1381,13 +2133,22 @@
     "description": "Snorkel AI provides a platform for building AI applications with programmatic labeling. It helps enterprises create and manage training data for machine learning models.",
     "shortDescription": "Platform for AI data development",
     "category": "data-analysis",
-    "tags": ["data-labeling", "machine-learning", "enterprise", "ml-platform"],
+    "tags": [
+      "data-labeling",
+      "machine-learning",
+      "enterprise",
+      "ml-platform"
+    ],
     "url": "https://snorkel.ai",
     "pricing": "paid",
-    "features": ["Programmatic labeling", "Data management", "ML workflow", "Enterprise solution"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Snorkel%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "Programmatic labeling",
+      "Data management",
+      "ML workflow",
+      "Enterprise solution"
+    ],
+    "imageUrl": "/images/tools/snorkel-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-02-12",
     "lastUpdated": "2024-03-26"
   },
@@ -1397,12 +2158,21 @@
     "description": "Labelbox is an AI-powered data labeling platform. It helps teams create and manage training data for machine learning with intelligent labeling tools.",
     "shortDescription": "AI data labeling platform for ML",
     "category": "data-analysis",
-    "tags": ["data-labeling", "machine-learning", "training-data", "annotation"],
+    "tags": [
+      "data-labeling",
+      "machine-learning",
+      "training-data",
+      "annotation"
+    ],
     "url": "https://labelbox.com",
     "pricing": "freemium",
-    "features": ["Data labeling", "Annotation tools", "Team collaboration", "Quality assurance"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Labelbox%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Data labeling",
+      "Annotation tools",
+      "Team collaboration",
+      "Quality assurance"
+    ],
+    "imageUrl": "/images/tools/labelbox.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
     "lastUpdated": "2024-03-24"
@@ -1413,13 +2183,22 @@
     "description": "Scale AI provides an AI-powered data engine for AI applications. It offers data labeling, annotation, and management services for machine learning at scale.",
     "shortDescription": "AI data engine for machine learning",
     "category": "data-analysis",
-    "tags": ["data-labeling", "machine-learning", "enterprise", "scale"],
+    "tags": [
+      "data-labeling",
+      "machine-learning",
+      "enterprise",
+      "scale"
+    ],
     "url": "https://scale.com",
     "pricing": "paid",
-    "features": ["Data labeling", "Annotation", "Scale infrastructure", "Quality control"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Scale%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "Data labeling",
+      "Annotation",
+      "Scale infrastructure",
+      "Quality control"
+    ],
+    "imageUrl": "/images/tools/scale-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-02-01",
     "lastUpdated": "2024-03-28"
   },
@@ -1429,12 +2208,21 @@
     "description": "Roboflow is an AI-powered computer vision platform. It helps developers build, train, and deploy computer vision models with an easy-to-use interface.",
     "shortDescription": "Computer vision platform for developers",
     "category": "data-analysis",
-    "tags": ["computer-vision", "machine-learning", "developer-tools", "annotation"],
+    "tags": [
+      "computer-vision",
+      "machine-learning",
+      "developer-tools",
+      "annotation"
+    ],
     "url": "https://roboflow.com",
     "pricing": "freemium",
-    "features": ["Image annotation", "Model training", "Deployment", "API access"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Roboflow%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Image annotation",
+      "Model training",
+      "Deployment",
+      "API access"
+    ],
+    "imageUrl": "/images/tools/roboflow.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
     "lastUpdated": "2024-03-22"
@@ -1445,12 +2233,21 @@
     "description": "H2O.ai provides an open-source AI and machine learning platform. It helps organizations build and deploy AI models quickly with automated machine learning capabilities.",
     "shortDescription": "Open-source AI and ML platform",
     "category": "data-analysis",
-    "tags": ["machine-learning", "open-source", "automl", "enterprise"],
+    "tags": [
+      "machine-learning",
+      "open-source",
+      "automl",
+      "enterprise"
+    ],
     "url": "https://h2o.ai",
     "pricing": "freemium",
-    "features": ["AutoML", "Open source", "Model deployment", "Enterprise ready"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=H2O.ai%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "AutoML",
+      "Open source",
+      "Model deployment",
+      "Enterprise ready"
+    ],
+    "imageUrl": "/images/tools/h2o-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
     "lastUpdated": "2024-03-26"
@@ -1461,13 +2258,22 @@
     "description": "DataRobot is an AI-powered automated machine learning platform. It helps enterprises build, deploy, and manage AI models without needing deep ML expertise.",
     "shortDescription": "Automated machine learning platform",
     "category": "data-analysis",
-    "tags": ["automl", "enterprise", "machine-learning", "deployment"],
+    "tags": [
+      "automl",
+      "enterprise",
+      "machine-learning",
+      "deployment"
+    ],
     "url": "https://datarobot.com",
     "pricing": "paid",
-    "features": ["AutoML", "Model management", "Enterprise AI", "Deployment"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=DataRobot%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "AutoML",
+      "Model management",
+      "Enterprise AI",
+      "Deployment"
+    ],
+    "imageUrl": "/images/tools/data-robot.jpg",
+    "featured": false,
     "dateAdded": "2024-01-30",
     "lastUpdated": "2024-03-28"
   },
@@ -1477,12 +2283,21 @@
     "description": "BigQuery ML is Google Cloud's machine learning service integrated with BigQuery. It enables users to build and deploy ML models using SQL queries directly in BigQuery.",
     "shortDescription": "ML in BigQuery using SQL",
     "category": "data-analysis",
-    "tags": ["google-cloud", "machine-learning", "sql", "big-data"],
+    "tags": [
+      "google-cloud",
+      "machine-learning",
+      "sql",
+      "big-data"
+    ],
     "url": "https://cloud.google.com/bigquery-ml",
     "pricing": "paid",
-    "features": ["SQL-based ML", "BigQuery integration", "Scalable", "Easy deployment"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=BigQuery%20ML%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
+    "features": [
+      "SQL-based ML",
+      "BigQuery integration",
+      "Scalable",
+      "Easy deployment"
+    ],
+    "imageUrl": "/images/tools/bigquery-ml.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
     "lastUpdated": "2024-03-24"
@@ -1493,13 +2308,22 @@
     "description": "Amazon SageMaker is a fully managed machine learning service on AWS. It provides tools for building, training, and deploying ML models at scale.",
     "shortDescription": "AWS machine learning platform",
     "category": "data-analysis",
-    "tags": ["aws", "machine-learning", "ml-platform", "enterprise"],
+    "tags": [
+      "aws",
+      "machine-learning",
+      "ml-platform",
+      "enterprise"
+    ],
     "url": "https://aws.amazon.com/sagemaker",
     "pricing": "paid",
-    "features": ["Model building", "Training", "Deployment", "MLOps"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Amazon%20SageMaker%20interface&image_size=landscape_16_9",
-    "rating": 4.7,
-    "featured": true,
+    "features": [
+      "Model building",
+      "Training",
+      "Deployment",
+      "MLOps"
+    ],
+    "imageUrl": "/images/tools/sagemaker.jpg",
+    "featured": false,
     "dateAdded": "2024-01-18",
     "lastUpdated": "2024-03-26"
   },
@@ -1509,12 +2333,21 @@
     "description": "Comet is an AI platform for machine learning experimentation and model management. It helps teams track experiments, compare models, and collaborate on ML projects.",
     "shortDescription": "ML experiment tracking platform",
     "category": "data-analysis",
-    "tags": ["ml-experiments", "model-tracking", "collaboration", "developer-tools"],
+    "tags": [
+      "ml-experiments",
+      "model-tracking",
+      "collaboration",
+      "developer-tools"
+    ],
     "url": "https://comet.com",
     "pricing": "freemium",
-    "features": ["Experiment tracking", "Model comparison", "Team collaboration", "Visualization"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Comet%20ML%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Experiment tracking",
+      "Model comparison",
+      "Team collaboration",
+      "Visualization"
+    ],
+    "imageUrl": "/images/tools/comet-ml.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
     "lastUpdated": "2024-03-20"
@@ -1525,12 +2358,21 @@
     "description": "Weights & Biases is an ML platform for experiment tracking, dataset versioning, and model management. It helps ML teams collaborate and reproduce their work.",
     "shortDescription": "ML platform for experiment tracking",
     "category": "data-analysis",
-    "tags": ["ml-platform", "experiment-tracking", "collaboration", "developer-tools"],
+    "tags": [
+      "ml-platform",
+      "experiment-tracking",
+      "collaboration",
+      "developer-tools"
+    ],
     "url": "https://wandb.ai",
     "pricing": "freemium",
-    "features": ["Experiment tracking", "Dataset versioning", "Model management", "Visualization"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Weights%20Biases%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Experiment tracking",
+      "Dataset versioning",
+      "Model management",
+      "Visualization"
+    ],
+    "imageUrl": "/images/tools/weights-biases.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
     "lastUpdated": "2024-03-22"
@@ -1541,12 +2383,21 @@
     "description": "Neptune.ai is a metadata store for ML experiments. It helps teams track, organize, and compare machine learning experiments in one central place.",
     "shortDescription": "ML metadata and experiment tracking",
     "category": "data-analysis",
-    "tags": ["ml-metadata", "experiment-tracking", "collaboration", "developer-tools"],
+    "tags": [
+      "ml-metadata",
+      "experiment-tracking",
+      "collaboration",
+      "developer-tools"
+    ],
     "url": "https://neptune.ai",
     "pricing": "freemium",
-    "features": ["Metadata store", "Experiment tracking", "Collaboration", "Integration"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Neptune.ai%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Metadata store",
+      "Experiment tracking",
+      "Collaboration",
+      "Integration"
+    ],
+    "imageUrl": "/images/tools/neptune-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
     "lastUpdated": "2024-03-25"
@@ -1557,13 +2408,22 @@
     "description": "MLflow is an open-source platform for managing the ML lifecycle. It provides tools for experiment tracking, model packaging, and deployment in machine learning projects.",
     "shortDescription": "Open-source ML lifecycle platform",
     "category": "data-analysis",
-    "tags": ["ml-platform", "open-source", "lifecycle-management", "developer-tools"],
+    "tags": [
+      "ml-platform",
+      "open-source",
+      "lifecycle-management",
+      "developer-tools"
+    ],
     "url": "https://mlflow.org",
     "pricing": "free",
-    "features": ["Experiment tracking", "Model packaging", "Deployment", "Open source"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=MLflow%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "Experiment tracking",
+      "Model packaging",
+      "Deployment",
+      "Open source"
+    ],
+    "imageUrl": "/images/tools/mlflow.jpg",
+    "featured": false,
     "dateAdded": "2024-02-12",
     "lastUpdated": "2024-03-28"
   },
@@ -1573,12 +2433,21 @@
     "description": "Kubeflow is an open-source ML toolkit for Kubernetes. It helps data scientists and ML engineers build and deploy ML workflows on Kubernetes clusters.",
     "shortDescription": "ML toolkit for Kubernetes",
     "category": "data-analysis",
-    "tags": ["kubernetes", "ml-platform", "open-source", "deployment"],
+    "tags": [
+      "kubernetes",
+      "ml-platform",
+      "open-source",
+      "deployment"
+    ],
     "url": "https://kubeflow.org",
     "pricing": "free",
-    "features": ["Kubernetes ML", "Pipeline orchestration", "Model serving", "Open source"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Kubeflow%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Kubernetes ML",
+      "Pipeline orchestration",
+      "Model serving",
+      "Open source"
+    ],
+    "imageUrl": "/images/tools/kubeflow.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
     "lastUpdated": "2024-03-24"
@@ -1589,12 +2458,21 @@
     "description": "ClearML is an open-source ML operations platform. It provides tools for experiment management, data management, and model deployment for ML teams.",
     "shortDescription": "Open-source ML operations platform",
     "category": "data-analysis",
-    "tags": ["mlops", "open-source", "experiment-tracking", "deployment"],
+    "tags": [
+      "mlops",
+      "open-source",
+      "experiment-tracking",
+      "deployment"
+    ],
     "url": "https://clear.ml",
     "pricing": "freemium",
-    "features": ["Experiment management", "Data management", "Model deployment", "Open source"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=ClearML%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Experiment management",
+      "Data management",
+      "Model deployment",
+      "Open source"
+    ],
+    "imageUrl": "/images/tools/clearml.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
     "lastUpdated": "2024-03-26"
@@ -1605,12 +2483,21 @@
     "description": "Feathr is a feature store for machine learning by LinkedIn. It helps data scientists manage, share, and serve features for ML models at scale.",
     "shortDescription": "Feature store for machine learning",
     "category": "data-analysis",
-    "tags": ["feature-store", "machine-learning", "linkedin", "open-source"],
+    "tags": [
+      "feature-store",
+      "machine-learning",
+      "linkedin",
+      "open-source"
+    ],
     "url": "https://feathr.ai",
     "pricing": "free",
-    "features": ["Feature management", "Feature sharing", "Scalable", "Open source"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Feathr%20interface&image_size=landscape_16_9",
-    "rating": 4.2,
+    "features": [
+      "Feature management",
+      "Feature sharing",
+      "Scalable",
+      "Open source"
+    ],
+    "imageUrl": "/images/tools/feathr.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
     "lastUpdated": "2024-03-22"
@@ -1621,13 +2508,22 @@
     "description": "Tecton is a feature platform for real-time machine learning. It helps companies build and manage features for production ML applications at scale.",
     "shortDescription": "Feature platform for production ML",
     "category": "data-analysis",
-    "tags": ["feature-platform", "machine-learning", "real-time", "enterprise"],
+    "tags": [
+      "feature-platform",
+      "machine-learning",
+      "real-time",
+      "enterprise"
+    ],
     "url": "https://tecton.ai",
     "pricing": "paid",
-    "features": ["Feature engineering", "Real-time features", "Feature serving", "Enterprise"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Tecton%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "Feature engineering",
+      "Real-time features",
+      "Feature serving",
+      "Enterprise"
+    ],
+    "imageUrl": "/images/tools/tecton.jpg",
+    "featured": false,
     "dateAdded": "2024-02-08",
     "lastUpdated": "2024-03-28"
   },
@@ -1637,12 +2533,21 @@
     "description": "FeatureForm is a virtual feature store for machine learning. It helps data teams manage and share features across different data sources and ML models.",
     "shortDescription": "Virtual feature store for ML",
     "category": "data-analysis",
-    "tags": ["feature-store", "machine-learning", "data-management", "open-source"],
+    "tags": [
+      "feature-store",
+      "machine-learning",
+      "data-management",
+      "open-source"
+    ],
     "url": "https://featureform.com",
     "pricing": "freemium",
-    "features": ["Feature management", "Virtual store", "Data sources", "Open source"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=FeatureForm%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Feature management",
+      "Virtual store",
+      "Data sources",
+      "Open source"
+    ],
+    "imageUrl": "/images/tools/feature-form.jpg",
     "featured": false,
     "dateAdded": "2024-01-30",
     "lastUpdated": "2024-03-24"
@@ -1653,13 +2558,22 @@
     "description": "DeepL is an AI-powered translation service known for its high accuracy. It provides neural machine translation for multiple languages with professional quality.",
     "shortDescription": "AI-powered translation service",
     "category": "productivity",
-    "tags": ["translation", "language", "ai", "multilingual"],
+    "tags": [
+      "translation",
+      "language",
+      "ai",
+      "multilingual"
+    ],
     "url": "https://deepl.com",
     "pricing": "freemium",
-    "features": ["High-quality translation", "Multiple languages", "Document translation", "API access"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=DeepL%20interface&image_size=landscape_16_9",
-    "rating": 4.8,
-    "featured": true,
+    "features": [
+      "High-quality translation",
+      "Multiple languages",
+      "Document translation",
+      "API access"
+    ],
+    "imageUrl": "/images/tools/deepl.jpg",
+    "featured": false,
     "dateAdded": "2024-01-22",
     "lastUpdated": "2024-03-26"
   },
@@ -1669,31 +2583,24 @@
     "description": "Google Translate AI uses neural machine translation to provide instant translations. It supports over 100 languages and offers text, voice, and image translation.",
     "shortDescription": "AI-powered multilingual translation",
     "category": "productivity",
-    "tags": ["translation", "google", "multilingual", "communication"],
+    "tags": [
+      "translation",
+      "google",
+      "multilingual",
+      "communication"
+    ],
     "url": "https://translate.google.com",
     "pricing": "free",
-    "features": ["Instant translation", "100+ languages", "Voice input", "Offline mode"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Google%20Translate%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
+    "features": [
+      "Instant translation",
+      "100+ languages",
+      "Voice input",
+      "Offline mode"
+    ],
+    "imageUrl": "/images/tools/google-translate-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
     "lastUpdated": "2024-03-28"
-  },
-  {
-    "id": "synthesia-translate",
-    "name": "Synthesia Translate",
-    "description": "Synthesia Translate is an AI video translation service. It translates video content into multiple languages while maintaining lip-sync and natural speech.",
-    "shortDescription": "AI video translation with lip-sync",
-    "category": "video-generation",
-    "tags": ["video-translation", "lip-sync", "multilingual", "ai"],
-    "url": "https://synthesia.io/translation",
-    "pricing": "paid",
-    "features": ["Video translation", "Lip-sync", "Multiple languages", "Natural speech"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Synthesia%20Translate%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": false,
-    "dateAdded": "2024-01-28",
-    "lastUpdated": "2024-03-24"
   },
   {
     "id": "rask-ai",
@@ -1701,31 +2608,24 @@
     "description": "Rask AI translates and localizes video content automatically. It uses AI to translate, add voiceovers, and create multilingual versions of videos.",
     "shortDescription": "AI video translation and localization",
     "category": "video-generation",
-    "tags": ["video-translation", "localization", "multilingual", "ai"],
+    "tags": [
+      "video-translation",
+      "localization",
+      "multilingual",
+      "ai"
+    ],
     "url": "https://rask.ai",
     "pricing": "freemium",
-    "features": ["Video translation", "Voiceover generation", "Localization", "Multiple languages"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Rask%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
-    "featured": true,
+    "features": [
+      "Video translation",
+      "Voiceover generation",
+      "Localization",
+      "Multiple languages"
+    ],
+    "imageUrl": "/images/tools/rask-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-02-05",
     "lastUpdated": "2024-03-26"
-  },
-  {
-    "id": "elevenlabs-dubbing",
-    "name": "ElevenLabs Dubbing",
-    "description": "ElevenLabs Dubbing is an AI service for dubbing videos into multiple languages. It uses AI voice synthesis to create natural voiceovers in different languages.",
-    "shortDescription": "AI video dubbing service",
-    "category": "video-generation",
-    "tags": ["dubbing", "voiceover", "multilingual", "video"],
-    "url": "https://elevenlabs.io/dubbing",
-    "pricing": "paid",
-    "features": ["Video dubbing", "AI voices", "Multiple languages", "Natural speech"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=ElevenLabs%20Dubbing%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": false,
-    "dateAdded": "2024-01-20",
-    "lastUpdated": "2024-03-22"
   },
   {
     "id": "papercup",
@@ -1733,12 +2633,21 @@
     "description": "Papercup is an AI dubbing platform that translates video content into multiple languages. It creates natural-sounding voiceovers using AI technology.",
     "shortDescription": "AI dubbing for video content",
     "category": "video-generation",
-    "tags": ["dubbing", "translation", "video", "multilingual"],
+    "tags": [
+      "dubbing",
+      "translation",
+      "video",
+      "multilingual"
+    ],
     "url": "https://papercup.com",
     "pricing": "paid",
-    "features": ["AI dubbing", "Video translation", "Natural voices", "Multiple languages"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Papercup%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "AI dubbing",
+      "Video translation",
+      "Natural voices",
+      "Multiple languages"
+    ],
+    "imageUrl": "/images/tools/papercup.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
     "lastUpdated": "2024-03-25"
@@ -1749,12 +2658,21 @@
     "description": "Vizrt AI provides AI-powered video production tools for broadcast media. It offers automated graphics, virtual sets, and real-time video processing for broadcasters.",
     "shortDescription": "AI video production for broadcast",
     "category": "video-generation",
-    "tags": ["broadcast", "video-production", "graphics", "media"],
+    "tags": [
+      "broadcast",
+      "video-production",
+      "graphics",
+      "media"
+    ],
     "url": "https://vizrt.com",
     "pricing": "paid",
-    "features": ["Automated graphics", "Virtual sets", "Real-time processing", "Broadcast tools"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Vizrt%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Automated graphics",
+      "Virtual sets",
+      "Real-time processing",
+      "Broadcast tools"
+    ],
+    "imageUrl": "/images/tools/vizrt.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
     "lastUpdated": "2024-03-20"
@@ -1765,12 +2683,21 @@
     "description": "Hour One is an AI video generation platform that creates professional videos with virtual presenters. It's used for marketing, training, and communication videos.",
     "shortDescription": "AI video generation with virtual presenters",
     "category": "video-generation",
-    "tags": ["video-generation", "virtual-presenter", "marketing", "ai-video"],
+    "tags": [
+      "video-generation",
+      "virtual-presenter",
+      "marketing",
+      "ai-video"
+    ],
     "url": "https://hourone.ai",
     "pricing": "freemium",
-    "features": ["Virtual presenters", "Video templates", "Multi-language", "Custom branding"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Hour%20One%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Virtual presenters",
+      "Video templates",
+      "Multi-language",
+      "Custom branding"
+    ],
+    "imageUrl": "/images/tools/hour-one.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
     "lastUpdated": "2024-03-24"
@@ -1781,12 +2708,21 @@
     "description": "DeepMotion provides AI motion capture and animation technology. It transforms video into 3D animations using AI-powered motion capture.",
     "shortDescription": "AI motion capture and animation",
     "category": "video-generation",
-    "tags": ["motion-capture", "animation", "3d", "ai"],
+    "tags": [
+      "motion-capture",
+      "animation",
+      "3d",
+      "ai"
+    ],
     "url": "https://deepmotion.com",
     "pricing": "freemium",
-    "features": ["Motion capture", "3D animation", "Video to animation", "Character animation"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=DeepMotion%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Motion capture",
+      "3D animation",
+      "Video to animation",
+      "Character animation"
+    ],
+    "imageUrl": "/images/tools/deepmotion.jpg",
     "featured": false,
     "dateAdded": "2024-01-30",
     "lastUpdated": "2024-03-26"
@@ -1797,12 +2733,21 @@
     "description": "RADAAR is an AI-powered social media management platform. It helps users schedule posts, analyze performance, and manage multiple social accounts.",
     "shortDescription": "AI social media management platform",
     "category": "marketing",
-    "tags": ["social-media", "management", "scheduling", "analytics"],
+    "tags": [
+      "social-media",
+      "management",
+      "scheduling",
+      "analytics"
+    ],
     "url": "https://radaar.io",
     "pricing": "freemium",
-    "features": ["Post scheduling", "Analytics", "Multi-account", "Team collaboration"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=RADAAR%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Post scheduling",
+      "Analytics",
+      "Multi-account",
+      "Team collaboration"
+    ],
+    "imageUrl": "/images/tools/radaar.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
     "lastUpdated": "2024-03-22"
@@ -1813,12 +2758,21 @@
     "description": "Publer is an AI-powered social media management tool. It helps users schedule posts, analyze performance, and collaborate on social media content.",
     "shortDescription": "AI social media scheduling tool",
     "category": "marketing",
-    "tags": ["social-media", "scheduling", "analytics", "collaboration"],
+    "tags": [
+      "social-media",
+      "scheduling",
+      "analytics",
+      "collaboration"
+    ],
     "url": "https://publer.io",
     "pricing": "freemium",
-    "features": ["Post scheduling", "Analytics", "Collaboration", "Multi-platform"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Publer%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Post scheduling",
+      "Analytics",
+      "Collaboration",
+      "Multi-platform"
+    ],
+    "imageUrl": "/images/tools/publer.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
     "lastUpdated": "2024-03-24"
@@ -1829,12 +2783,21 @@
     "description": "ContentStudio is an AI-powered content discovery and social media management platform. It helps users find, create, and share content across social platforms.",
     "shortDescription": "AI content discovery and social media tool",
     "category": "marketing",
-    "tags": ["content-discovery", "social-media", "scheduling", "analytics"],
+    "tags": [
+      "content-discovery",
+      "social-media",
+      "scheduling",
+      "analytics"
+    ],
     "url": "https://contentstudio.io",
     "pricing": "freemium",
-    "features": ["Content discovery", "Social scheduling", "Analytics", "Collaboration"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=ContentStudio%20interface&image_size=landscape_16_9",
-    "rating": 4.3,
+    "features": [
+      "Content discovery",
+      "Social scheduling",
+      "Analytics",
+      "Collaboration"
+    ],
+    "imageUrl": "/images/tools/contentstudio.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
     "lastUpdated": "2024-03-28"
@@ -1845,12 +2808,21 @@
     "description": "SocialBee is an AI-powered social media management tool. It helps users schedule, analyze, and manage social media content with AI assistance.",
     "shortDescription": "AI social media management tool",
     "category": "marketing",
-    "tags": ["social-media", "management", "scheduling", "ai"],
+    "tags": [
+      "social-media",
+      "management",
+      "scheduling",
+      "ai"
+    ],
     "url": "https://socialbee.io",
     "pricing": "paid",
-    "features": ["Content scheduling", "AI suggestions", "Analytics", "Team collaboration"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=SocialBee%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Content scheduling",
+      "AI suggestions",
+      "Analytics",
+      "Team collaboration"
+    ],
+    "imageUrl": "/images/tools/socialbee.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
     "lastUpdated": "2024-03-26"
@@ -1861,13 +2833,22 @@
     "description": "Predis.ai is an AI-powered social media content creation tool. It generates social media posts, videos, and carousels from simple text inputs.",
     "shortDescription": "AI social media content generator",
     "category": "marketing",
-    "tags": ["social-media", "content-generation", "ai-creative", "marketing"],
+    "tags": [
+      "social-media",
+      "content-generation",
+      "ai-creative",
+      "marketing"
+    ],
     "url": "https://predis.ai",
     "pricing": "freemium",
-    "features": ["Content generation", "Video creation", "Carousel maker", "Templates"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Predis.ai%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
+    "features": [
+      "Content generation",
+      "Video creation",
+      "Carousel maker",
+      "Templates"
+    ],
+    "imageUrl": "/images/tools/predis-ai.jpg",
+    "featured": false,
     "dateAdded": "2024-02-20",
     "lastUpdated": "2024-03-28"
   },
@@ -1877,13 +2858,22 @@
     "description": "Opus Clip is an AI tool that creates short clips from long videos. It identifies the best moments and creates engaging short-form content automatically.",
     "shortDescription": "AI tool for creating video clips",
     "category": "video-generation",
-    "tags": ["video-clips", "short-form", "ai-editing", "content-creation"],
+    "tags": [
+      "video-clips",
+      "short-form",
+      "ai-editing",
+      "content-creation"
+    ],
     "url": "https://opus.pro",
     "pricing": "freemium",
-    "features": ["Auto clipping", "Short-form content", "Engaging clips", "Video editing"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Opus%20Clip%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "Auto clipping",
+      "Short-form content",
+      "Engaging clips",
+      "Video editing"
+    ],
+    "imageUrl": "/images/tools/opus-clip.jpg",
+    "featured": false,
     "dateAdded": "2024-01-18",
     "lastUpdated": "2024-03-24"
   },
@@ -1893,12 +2883,21 @@
     "description": "Vidyo.ai is an AI platform that creates short video clips from long-form content. It helps creators repurpose content for social media platforms.",
     "shortDescription": "AI video repurposing for social media",
     "category": "video-generation",
-    "tags": ["video-repurposing", "social-media", "short-form", "ai-editing"],
+    "tags": [
+      "video-repurposing",
+      "social-media",
+      "short-form",
+      "ai-editing"
+    ],
     "url": "https://vidyo.ai",
     "pricing": "freemium",
-    "features": ["Video repurposing", "Short clips", "Social media", "Auto editing"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Vidyo.ai%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Video repurposing",
+      "Short clips",
+      "Social media",
+      "Auto editing"
+    ],
+    "imageUrl": "/images/tools/vidyo-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
     "lastUpdated": "2024-03-22"
@@ -1909,12 +2908,21 @@
     "description": "Munch is an AI video editing platform that extracts engaging clips from long videos. It uses AI to identify the most shareable moments for social media.",
     "shortDescription": "AI video clip extraction platform",
     "category": "video-generation",
-    "tags": ["video-editing", "clip-extraction", "social-media", "ai"],
+    "tags": [
+      "video-editing",
+      "clip-extraction",
+      "social-media",
+      "ai"
+    ],
     "url": "https://getmunch.com",
     "pricing": "freemium",
-    "features": ["Clip extraction", "AI analysis", "Social media", "Auto editing"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Munch%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Clip extraction",
+      "AI analysis",
+      "Social media",
+      "Auto editing"
+    ],
+    "imageUrl": "/images/tools/munch.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
     "lastUpdated": "2024-03-26"
@@ -1925,12 +2933,21 @@
     "description": "Kapwing is an AI-powered video editing platform. It offers tools for video creation, editing, and repurposing with AI features like auto-subtitles and smart cuts.",
     "shortDescription": "AI video editing platform",
     "category": "video-generation",
-    "tags": ["video-editing", "ai-tools", "repurposing", "collaboration"],
+    "tags": [
+      "video-editing",
+      "ai-tools",
+      "repurposing",
+      "collaboration"
+    ],
     "url": "https://kapwing.com",
     "pricing": "freemium",
-    "features": ["Video editing", "AI subtitles", "Smart cuts", "Collaboration"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Kapwing%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
+    "features": [
+      "Video editing",
+      "AI subtitles",
+      "Smart cuts",
+      "Collaboration"
+    ],
+    "imageUrl": "/images/tools/kapwing.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
     "lastUpdated": "2024-03-28"
@@ -1941,13 +2958,22 @@
     "description": "VEED.IO is an AI-powered video editing platform. It provides tools for creating, editing, and sharing videos with features like auto-transcription and AI effects.",
     "shortDescription": "AI-powered online video editor",
     "category": "video-generation",
-    "tags": ["video-editing", "transcription", "ai-effects", "online-editor"],
+    "tags": [
+      "video-editing",
+      "transcription",
+      "ai-effects",
+      "online-editor"
+    ],
     "url": "https://veed.io",
     "pricing": "freemium",
-    "features": ["Video editing", "Auto transcription", "AI effects", "Templates"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VEED.IO%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": true,
+    "features": [
+      "Video editing",
+      "Auto transcription",
+      "AI effects",
+      "Templates"
+    ],
+    "imageUrl": "/images/tools/veed-io.jpg",
+    "featured": false,
     "dateAdded": "2024-01-20",
     "lastUpdated": "2024-03-24"
   },
@@ -1957,31 +2983,24 @@
     "description": "Lumen5 is an AI-powered video creation platform for marketing. It transforms blog posts and articles into engaging videos automatically.",
     "shortDescription": "AI video creation from blog content",
     "category": "video-generation",
-    "tags": ["video-creation", "content-transformation", "marketing", "ai"],
+    "tags": [
+      "video-creation",
+      "content-transformation",
+      "marketing",
+      "ai"
+    ],
     "url": "https://lumen5.com",
     "pricing": "freemium",
-    "features": ["Blog to video", "Auto creation", "Marketing videos", "Templates"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Lumen5%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Blog to video",
+      "Auto creation",
+      "Marketing videos",
+      "Templates"
+    ],
+    "imageUrl": "/images/tools/lumen5.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
     "lastUpdated": "2024-03-22"
-  },
-  {
-    "id": "invideo-ai",
-    "name": "InVideo AI",
-    "description": "InVideo AI is an AI-powered video generator that creates videos from text prompts. It can generate complete videos with stock footage, voiceovers, and subtitles.",
-    "shortDescription": "AI video generator from text",
-    "category": "video-generation",
-    "tags": ["video-generation", "text-to-video", "ai-creator", "marketing"],
-    "url": "https://invideo.io/make",
-    "pricing": "freemium",
-    "features": ["Text to video", "Stock footage", "Auto voiceover", "Subtitles"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=InVideo%20AI%20interface&image_size=landscape_16_9",
-    "rating": 4.5,
-    "featured": true,
-    "dateAdded": "2024-01-22",
-    "lastUpdated": "2024-03-26"
   },
   {
     "id": "pictory",
@@ -1989,30 +3008,23 @@
     "description": "Pictory is an AI video creation platform that transforms scripts and blog posts into videos. It automatically selects footage and creates engaging video content.",
     "shortDescription": "AI video creation from scripts",
     "category": "video-generation",
-    "tags": ["video-creation", "script-to-video", "ai", "marketing"],
+    "tags": [
+      "video-creation",
+      "script-to-video",
+      "ai",
+      "marketing"
+    ],
     "url": "https://pictory.ai",
     "pricing": "freemium",
-    "features": ["Script to video", "Auto footage", "Video creation", "Marketing content"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Pictory%20interface&image_size=landscape_16_9",
-    "rating": 4.4,
+    "features": [
+      "Script to video",
+      "Auto footage",
+      "Video creation",
+      "Marketing content"
+    ],
+    "imageUrl": "/images/tools/pictory.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
     "lastUpdated": "2024-03-25"
-  },
-  {
-    "id": "synthesia-labs",
-    "name": "Synthesia Labs",
-    "description": "Synthesia Labs is an experimental AI video research division of Synthesia. It develops cutting-edge AI technologies for future video generation capabilities.",
-    "shortDescription": "AI video research division",
-    "category": "video-generation",
-    "tags": ["research", "ai-video", "experimental", "technology"],
-    "url": "https://synthesia.io/labs",
-    "pricing": "paid",
-    "features": ["AI research", "Experimental features", "Cutting-edge tech", "Video AI"],
-    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Synthesia%20Labs%20interface&image_size=landscape_16_9",
-    "rating": 4.6,
-    "featured": false,
-    "dateAdded": "2024-01-30",
-    "lastUpdated": "2024-03-28"
   }
 ]

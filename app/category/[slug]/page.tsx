@@ -1,6 +1,9 @@
-import { Header, Footer, ToolCard } from '@/components';
-import { getToolsByCategory, getCategoryBySlug, getAllCategories } from '@/lib/data';
+import type { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { Header, Footer, ToolCard, AdSlot } from '@/components';
+import { getToolsByCategory, getCategoryBySlug, getAllCategories } from '@/lib/data';
+import { absUrl } from '@/lib/site';
 
 interface CategoryPageProps {
   params: {
@@ -15,7 +18,7 @@ export async function generateStaticParams() {
   }));
 }
 
-export async function generateMetadata({ params }: CategoryPageProps) {
+export async function generateMetadata({ params }: CategoryPageProps): Promise<Metadata> {
   const category = getCategoryBySlug(params.slug);
 
   if (!category) {
@@ -25,11 +28,16 @@ export async function generateMetadata({ params }: CategoryPageProps) {
   }
 
   return {
-    title: `${category.name} - AI Tools Directory`,
-    description: category.description,
+    title: `${category.name} AI Tools`,
+    description: `${category.description}. Browse ${category.name} AI tools with pricing, features and alternatives.`,
+    alternates: {
+      canonical: `/category/${category.slug}/`,
+    },
     openGraph: {
-      title: `${category.name} - AI Tools Directory`,
+      type: 'website',
+      title: `${category.name} AI Tools — AI Tools Directory`,
       description: category.description,
+      url: absUrl(`/category/${category.slug}/`),
     },
   };
 }
@@ -43,6 +51,51 @@ export default function CategoryPage({ params }: CategoryPageProps) {
 
   const tools = getToolsByCategory(category.id);
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        name: `${category.name} AI Tools`,
+        description: category.description,
+        url: absUrl(`/category/${category.slug}/`),
+        mainEntity: {
+          '@type': 'ItemList',
+          numberOfItems: tools.length,
+          itemListElement: tools.map((tool, index) => ({
+            '@type': 'ListItem',
+            position: index + 1,
+            name: tool.name,
+            url: absUrl(`/tool/${tool.id}/`),
+          })),
+        },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Home',
+            item: absUrl('/'),
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Categories',
+            item: absUrl('/categories/'),
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: category.name,
+            item: absUrl(`/category/${category.slug}/`),
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <>
       <Header />
@@ -54,35 +107,35 @@ export default function CategoryPage({ params }: CategoryPageProps) {
             <div className="text-center">
               <div className="text-5xl mb-4">{category.icon}</div>
               <h1 className="text-4xl font-bold text-gray-900 mb-4">
-                {category.name}
+                {category.name} AI Tools
               </h1>
               <p className="text-xl text-gray-600 max-w-2xl mx-auto">
                 {category.description}
               </p>
+              <nav className="mt-6 text-sm text-gray-500">
+                <Link href="/" className="hover:text-gray-900">
+                  Home
+                </Link>
+                <span className="mx-2">/</span>
+                <Link href="/categories" className="hover:text-gray-900">
+                  Categories
+                </Link>
+                <span className="mx-2">/</span>
+                <span className="text-gray-900 font-medium">{category.name}</span>
+              </nav>
             </div>
           </div>
         </section>
 
         {/* AdSense - Top */}
-        <div className="bg-white py-4">
-          <div className="max-w-7xl mx-auto px-4 text-center">
-            <ins
-              className="adsbygoogle"
-              style={{ display: 'block' }}
-              data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
-              data-ad-slot="3333333333"
-              data-ad-format="auto"
-              data-full-width-responsive="true"
-            />
-          </div>
-        </div>
+        <AdSlot format="horizontal" wrapperClassName="bg-white py-4" />
 
         {/* Tools Grid */}
         <section className="py-12">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-6">
               <p className="text-gray-600">
-                Found {tools.length} tools in this category
+                Found {tools.length} {tools.length === 1 ? 'tool' : 'tools'} in this category
               </p>
             </div>
 
@@ -103,21 +156,14 @@ export default function CategoryPage({ params }: CategoryPageProps) {
         </section>
 
         {/* AdSense - Bottom */}
-        <div className="bg-white py-4">
-          <div className="max-w-7xl mx-auto px-4 text-center">
-            <ins
-              className="adsbygoogle"
-              style={{ display: 'block' }}
-              data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
-              data-ad-slot="4444444444"
-              data-ad-format="auto"
-              data-full-width-responsive="true"
-            />
-          </div>
-        </div>
+        <AdSlot format="horizontal" wrapperClassName="bg-white py-4" />
       </main>
 
       <Footer />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     </>
   );
 }

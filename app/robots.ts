@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { absUrl } from '@/lib/site';
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -6,9 +7,9 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/private/'],
+        disallow: ['/search/'],
       },
     ],
-    sitemap: 'https://ai-tools-directory.com/sitemap.xml',
+    sitemap: absUrl('/sitemap.xml'),
   };
 }
