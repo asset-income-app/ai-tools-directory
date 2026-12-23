@@ -78,7 +78,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <head>
+      <body className={inter.className}>
         {ADSENSE_CLIENT && (
           <Script
             async
@@ -87,8 +87,6 @@ export default function RootLayout({
             strategy="afterInteractive"
           />
         )}
-      </head>
-      <body className={inter.className}>
         {children}
         <script
           type="application/ld+json"
