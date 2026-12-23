@@ -92,6 +92,16 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/free-ai-tools" className="hover:text-white">
+                  Free AI Tools
+                </Link>
+              </li>
+              <li>
+                <Link href="/compare" className="hover:text-white">
+                  AI Tool Comparisons
+                </Link>
+              </li>
+              <li>
                 <Link href="/submit" className="hover:text-white">
                   Submit Tool
                 </Link>

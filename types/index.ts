@@ -38,6 +38,12 @@ export interface CategoryInfo {
   slug: string;
 }
 
+export interface Comparison {
+  slug: string;
+  a: AITool;
+  b: AITool;
+}
+
 export interface SearchFilters {
   category?: Category;
   pricing?: AITool['pricing'];

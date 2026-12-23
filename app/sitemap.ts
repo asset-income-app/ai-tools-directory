@@ -1,10 +1,11 @@
 import { MetadataRoute } from 'next';
-import { getAllTools, getAllCategories } from '@/lib/data';
+import { getAllTools, getAllCategories, getComparisons } from '@/lib/data';
 import { absUrl } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const tools = getAllTools();
   const categories = getAllCategories();
+  const comparisons = getComparisons();
   const now = new Date();
 
   // Tool pages
@@ -18,6 +19,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Category pages
   const categoryPages = categories.map((category) => ({
     url: absUrl(`/category/${category.slug}/`),
+    lastModified: now,
+    changeFrequency: 'weekly' as const,
+    priority: 0.7,
+  }));
+
+  // Alternatives pages
+  const alternativesPages = tools.map((tool) => ({
+    url: absUrl(`/alternatives/${tool.id}/`),
+    lastModified: new Date(tool.lastUpdated),
+    changeFrequency: 'weekly' as const,
+    priority: 0.6,
+  }));
+
+  // Comparison pages
+  const comparisonPages = comparisons.map((comparison) => ({
+    url: absUrl(`/compare/${comparison.slug}/`),
     lastModified: now,
     changeFrequency: 'weekly' as const,
     priority: 0.7,
@@ -50,6 +67,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: absUrl('/compare/'),
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    {
+      url: absUrl('/free-ai-tools/'),
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    {
       url: absUrl('/about/'),
       lastModified: now,
       changeFrequency: 'monthly' as const,
@@ -75,5 +104,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  return [...staticPages, ...categoryPages, ...toolPages];
+  return [
+    ...staticPages,
+    ...categoryPages,
+    ...toolPages,
+    ...comparisonPages,
+    ...alternativesPages,
+  ];
 }

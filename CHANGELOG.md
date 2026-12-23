@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-12-23 — Content expansion (alternatives, comparisons, free tools)
+
+### New pages (295 static pages total, sitemap 143 → 288 URLs)
+- `/alternatives/[id]/` for all 121 tools: top 8 alternatives ranked by shared tags + category (not paid placement), at-a-glance table, ToolCard grid, how-to-choose section, 4 auto-generated FAQs, `ItemList` + `BreadcrumbList` + `FAQPage` JSON-LD
+- `/compare/` hub + 22 `/compare/[slug]/` pages: quick overview cards, side-by-side comparison table, key differences derived from directory data (pricing, category, features, tag overlap), "Which should you choose?" lists, 4 FAQs, `ItemList` + `BreadcrumbList` + `FAQPage` JSON-LD
+- `/free-ai-tools/`: 12 completely free tools + 77 freemium tools grouped by category, 4 FAQs, `CollectionPage` + `ItemList` + `BreadcrumbList` + `FAQPage` JSON-LD
+
+### Internal linking
+- Home: "Popular AI Tool Comparisons" section (8 comparisons) + free tools callout
+- Tool pages: "See Alternatives" button, "Compare {tool} with" sidebar card
+- Footer → Resources: Free AI Tools, AI Tool Comparisons
+- Sitemap: +2 static, +22 comparison, +121 alternatives URLs
+
+### Data & helpers
+- `data/comparisons.json`: 22 curated comparison pairs, validated against tool ids
+- `lib/pricing.ts`: pricing labels, badge classes, `describePricingMix()`
+- `lib/data.ts`: `getAlternatives`, `getFreeTools`, `getComparisons`, `getComparisonBySlug`, `getComparisonsForTool`
+
 ## 2026-12-23 — Launch-ready overhaul
 
 ### Data cleanup

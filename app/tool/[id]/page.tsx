@@ -8,6 +8,7 @@ import {
   getRelatedTools,
   getAllTools,
   getCategoryById,
+  getComparisonsForTool,
 } from '@/lib/data';
 import { absUrl, withBase } from '@/lib/site';
 import { buildPricingAnswer, ToolFaq } from '@/lib/tool-content';
@@ -117,6 +118,7 @@ export default function ToolPage({ params }: ToolPageProps) {
   const categoryName = category?.name ?? tool.category;
   const categorySlug = category?.slug ?? tool.category;
   const relatedTools = getRelatedTools(tool);
+  const comparisons = getComparisonsForTool(tool.id);
   const faqs = buildFaqs(
     tool.name,
     tool.description,
@@ -291,27 +293,35 @@ export default function ToolPage({ params }: ToolPageProps) {
                     ))}
                   </div>
 
-                  <a
-                    href={tool.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center px-6 py-3 bg-primary-600 text-white rounded-lg font-semibold hover:bg-primary-700 transition-colors"
-                  >
-                    Visit Website
-                    <svg
-                      className="w-5 h-5 ml-2"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
+                  <div className="flex flex-wrap gap-3">
+                    <a
+                      href={tool.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center px-6 py-3 bg-primary-600 text-white rounded-lg font-semibold hover:bg-primary-700 transition-colors"
                     >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-                      />
-                    </svg>
-                  </a>
+                      Visit Website
+                      <svg
+                        className="w-5 h-5 ml-2"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={2}
+                          d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                        />
+                      </svg>
+                    </a>
+                    <Link
+                      href={`/alternatives/${tool.id}`}
+                      className="inline-flex items-center px-6 py-3 bg-white text-primary-600 border-2 border-primary-600 rounded-lg font-semibold hover:bg-primary-50 transition-colors"
+                    >
+                      See Alternatives
+                    </Link>
+                  </div>
                 </div>
 
                 {/* Features */}
@@ -409,6 +419,39 @@ export default function ToolPage({ params }: ToolPageProps) {
                         </Link>
                       ))}
                     </div>
+                  </div>
+                )}
+
+                {/* Comparisons */}
+                {comparisons.length > 0 && (
+                  <div className="bg-white rounded-xl shadow-sm p-6 mt-6">
+                    <h3 className="text-lg font-bold text-gray-900 mb-4">
+                      Compare {tool.name} with
+                    </h3>
+                    <ul className="space-y-2">
+                      {comparisons.map((c) => {
+                        const other = c.a.id === tool.id ? c.b : c.a;
+                        return (
+                          <li key={c.slug}>
+                            <Link
+                              href={`/compare/${c.slug}`}
+                              className="flex items-center justify-between gap-2 text-sm text-gray-700 hover:text-primary-600 py-1"
+                            >
+                              <span>
+                                {tool.name} vs {other.name}
+                              </span>
+                              <span aria-hidden="true">→</span>
+                            </Link>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                    <Link
+                      href={`/alternatives/${tool.id}`}
+                      className="inline-block mt-3 text-sm font-medium text-primary-600 hover:text-primary-700"
+                    >
+                      All {tool.name} alternatives →
+                    </Link>
                   </div>
                 )}
               </div>

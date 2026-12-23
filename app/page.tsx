@@ -7,6 +7,8 @@ import {
   getAllCategories,
   getAllTools,
   getAllTags,
+  getComparisons,
+  getFreeTools,
 } from '@/lib/data';
 
 export const metadata: Metadata = {
@@ -26,6 +28,8 @@ export default function Home() {
   const categories = getAllCategories();
   const totalTools = getAllTools().length;
   const totalTags = getAllTags().length;
+  const comparisons = getComparisons();
+  const freeToolCount = getFreeTools().length;
 
   return (
     <>
@@ -145,6 +149,64 @@ export default function Home() {
               {latestTools.map((tool) => (
                 <ToolCard key={tool.id} tool={tool} />
               ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Popular Comparisons */}
+        <section className="py-12 bg-gray-50">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex items-center justify-between mb-8">
+              <div>
+                <h2 className="text-3xl font-bold text-gray-900">
+                  Popular AI Tool Comparisons
+                </h2>
+                <p className="text-gray-600 mt-2">
+                  Head-to-head breakdowns to help you pick between top tools
+                </p>
+              </div>
+              <Link
+                href="/compare"
+                className="text-primary-600 hover:text-primary-700 font-medium whitespace-nowrap"
+              >
+                View all comparisons →
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {comparisons.slice(0, 8).map((c) => (
+                <Link
+                  key={c.slug}
+                  href={`/compare/${c.slug}`}
+                  className="group bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-5 border border-gray-100 block"
+                >
+                  <div className="font-bold text-gray-900 group-hover:text-primary-600 mb-1">
+                    {c.a.name}{' '}
+                    <span className="text-gray-400 font-normal">vs</span>{' '}
+                    {c.b.name}
+                  </div>
+                  <p className="text-sm text-gray-500">
+                    Compare pricing, features &amp; best fit →
+                  </p>
+                </Link>
+              ))}
+            </div>
+
+            <div className="mt-8 bg-white rounded-xl shadow-sm p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div>
+                <h3 className="text-lg font-bold text-gray-900">
+                  Looking for free options?
+                </h3>
+                <p className="text-gray-600 text-sm">
+                  {`Browse ${freeToolCount} AI tools that are completely free or freemium with a free plan.`}
+                </p>
+              </div>
+              <Link
+                href="/free-ai-tools"
+                className="px-5 py-2.5 bg-primary-600 text-white rounded-lg font-semibold hover:bg-primary-700 transition-colors whitespace-nowrap"
+              >
+                Free AI Tools →
+              </Link>
             </div>
           </div>
         </section>

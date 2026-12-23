@@ -6,8 +6,9 @@ Live site: https://asset-income-app.github.io/ai-tools-directory/
 
 ## Features
 
-- **121 AI Tools / 14 Categories** — every listing has pricing model, tags, features, pros and cons, and a locally hosted cover image
-- **SEO Optimized** — per-page metadata & canonical URLs, Open Graph / Twitter cards, JSON-LD (`SoftwareApplication`, `FAQPage`, `BreadcrumbList`, `CollectionPage`), `sitemap.xml`, `robots.txt`, IndexNow key
+- **121 AI Tools / 14 Categories** — every listing has pricing model, tags, features and a locally hosted cover image
+- **Content expansion pages** — 121 alternatives pages (`/alternatives/[id]/`), 22 head-to-head comparisons (`/compare/`, `/compare/[slug]/`) and a free/freemium hub (`/free-ai-tools/`); 295 static pages total
+- **SEO Optimized** — per-page metadata & canonical URLs, Open Graph / Twitter cards, JSON-LD (`SoftwareApplication`, `FAQPage`, `BreadcrumbList`, `CollectionPage`, `ItemList`), `sitemap.xml` (288 URLs), `robots.txt`, IndexNow key
 - **Content-rich tool pages** — auto-generated FAQ, related tools by shared tags/category, breadcrumb navigation
 - **Compliant & monetization-ready** — About, Contact, Submit, Privacy pages; Google AdSense slots only render when `NEXT_PUBLIC_ADSENSE_CLIENT` is configured (no placeholder ads)
 - **Fully static** — `output: 'export'`, no server needed; deployable to GitHub Pages, Cloudflare Pages, Vercel, or any static host
@@ -22,6 +23,10 @@ ai-tools-directory/
 │   ├── categories/               # All categories
 │   ├── category/[slug]/          # Category detail + CollectionPage JSON-LD
 │   ├── tool/[id]/                # Tool detail + SoftwareApplication/FAQ JSON-LD
+│   ├── alternatives/[id]/        # "{Tool} Alternatives" page for all 121 tools
+│   ├── compare/                  # Comparison hub (22 pairs)
+│   ├── compare/[slug]/           # "A vs B" head-to-head comparison pages
+│   ├── free-ai-tools/            # Free & freemium tools hub
 │   ├── search/                   # Client-side search (noindex)
 │   ├── trending/                 # Featured AI Tools
 │   ├── new/                      # New AI Tools
@@ -31,9 +36,11 @@ ai-tools-directory/
 ├── components/                   # Header, Footer, ToolCard, SearchBar, CategoryNav, AdSlot
 ├── data/
 │   ├── tools.json                # 121 tools
-│   └── categories.json           # 14 categories
+│   ├── categories.json           # 14 categories
+│   └── comparisons.json          # 22 curated comparison pairs
 ├── lib/
-│   ├── data.ts                   # Data helpers (categories, featured, related tools)
+│   ├── data.ts                   # Data helpers (categories, featured, related tools, alternatives, comparisons)
+│   ├── pricing.ts                # Pricing labels, badge classes, pricing-mix summaries
 │   ├── site.ts                   # SITE_URL, BASE_PATH, withBase(), absUrl(), ADSENSE_CLIENT
 │   └── tool-content.ts           # FAQ / pricing copy generators
 ├── public/
@@ -104,22 +111,21 @@ See [DEPLOYMENT.md](./DEPLOYMENT.md) for the full manual.
 {
   "id": "chatgpt",
   "name": "ChatGPT",
-  "description": "...",
-  "longDescription": "...",
+  "description": "Longer overview of the tool...",
+  "shortDescription": "Advanced AI chatbot for conversation, writing, and problem-solving",
   "category": "chatbots",
-  "pricing": "freemium",
+  "tags": ["chatbot", "text-generation", "conversational-ai", "openai", "gpt"],
   "url": "https://chat.openai.com",
+  "pricing": "freemium",
+  "features": ["Natural conversation", "..."],
   "imageUrl": "/images/tools/chatgpt.jpg",
-  "tags": ["chatbot", "writing", "assistant"],
-  "features": ["..."],
-  "pros": ["..."],
-  "cons": ["..."],
   "featured": true,
-  "lastUpdated": "2026-12-23"
+  "dateAdded": "2024-01-15",
+  "lastUpdated": "2024-03-20"
 }
 ```
 
-`pricing` is one of `free | freemium | paid | free-trial`. Categories live in `data/categories.json` (slug, name, description, icon, color).
+`pricing` is one of `free | freemium | paid | free-trial`. Categories live in `data/categories.json` (id, slug, name, description, icon). Comparison pairs live in `data/comparisons.json` (`{ slug, a, b }` referencing tool ids).
 
 ## Contributing
 

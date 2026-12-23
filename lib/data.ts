@@ -1,6 +1,7 @@
-import { AITool, Category, CategoryInfo } from '@/types';
+import { AITool, Category, CategoryInfo, Comparison } from '@/types';
 import toolsData from '@/data/tools.json';
 import categoriesData from '@/data/categories.json';
+import comparisonsData from '@/data/comparisons.json';
 
 export function getAllTools(): AITool[] {
   return toolsData as AITool[];
@@ -82,4 +83,52 @@ export function getRelatedTools(tool: AITool, limit: number = 4): AITool[] {
     .sort((a, b) => b.score - a.score)
     .slice(0, limit)
     .map((item) => item.tool);
+}
+
+export function getAlternatives(tool: AITool, limit: number = 8): AITool[] {
+  return getAllTools()
+    .filter((t) => t.id !== tool.id)
+    .map((t) => ({
+      tool: t,
+      score:
+        sharedTagCount(tool, t) * 2 +
+        (t.category === tool.category ? 2 : 0) +
+        (t.featured ? 1 : 0),
+    }))
+    .filter((item) => item.score > 0)
+    .sort((a, b) => b.score - a.score || a.tool.name.localeCompare(b.tool.name))
+    .slice(0, limit)
+    .map((item) => item.tool);
+}
+
+export function getFreeTools(): AITool[] {
+  return getAllTools().filter(
+    (tool) => tool.pricing === 'free' || tool.pricing === 'freemium'
+  );
+}
+
+interface RawComparison {
+  slug: string;
+  a: string;
+  b: string;
+}
+
+export function getComparisons(): Comparison[] {
+  const byId = new Map(getAllTools().map((t) => [t.id, t]));
+  return (comparisonsData as RawComparison[])
+    .map((c) => {
+      const a = byId.get(c.a);
+      const b = byId.get(c.b);
+      if (!a || !b) return null;
+      return { slug: c.slug, a, b };
+    })
+    .filter((c): c is Comparison => c !== null);
+}
+
+export function getComparisonBySlug(slug: string): Comparison | undefined {
+  return getComparisons().find((c) => c.slug === slug);
+}
+
+export function getComparisonsForTool(toolId: string): Comparison[] {
+  return getComparisons().filter((c) => c.a.id === toolId || c.b.id === toolId);
 }
