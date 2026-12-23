@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redirecting…</title>
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  var p = location.pathname.replace(/^/ai-tools-directory/, '');
+  if (!p || p === '/') p = '/';
+  if (!/.[a-z0-9]+$/i.test(p) && !//$/.test(p)) p += '/';
+  location.replace("https://asset-income-app.github.io" + p + location.search + location.hash);
+})();
+</script>
+</head>
+<body>
+<p>This site has moved to <a href="https://asset-income-app.github.io/">https://asset-income-app.github.io/</a>.</p>
+</body>
+</html>
