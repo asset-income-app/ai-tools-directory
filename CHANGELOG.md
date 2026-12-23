@@ -1,5 +1,40 @@
 # Changelog
 
+## 2026-12-23 — AdSense readiness audit, root-domain migration & quality pass
+
+### Domain & deployment
+- Moved the site from `https://asset-income-app.github.io/ai-tools-directory/` to the clean root origin **`https://asset-income-app.github.io/`** (new repo `asset-income-app.github.io`, `main` = built `out/`) — AdSense does not accept site URLs containing a sub-path
+- Old repo `ai-tools-directory` (`gh-pages`) now serves static meta-refresh + canonical redirect pages for every old path (305 redirect pages), a JS `404.html` that strips the `/ai-tools-directory` prefix, and the new `sitemap.xml`
+- `lib/site.ts` default `SITE_URL` is now the root origin; production build needs no `basePath`
+- IndexNow resubmitted for all 292 root URLs
+
+### Data cleanup (121 → 115 tools)
+- Removed 6 stale/duplicate listings: `playht`, `moonbeam-ai`, `feathr`, `feature-form`, `hour-one`, `jasper-art` (+ their cover images)
+- Re-verified and patched tool URLs / names (Surfer, MarketMuse (Siteimprove), Jacquard (formerly Phrasee), Drift (Salesloft), Amazon Q Developer, Replit AI, Munch Studio, Quso.ai (formerly Vidyo.ai), …); rebrand comparison slug `eleven-labs-vs-playht` → `eleven-labs-vs-resemble-ai`
+- All 115 tools set `lastUpdated: 2026-12-23`; pricing mix: 11 free / 73 freemium / 31 paid; 16 featured; 111 unique URL hosts; no duplicate descriptions
+
+### New content (292 indexable pages, sitemap 288 → 292)
+- **14 original guides** (`/guides/` hub + `/guides/[slug]/`, 1,200–1,700 words each): how to choose an AI tool, free vs freemium vs paid, chatbots, coding assistants, image generators, video tools, writing tools, meeting/productivity tools, marketing workflow, workflow automation, tools for students, how we review AI tools, design tools, data analysis tools — with Article + BreadcrumbList + FAQPage JSON-LD
+- **Editorial copy for all 14 categories** (`data/category-copy.ts`): intro, "What to look for" checklist, FAQ + FAQPage JSON-LD on category pages
+- Related-guide internal linking on tool, alternatives and comparison pages; guides linked from free-tools, categories, trending, new, home
+
+### SEO & metadata
+- `lib/seo.ts`: `pageMetadata()` helper (title/template handling, canonical, Open Graph, Twitter card, per-page image)
+- New/rewritten pages: `/terms/` (768 words), `/about/` (671 words), `/privacy/` (1,010 words: AdSense/Google partner-sites disclosure, cookies, GDPR/UK/CCPA, opt-out links), `/contact/` (email + GitHub issue), `/submit/`, `/categories/`, `/trending/`, `/new/` — all with pageMetadata + JSON-LD
+- `app/not-found.tsx`: custom 404 with navigation (noindex)
+- `/search/`: static H1 fallback via Suspense so exported HTML is not empty; `robots.ts` no longer disallows `/search/` (page itself is `noindex, follow`)
+- Tool pages: info card (pricing model, category, topics, last checked), `dateModified` in SoftwareApplication JSON-LD
+
+### AdSense integration
+- `scripts/inject-adsense.mjs` + npm `postbuild`: injects the literal `<script async src=".../adsbygoogle.js?client=ca-pub-…" crossorigin="anonymous">` before `</head>` in every exported HTML file when `NEXT_PUBLIC_ADSENSE_CLIENT` is set (validated `^ca-pub-\d{16}$`; no-op otherwise; idempotent)
+- Removed `next/script` AdSense block from `app/layout.tsx` (in static export it did not produce a literal script tag in `<head>`)
+- `components/AdSlot.tsx`: renders and pushes only when both client ID and slot ID are configured
+
+### Verification
+- Static audit of `out/`: 749 files / 295 HTML / 36.9 MB — 0 missing titles, descriptions, canonicals, og:image, twitter:card, viewport, GSC meta, alt text; 0 H1≠1; 0 JSON-LD errors; 0 broken internal links (13,062 checked); sitemap = indexable pages = 292
+- Headless Edge (CDP) check: 23 pages × 2 viewports (desktop 1280×900, mobile 390×844) — 0 horizontal overflow, 0 console errors, 0 hydration errors, 1 H1 per page; mobile hamburger menu and desktop search verified; screenshots reviewed
+- Dummy AdSense build (`ca-pub-0000000000000000`): script tag present once in `<head>` of all 295 pages, ad slots render, layout unchanged
+
 ## 2026-12-23 — Content expansion (alternatives, comparisons, free tools)
 
 ### New pages (295 static pages total, sitemap 143 → 288 URLs)

@@ -12,7 +12,7 @@
       "openai",
       "gpt"
     ],
-    "url": "https://chat.openai.com",
+    "url": "https://chatgpt.com",
     "pricing": "freemium",
     "features": [
       "Natural conversation",
@@ -24,7 +24,7 @@
     "imageUrl": "/images/tools/chatgpt.jpg",
     "featured": true,
     "dateAdded": "2024-01-15",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "claude",
@@ -49,7 +49,7 @@
     "imageUrl": "/images/tools/claude.jpg",
     "featured": true,
     "dateAdded": "2024-02-01",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "gemini",
@@ -75,7 +75,7 @@
     "imageUrl": "/images/tools/gemini.jpg",
     "featured": true,
     "dateAdded": "2024-01-20",
-    "lastUpdated": "2024-03-18"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "midjourney",
@@ -100,7 +100,7 @@
     "imageUrl": "/images/tools/midjourney.jpg",
     "featured": true,
     "dateAdded": "2024-01-10",
-    "lastUpdated": "2024-03-15"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "dalle-3",
@@ -114,7 +114,7 @@
       "text-to-image",
       "photorealistic"
     ],
-    "url": "https://openai.com/dall-e-3",
+    "url": "https://openai.com/index/dall-e-3/",
     "pricing": "paid",
     "features": [
       "Text-to-image",
@@ -125,7 +125,7 @@
     "imageUrl": "/images/tools/dalle-3.jpg",
     "featured": true,
     "dateAdded": "2024-01-05",
-    "lastUpdated": "2024-03-12"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "stable-diffusion",
@@ -150,7 +150,7 @@
     "imageUrl": "/images/tools/stable-diffusion.jpg",
     "featured": true,
     "dateAdded": "2024-01-12",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "github-copilot",
@@ -175,7 +175,7 @@
     "imageUrl": "/images/tools/github-copilot.jpg",
     "featured": true,
     "dateAdded": "2024-01-08",
-    "lastUpdated": "2024-03-10"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "cursor",
@@ -200,7 +200,7 @@
     "imageUrl": "/images/tools/cursor.jpg",
     "featured": true,
     "dateAdded": "2024-02-10",
-    "lastUpdated": "2024-03-25"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "runway-ml",
@@ -214,7 +214,7 @@
       "ai-video",
       "creative-tools"
     ],
-    "url": "https://runwayml.com",
+    "url": "https://runway.com/",
     "pricing": "freemium",
     "features": [
       "Video generation",
@@ -225,7 +225,7 @@
     "imageUrl": "/images/tools/runway-ml.jpg",
     "featured": true,
     "dateAdded": "2024-01-18",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "pika",
@@ -250,7 +250,7 @@
     "imageUrl": "/images/tools/pika.jpg",
     "featured": true,
     "dateAdded": "2024-02-15",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "jasper",
@@ -275,7 +275,7 @@
     "imageUrl": "/images/tools/jasper.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
-    "lastUpdated": "2024-03-15"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "copy-ai",
@@ -300,7 +300,7 @@
     "imageUrl": "/images/tools/copy-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
-    "lastUpdated": "2024-03-12"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "grammarly",
@@ -325,7 +325,7 @@
     "imageUrl": "/images/tools/grammarly.jpg",
     "featured": true,
     "dateAdded": "2024-01-20",
-    "lastUpdated": "2024-03-18"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "canva-ai",
@@ -350,7 +350,7 @@
     "imageUrl": "/images/tools/canva-ai.jpg",
     "featured": true,
     "dateAdded": "2024-02-12",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "figma-ai",
@@ -364,7 +364,7 @@
       "figma",
       "ai-design"
     ],
-    "url": "https://figma.com/ai",
+    "url": "https://www.figma.com/ai/",
     "pricing": "free",
     "features": [
       "UI generation",
@@ -375,7 +375,7 @@
     "imageUrl": "/images/tools/figma-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-20",
-    "lastUpdated": "2024-03-25"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "eleven-labs",
@@ -400,7 +400,7 @@
     "imageUrl": "/images/tools/eleven-labs.jpg",
     "featured": true,
     "dateAdded": "2024-01-28",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "murf-ai",
@@ -425,7 +425,7 @@
     "imageUrl": "/images/tools/murf-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
-    "lastUpdated": "2024-03-18"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "suno-ai",
@@ -439,7 +439,7 @@
       "song-creation",
       "audio"
     ],
-    "url": "https://suno.ai",
+    "url": "https://suno.com",
     "pricing": "freemium",
     "features": [
       "Song generation",
@@ -450,7 +450,7 @@
     "imageUrl": "/images/tools/suno-ai.jpg",
     "featured": true,
     "dateAdded": "2024-03-01",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "notion-ai",
@@ -464,7 +464,7 @@
       "writing",
       "notion"
     ],
-    "url": "https://notion.so/product/ai",
+    "url": "https://www.notion.com/product/ai",
     "pricing": "paid",
     "features": [
       "Content generation",
@@ -475,7 +475,7 @@
     "imageUrl": "/images/tools/notion-ai.jpg",
     "featured": true,
     "dateAdded": "2024-02-25",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "perplexity-ai",
@@ -500,7 +500,7 @@
     "imageUrl": "/images/tools/perplexity-ai.jpg",
     "featured": true,
     "dateAdded": "2024-01-22",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "microsoft-copilot",
@@ -525,7 +525,7 @@
     "imageUrl": "/images/tools/microsoft-copilot.jpg",
     "featured": false,
     "dateAdded": "2024-02-01",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "leonardo-ai",
@@ -550,7 +550,7 @@
     "imageUrl": "/images/tools/leonardo-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-15",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "ideogram",
@@ -575,7 +575,7 @@
     "imageUrl": "/images/tools/ideogram.jpg",
     "featured": false,
     "dateAdded": "2024-02-10",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "synthesia",
@@ -600,7 +600,7 @@
     "imageUrl": "/images/tools/synthesia.jpg",
     "featured": false,
     "dateAdded": "2024-01-18",
-    "lastUpdated": "2024-03-25"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "heygen",
@@ -625,7 +625,7 @@
     "imageUrl": "/images/tools/heygen.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "invideo",
@@ -650,7 +650,7 @@
     "imageUrl": "/images/tools/invideo.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "descript",
@@ -675,7 +675,7 @@
     "imageUrl": "/images/tools/descript.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "whisper",
@@ -689,7 +689,7 @@
       "openai",
       "multilingual"
     ],
-    "url": "https://openai.com/research/whisper",
+    "url": "https://openai.com/index/whisper/",
     "pricing": "free",
     "features": [
       "Speech recognition",
@@ -700,32 +700,7 @@
     "imageUrl": "/images/tools/whisper.jpg",
     "featured": false,
     "dateAdded": "2024-01-12",
-    "lastUpdated": "2024-03-18"
-  },
-  {
-    "id": "playht",
-    "name": "Play.ht",
-    "description": "Play.ht is an AI text-to-speech platform that creates ultra-realistic voiceovers. It offers a wide range of AI voices and is used for creating podcasts, audiobooks, and video voiceovers.",
-    "shortDescription": "Ultra-realistic AI text-to-speech generator",
-    "category": "audio-generation",
-    "tags": [
-      "text-to-speech",
-      "voiceover",
-      "audio",
-      "podcast"
-    ],
-    "url": "https://play.ht",
-    "pricing": "freemium",
-    "features": [
-      "Realistic voices",
-      "Voice cloning",
-      "Multiple languages",
-      "Audio player"
-    ],
-    "imageUrl": "/images/tools/playht.jpg",
-    "featured": false,
-    "dateAdded": "2024-02-12",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "resemble-ai",
@@ -750,7 +725,7 @@
     "imageUrl": "/images/tools/resemble-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
-    "lastUpdated": "2024-03-15"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "tabnine",
@@ -775,13 +750,13 @@
     "imageUrl": "/images/tools/tabnine.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "replit-ghostwriter",
-    "name": "Replit GhostWriter",
-    "description": "Replit GhostWriter is an AI coding assistant integrated into the Replit IDE. It helps developers write, debug, and understand code with real-time suggestions and explanations.",
-    "shortDescription": "AI coding assistant in Replit IDE",
+    "name": "Replit AI",
+    "description": "Replit AI (formerly Ghostwriter) is the AI coding assistant built into the Replit browser IDE. It completes code, explains and fixes errors, and powers an agent that can plan and build apps from natural-language prompts.",
+    "shortDescription": "AI coding assistant and agent in the Replit IDE (formerly Ghostwriter)",
     "category": "code-assistant",
     "tags": [
       "coding",
@@ -800,13 +775,13 @@
     "imageUrl": "/images/tools/replit-ghostwriter.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
-    "lastUpdated": "2024-03-25"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "amazon-codewhisperer",
-    "name": "Amazon CodeWhisperer",
-    "description": "Amazon CodeWhisperer is an AI coding companion that provides code recommendations based on context. It helps developers write code faster and more securely within their IDE.",
-    "shortDescription": "AWS AI coding assistant with security focus",
+    "name": "Amazon Q Developer",
+    "description": "Amazon Q Developer (formerly Amazon CodeWhisperer) is an AI coding companion from AWS. It suggests code in the IDE and CLI, explains and transforms code, scans for security issues, and is tuned for AWS services and APIs.",
+    "shortDescription": "AWS AI coding assistant with security scanning (formerly CodeWhisperer)",
     "category": "code-assistant",
     "tags": [
       "coding",
@@ -814,7 +789,7 @@
       "developer-tools",
       "security"
     ],
-    "url": "https://aws.amazon.com/codewhisperer",
+    "url": "https://aws.amazon.com/q/developer/",
     "pricing": "free",
     "features": [
       "Code suggestions",
@@ -825,7 +800,7 @@
     "imageUrl": "/images/tools/amazon-codewhisperer.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "wordtune",
@@ -850,7 +825,7 @@
     "imageUrl": "/images/tools/wordtune.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "prowritingaid",
@@ -875,7 +850,7 @@
     "imageUrl": "/images/tools/prowritingaid.jpg",
     "featured": false,
     "dateAdded": "2024-01-30",
-    "lastUpdated": "2024-03-18"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "hemingway-editor",
@@ -900,7 +875,7 @@
     "imageUrl": "/images/tools/hemingway-editor.jpg",
     "featured": false,
     "dateAdded": "2024-02-22",
-    "lastUpdated": "2024-03-25"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "uizard",
@@ -925,7 +900,7 @@
     "imageUrl": "/images/tools/uizard.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "galileo-ai",
@@ -950,7 +925,7 @@
     "imageUrl": "/images/tools/galileo-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-10",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "designs-ai",
@@ -975,7 +950,7 @@
     "imageUrl": "/images/tools/designs-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-18",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "adobe-firefly",
@@ -1000,7 +975,7 @@
     "imageUrl": "/images/tools/adobe-firefly.jpg",
     "featured": false,
     "dateAdded": "2024-02-01",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "bing-image-creator",
@@ -1014,7 +989,7 @@
       "dall-e",
       "creative"
     ],
-    "url": "https://bing.com/images/create",
+    "url": "https://www.bing.com/images/create",
     "pricing": "free",
     "features": [
       "Text to image",
@@ -1025,7 +1000,7 @@
     "imageUrl": "/images/tools/bing-image-creator.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "elicit",
@@ -1050,7 +1025,7 @@
     "imageUrl": "/images/tools/elicit.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "consensus",
@@ -1075,7 +1050,7 @@
     "imageUrl": "/images/tools/consensus.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "scite-ai",
@@ -1100,7 +1075,7 @@
     "imageUrl": "/images/tools/scite-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "semantic-scholar",
@@ -1125,7 +1100,7 @@
     "imageUrl": "/images/tools/semantic-scholar.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "otter-ai",
@@ -1150,7 +1125,7 @@
     "imageUrl": "/images/tools/otter-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "fireflies-ai",
@@ -1175,7 +1150,7 @@
     "imageUrl": "/images/tools/fireflies-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "reclaim-ai",
@@ -1200,7 +1175,7 @@
     "imageUrl": "/images/tools/reclaim-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "motion-ai",
@@ -1225,13 +1200,13 @@
     "imageUrl": "/images/tools/motion-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-30",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "surfer-seo",
-    "name": "Surfer SEO",
-    "description": "Surfer SEO is an AI-powered SEO tool that helps optimize content for search engines. It analyzes top-ranking pages and provides recommendations for improving your content's SEO performance.",
-    "shortDescription": "AI SEO tool for content optimization",
+    "name": "Surfer",
+    "description": "Surfer (formerly Surfer SEO) is an AI-powered SEO and content optimization platform. It analyzes top-ranking pages and gives writers data-backed recommendations on structure, terms, and length while they draft content.",
+    "shortDescription": "AI SEO and content optimization platform (formerly Surfer SEO)",
     "category": "marketing",
     "tags": [
       "seo",
@@ -1239,7 +1214,7 @@
       "marketing",
       "keyword-research"
     ],
-    "url": "https://surferseo.com",
+    "url": "https://surfer.ai/",
     "pricing": "paid",
     "features": [
       "Content editor",
@@ -1250,7 +1225,7 @@
     "imageUrl": "/images/tools/surfer-seo.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "clearscope",
@@ -1275,13 +1250,13 @@
     "imageUrl": "/images/tools/clearscope.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "marketmuse",
-    "name": "MarketMuse",
-    "description": "MarketMuse is an AI content planning and optimization platform. It helps content teams create comprehensive, authoritative content that ranks well in search engines.",
-    "shortDescription": "AI content strategy and planning platform",
+    "name": "MarketMuse (Siteimprove)",
+    "description": "MarketMuse, now part of Siteimprove, is an AI content planning and optimization platform. It helps content teams audit existing pages, spot topic gaps, and build data-driven content briefs that support search visibility.",
+    "shortDescription": "AI content planning and optimization platform, now part of Siteimprove",
     "category": "marketing",
     "tags": [
       "content-strategy",
@@ -1289,7 +1264,7 @@
       "marketing",
       "planning"
     ],
-    "url": "https://marketmuse.com",
+    "url": "https://www.siteimprove.com/marketmuse/",
     "pricing": "paid",
     "features": [
       "Content planning",
@@ -1300,13 +1275,13 @@
     "imageUrl": "/images/tools/marketmuse.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "phrasee",
-    "name": "Phrasee",
-    "description": "Phrasee is an AI platform for generating marketing language that resonates with audiences. It creates optimized subject lines, headlines, and copy for email and social media campaigns.",
-    "shortDescription": "AI-powered marketing language generation",
+    "name": "Jacquard (formerly Phrasee)",
+    "description": "Jacquard (formerly Phrasee) is an AI platform for generating on-brand marketing language. It produces and tests subject lines, headlines, and campaign copy for email, social, and paid channels while staying aligned with a brand voice.",
+    "shortDescription": "AI-powered brand language and marketing copy platform",
     "category": "marketing",
     "tags": [
       "marketing",
@@ -1314,7 +1289,7 @@
       "email",
       "optimization"
     ],
-    "url": "https://phrasee.co",
+    "url": "https://www.jacquard.com/",
     "pricing": "paid",
     "features": [
       "Language generation",
@@ -1325,13 +1300,13 @@
     "imageUrl": "/images/tools/phrasee.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
-    "lastUpdated": "2024-03-18"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "drift",
-    "name": "Drift",
-    "description": "Drift is a conversational marketing platform with AI-powered chatbots. It helps businesses engage website visitors, qualify leads, and provide customer support through automated conversations.",
-    "shortDescription": "AI chatbot for conversational marketing",
+    "name": "Drift (Salesloft)",
+    "description": "Drift, now part of Salesloft, is a conversational marketing platform with AI-powered chat agents. It helps businesses engage website visitors, qualify leads, book meetings, and hand conversations to sales reps.",
+    "shortDescription": "AI chat agents and conversational marketing platform",
     "category": "marketing",
     "tags": [
       "chatbot",
@@ -1339,7 +1314,7 @@
       "sales",
       "conversational"
     ],
-    "url": "https://drift.com",
+    "url": "https://www.salesloft.com/platform/chat-agents",
     "pricing": "paid",
     "features": [
       "AI chatbots",
@@ -1350,7 +1325,7 @@
     "imageUrl": "/images/tools/drift.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
-    "lastUpdated": "2024-03-25"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "coursebox",
@@ -1375,7 +1350,7 @@
     "imageUrl": "/images/tools/coursebox.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "gradescope",
@@ -1400,7 +1375,7 @@
     "imageUrl": "/images/tools/gradescope.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "squirrel-ai",
@@ -1425,7 +1400,7 @@
     "imageUrl": "/images/tools/squirrel-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "cognii",
@@ -1450,7 +1425,7 @@
     "imageUrl": "/images/tools/cognii.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "julius-ai",
@@ -1475,7 +1450,7 @@
     "imageUrl": "/images/tools/julius-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-30",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "obviously-ai",
@@ -1500,7 +1475,7 @@
     "imageUrl": "/images/tools/obviously-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "akkio",
@@ -1525,7 +1500,7 @@
     "imageUrl": "/images/tools/akkio.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "monkeylearn",
@@ -1550,7 +1525,7 @@
     "imageUrl": "/images/tools/monkeylearn.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
-    "lastUpdated": "2024-03-25"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "zapier-ai",
@@ -1575,7 +1550,7 @@
     "imageUrl": "/images/tools/zapier-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "make",
@@ -1600,7 +1575,7 @@
     "imageUrl": "/images/tools/make.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "bardeen",
@@ -1625,7 +1600,7 @@
     "imageUrl": "/images/tools/bardeen.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "n8n",
@@ -1650,32 +1625,7 @@
     "imageUrl": "/images/tools/n8n.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
-    "lastUpdated": "2024-03-28"
-  },
-  {
-    "id": "jasper-art",
-    "name": "Jasper Art",
-    "description": "Jasper Art is an AI image generation tool by Jasper. It creates unique images from text descriptions for marketing and content creation purposes.",
-    "shortDescription": "AI image generator by Jasper for marketing",
-    "category": "image-generation",
-    "tags": [
-      "image-generation",
-      "jasper",
-      "marketing",
-      "creative"
-    ],
-    "url": "https://jasper.ai/art",
-    "pricing": "paid",
-    "features": [
-      "Text to image",
-      "Marketing focused",
-      "High quality",
-      "Brand consistency"
-    ],
-    "imageUrl": "/images/tools/jasper-art.jpg",
-    "featured": false,
-    "dateAdded": "2024-02-15",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "chatsonic",
@@ -1700,32 +1650,7 @@
     "imageUrl": "/images/tools/chatsonic.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
-    "lastUpdated": "2024-03-28"
-  },
-  {
-    "id": "moonbeam-ai",
-    "name": "Moonbeam AI",
-    "description": "Moonbeam AI is a writing assistant specialized for long-form content. It helps writers create essays, articles, and stories with AI-powered suggestions and generation.",
-    "shortDescription": "AI writing assistant for long-form content",
-    "category": "writing-assistant",
-    "tags": [
-      "writing",
-      "long-form",
-      "essays",
-      "content-creation"
-    ],
-    "url": "https://moonbeam.ai",
-    "pricing": "freemium",
-    "features": [
-      "Long-form writing",
-      "Essay generation",
-      "AI suggestions",
-      "Multiple formats"
-    ],
-    "imageUrl": "/images/tools/moonbeam-ai.jpg",
-    "featured": false,
-    "dateAdded": "2024-02-20",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "close-chat",
@@ -1750,7 +1675,7 @@
     "imageUrl": "/images/tools/close-chat.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "people-data-labs",
@@ -1775,7 +1700,7 @@
     "imageUrl": "/images/tools/people-data-labs.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "lensa-ai",
@@ -1789,7 +1714,7 @@
       "selfie",
       "mobile"
     ],
-    "url": "https://lensa.ai",
+    "url": "https://lensa.app/",
     "pricing": "freemium",
     "features": [
       "AI photo editing",
@@ -1800,7 +1725,7 @@
     "imageUrl": "/images/tools/lensa-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "faceapp",
@@ -1825,7 +1750,7 @@
     "imageUrl": "/images/tools/faceapp.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "mem-ai",
@@ -1850,7 +1775,7 @@
     "imageUrl": "/images/tools/mem-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "reflect-notes",
@@ -1875,7 +1800,7 @@
     "imageUrl": "/images/tools/reflect-notes.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "tana",
@@ -1900,7 +1825,7 @@
     "imageUrl": "/images/tools/tana.jpg",
     "featured": false,
     "dateAdded": "2024-02-22",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "craft-ai",
@@ -1914,7 +1839,7 @@
       "productivity",
       "editor"
     ],
-    "url": "https://craft.do/ai",
+    "url": "https://www.craft.do/",
     "pricing": "freemium",
     "features": [
       "AI writing",
@@ -1925,7 +1850,7 @@
     "imageUrl": "/images/tools/craft-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "loopgpt",
@@ -1950,7 +1875,7 @@
     "imageUrl": "/images/tools/loopgpt.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
-    "lastUpdated": "2024-03-25"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "babyagi",
@@ -1975,7 +1900,7 @@
     "imageUrl": "/images/tools/babyagi.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "autogpt",
@@ -2000,7 +1925,7 @@
     "imageUrl": "/images/tools/autogpt.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "agentgpt",
@@ -2025,7 +1950,7 @@
     "imageUrl": "/images/tools/agentgpt.jpg",
     "featured": false,
     "dateAdded": "2024-01-30",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "superhuman-ai",
@@ -2039,7 +1964,7 @@
       "ai-assistant",
       "communication"
     ],
-    "url": "https://superhuman.com/ai",
+    "url": "https://superhuman.com/mail/features/ai-native-email-client",
     "pricing": "paid",
     "features": [
       "AI email writing",
@@ -2050,7 +1975,7 @@
     "imageUrl": "/images/tools/superhuman-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "shortwave",
@@ -2075,7 +2000,7 @@
     "imageUrl": "/images/tools/shortwave.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "superseek",
@@ -2100,7 +2025,7 @@
     "imageUrl": "/images/tools/superseek.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "paralleldots",
@@ -2125,7 +2050,7 @@
     "imageUrl": "/images/tools/paralleldots.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "snorkel-ai",
@@ -2150,7 +2075,7 @@
     "imageUrl": "/images/tools/snorkel-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "labelbox",
@@ -2175,7 +2100,7 @@
     "imageUrl": "/images/tools/labelbox.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "scale-ai",
@@ -2200,7 +2125,7 @@
     "imageUrl": "/images/tools/scale-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-01",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "roboflow",
@@ -2225,7 +2150,7 @@
     "imageUrl": "/images/tools/roboflow.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "h2o-ai",
@@ -2250,7 +2175,7 @@
     "imageUrl": "/images/tools/h2o-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "data-robot",
@@ -2275,7 +2200,7 @@
     "imageUrl": "/images/tools/data-robot.jpg",
     "featured": false,
     "dateAdded": "2024-01-30",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "bigquery-ml",
@@ -2300,7 +2225,7 @@
     "imageUrl": "/images/tools/bigquery-ml.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "sagemaker",
@@ -2325,7 +2250,7 @@
     "imageUrl": "/images/tools/sagemaker.jpg",
     "featured": false,
     "dateAdded": "2024-01-18",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "comet-ml",
@@ -2339,7 +2264,7 @@
       "collaboration",
       "developer-tools"
     ],
-    "url": "https://comet.com",
+    "url": "https://www.comet.com/site/",
     "pricing": "freemium",
     "features": [
       "Experiment tracking",
@@ -2350,7 +2275,7 @@
     "imageUrl": "/images/tools/comet-ml.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
-    "lastUpdated": "2024-03-20"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "weights-biases",
@@ -2375,7 +2300,7 @@
     "imageUrl": "/images/tools/weights-biases.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "neptune-ai",
@@ -2400,7 +2325,7 @@
     "imageUrl": "/images/tools/neptune-ai.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
-    "lastUpdated": "2024-03-25"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "mlflow",
@@ -2425,7 +2350,7 @@
     "imageUrl": "/images/tools/mlflow.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "kubeflow",
@@ -2450,7 +2375,7 @@
     "imageUrl": "/images/tools/kubeflow.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "clearml",
@@ -2475,32 +2400,7 @@
     "imageUrl": "/images/tools/clearml.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
-    "lastUpdated": "2024-03-26"
-  },
-  {
-    "id": "feathr",
-    "name": "Feathr",
-    "description": "Feathr is a feature store for machine learning by LinkedIn. It helps data scientists manage, share, and serve features for ML models at scale.",
-    "shortDescription": "Feature store for machine learning",
-    "category": "data-analysis",
-    "tags": [
-      "feature-store",
-      "machine-learning",
-      "linkedin",
-      "open-source"
-    ],
-    "url": "https://feathr.ai",
-    "pricing": "free",
-    "features": [
-      "Feature management",
-      "Feature sharing",
-      "Scalable",
-      "Open source"
-    ],
-    "imageUrl": "/images/tools/feathr.jpg",
-    "featured": false,
-    "dateAdded": "2024-01-25",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "tecton",
@@ -2525,32 +2425,7 @@
     "imageUrl": "/images/tools/tecton.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
-    "lastUpdated": "2024-03-28"
-  },
-  {
-    "id": "feature-form",
-    "name": "FeatureForm",
-    "description": "FeatureForm is a virtual feature store for machine learning. It helps data teams manage and share features across different data sources and ML models.",
-    "shortDescription": "Virtual feature store for ML",
-    "category": "data-analysis",
-    "tags": [
-      "feature-store",
-      "machine-learning",
-      "data-management",
-      "open-source"
-    ],
-    "url": "https://featureform.com",
-    "pricing": "freemium",
-    "features": [
-      "Feature management",
-      "Virtual store",
-      "Data sources",
-      "Open source"
-    ],
-    "imageUrl": "/images/tools/feature-form.jpg",
-    "featured": false,
-    "dateAdded": "2024-01-30",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "deepl",
@@ -2575,7 +2450,7 @@
     "imageUrl": "/images/tools/deepl.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "google-translate-ai",
@@ -2600,7 +2475,7 @@
     "imageUrl": "/images/tools/google-translate-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "rask-ai",
@@ -2625,7 +2500,7 @@
     "imageUrl": "/images/tools/rask-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "papercup",
@@ -2639,7 +2514,7 @@
       "video",
       "multilingual"
     ],
-    "url": "https://papercup.com",
+    "url": "https://www.rws.com/localization/services/translation-services/video-and-audio-translation/ai-dubbing-and-vo/",
     "pricing": "paid",
     "features": [
       "AI dubbing",
@@ -2650,7 +2525,7 @@
     "imageUrl": "/images/tools/papercup.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
-    "lastUpdated": "2024-03-25"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "vizrt",
@@ -2675,32 +2550,7 @@
     "imageUrl": "/images/tools/vizrt.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
-    "lastUpdated": "2024-03-20"
-  },
-  {
-    "id": "hour-one",
-    "name": "Hour One",
-    "description": "Hour One is an AI video generation platform that creates professional videos with virtual presenters. It's used for marketing, training, and communication videos.",
-    "shortDescription": "AI video generation with virtual presenters",
-    "category": "video-generation",
-    "tags": [
-      "video-generation",
-      "virtual-presenter",
-      "marketing",
-      "ai-video"
-    ],
-    "url": "https://hourone.ai",
-    "pricing": "freemium",
-    "features": [
-      "Virtual presenters",
-      "Video templates",
-      "Multi-language",
-      "Custom branding"
-    ],
-    "imageUrl": "/images/tools/hour-one.jpg",
-    "featured": false,
-    "dateAdded": "2024-02-18",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "deepmotion",
@@ -2725,7 +2575,7 @@
     "imageUrl": "/images/tools/deepmotion.jpg",
     "featured": false,
     "dateAdded": "2024-01-30",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "radaar",
@@ -2750,7 +2600,7 @@
     "imageUrl": "/images/tools/radaar.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "publer",
@@ -2775,7 +2625,7 @@
     "imageUrl": "/images/tools/publer.jpg",
     "featured": false,
     "dateAdded": "2024-01-22",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "contentstudio",
@@ -2800,7 +2650,7 @@
     "imageUrl": "/images/tools/contentstudio.jpg",
     "featured": false,
     "dateAdded": "2024-02-15",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "socialbee",
@@ -2825,7 +2675,7 @@
     "imageUrl": "/images/tools/socialbee.jpg",
     "featured": false,
     "dateAdded": "2024-01-28",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "predis-ai",
@@ -2850,7 +2700,7 @@
     "imageUrl": "/images/tools/predis-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-20",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "opus-clip",
@@ -2875,13 +2725,13 @@
     "imageUrl": "/images/tools/opus-clip.jpg",
     "featured": false,
     "dateAdded": "2024-01-18",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "vidyo-ai",
-    "name": "Vidyo.ai",
-    "description": "Vidyo.ai is an AI platform that creates short video clips from long-form content. It helps creators repurpose content for social media platforms.",
-    "shortDescription": "AI video repurposing for social media",
+    "name": "Quso.ai (formerly Vidyo.ai)",
+    "description": "Quso.ai (formerly Vidyo.ai) is an AI platform that turns long-form videos and podcasts into short clips optimized for social media. It finds highlight moments automatically, adds captions, and helps creators repurpose content at scale.",
+    "shortDescription": "AI video repurposing for social media (formerly Vidyo.ai)",
     "category": "video-generation",
     "tags": [
       "video-repurposing",
@@ -2889,7 +2739,7 @@
       "short-form",
       "ai-editing"
     ],
-    "url": "https://vidyo.ai",
+    "url": "https://quso.ai/",
     "pricing": "freemium",
     "features": [
       "Video repurposing",
@@ -2900,11 +2750,11 @@
     "imageUrl": "/images/tools/vidyo-ai.jpg",
     "featured": false,
     "dateAdded": "2024-02-05",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "munch",
-    "name": "Munch",
+    "name": "Munch Studio",
     "description": "Munch is an AI video editing platform that extracts engaging clips from long videos. It uses AI to identify the most shareable moments for social media.",
     "shortDescription": "AI video clip extraction platform",
     "category": "video-generation",
@@ -2914,7 +2764,7 @@
       "social-media",
       "ai"
     ],
-    "url": "https://getmunch.com",
+    "url": "https://www.munchstudio.com/",
     "pricing": "freemium",
     "features": [
       "Clip extraction",
@@ -2925,7 +2775,7 @@
     "imageUrl": "/images/tools/munch.jpg",
     "featured": false,
     "dateAdded": "2024-01-25",
-    "lastUpdated": "2024-03-26"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "kapwing",
@@ -2950,7 +2800,7 @@
     "imageUrl": "/images/tools/kapwing.jpg",
     "featured": false,
     "dateAdded": "2024-02-12",
-    "lastUpdated": "2024-03-28"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "veed-io",
@@ -2975,7 +2825,7 @@
     "imageUrl": "/images/tools/veed-io.jpg",
     "featured": false,
     "dateAdded": "2024-01-20",
-    "lastUpdated": "2024-03-24"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "lumen5",
@@ -3000,7 +2850,7 @@
     "imageUrl": "/images/tools/lumen5.jpg",
     "featured": false,
     "dateAdded": "2024-02-18",
-    "lastUpdated": "2024-03-22"
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": "pictory",
@@ -3025,6 +2875,6 @@
     "imageUrl": "/images/tools/pictory.jpg",
     "featured": false,
     "dateAdded": "2024-02-08",
-    "lastUpdated": "2024-03-25"
+    "lastUpdated": "2026-12-23"
   }
 ]

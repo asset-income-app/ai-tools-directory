@@ -92,6 +92,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/guides" className="hover:text-white">
+                  AI Tool Guides
+                </Link>
+              </li>
+              <li>
                 <Link href="/free-ai-tools" className="hover:text-white">
                   Free AI Tools
                 </Link>
@@ -114,6 +119,11 @@ export default function Footer() {
               <li>
                 <Link href="/privacy" className="hover:text-white">
                   Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link href="/terms" className="hover:text-white">
+                  Terms of Use
                 </Link>
               </li>
             </ul>

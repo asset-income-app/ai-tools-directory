@@ -9,9 +9,12 @@ import {
   getAllTools,
   getCategoryById,
   getComparisonsForTool,
+  getGuidesForTool,
 } from '@/lib/data';
 import { absUrl, withBase } from '@/lib/site';
 import { buildPricingAnswer, ToolFaq } from '@/lib/tool-content';
+import { pageMetadata, DEFAULT_OG_IMAGE, OgImage } from '@/lib/seo';
+import { guideReadingTime } from '@/data/guide-types';
 
 interface ToolPageProps {
   params: {
@@ -53,25 +56,19 @@ export async function generateMetadata({ params }: ToolPageProps): Promise<Metad
   }
 
   const category = getCategoryById(tool.category);
-  const title = `${tool.name} — Features, Pricing & Alternatives`;
+  const title = `${tool.name}: Features, Pricing & Alternatives`;
   const description = `${tool.shortDescription}. ${tool.name} is listed under ${category?.name ?? tool.category} in our AI tools directory.`;
+  const image: OgImage = tool.imageUrl
+    ? { url: absUrl(tool.imageUrl), width: 800, height: 450, alt: tool.name }
+    : DEFAULT_OG_IMAGE;
 
-  return {
+  return pageMetadata({
     title,
     description,
-    alternates: {
-      canonical: `/tool/${tool.id}/`,
-    },
-    openGraph: {
-      type: 'website',
-      title: `${tool.name} — AI Tools Directory`,
-      description,
-      url: absUrl(`/tool/${tool.id}/`),
-      images: tool.imageUrl
-        ? [{ url: absUrl(tool.imageUrl), width: 800, height: 450, alt: tool.name }]
-        : [],
-    },
-  };
+    path: `/tool/${tool.id}/`,
+    useTemplate: false,
+    image,
+  });
 }
 
 function buildFaqs(toolName: string, description: string, pricing: string, categoryName: string, tags: string[], relatedNames: string[]): ToolFaq[] {
@@ -119,6 +116,7 @@ export default function ToolPage({ params }: ToolPageProps) {
   const categorySlug = category?.slug ?? tool.category;
   const relatedTools = getRelatedTools(tool);
   const comparisons = getComparisonsForTool(tool.id);
+  const guides = getGuidesForTool(tool, 3);
   const faqs = buildFaqs(
     tool.name,
     tool.description,
@@ -156,6 +154,7 @@ export default function ToolPage({ params }: ToolPageProps) {
         applicationCategory:
           schemaCategoryMap[tool.category] ?? 'UtilitiesApplication',
         operatingSystem: 'Web',
+        dateModified: tool.lastUpdated,
         ...(tool.pricing === 'free' || tool.pricing === 'freemium'
           ? {
               offers: {
@@ -281,6 +280,33 @@ export default function ToolPage({ params }: ToolPageProps) {
 
                   <p className="text-gray-600 mb-6">{tool.description}</p>
 
+                  <dl className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6 text-sm">
+                    <div className="bg-gray-50 rounded-lg p-3">
+                      <dt className="text-gray-500">Pricing model</dt>
+                      <dd className="font-semibold text-gray-900 mt-0.5">
+                        {pricingLabels[tool.pricing]}
+                      </dd>
+                    </div>
+                    <div className="bg-gray-50 rounded-lg p-3">
+                      <dt className="text-gray-500">Category</dt>
+                      <dd className="font-semibold text-gray-900 mt-0.5">
+                        {categoryName}
+                      </dd>
+                    </div>
+                    <div className="bg-gray-50 rounded-lg p-3">
+                      <dt className="text-gray-500">Topics</dt>
+                      <dd className="font-semibold text-gray-900 mt-0.5">
+                        {tool.tags.length}
+                      </dd>
+                    </div>
+                    <div className="bg-gray-50 rounded-lg p-3">
+                      <dt className="text-gray-500">Last checked</dt>
+                      <dd className="font-semibold text-gray-900 mt-0.5">
+                        {tool.lastUpdated}
+                      </dd>
+                    </div>
+                  </dl>
+
                   <div className="flex flex-wrap gap-2 mb-6">
                     {tool.tags.map((tag) => (
                       <Link
@@ -350,6 +376,40 @@ export default function ToolPage({ params }: ToolPageProps) {
                     ))}
                   </ul>
                 </div>
+
+                {/* Further reading */}
+                {guides.length > 0 && (
+                  <div className="bg-white rounded-xl shadow-sm p-6 mb-6">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                      Further reading
+                    </h2>
+                    <div className="space-y-3">
+                      {guides.map((guide) => (
+                        <Link
+                          key={guide.slug}
+                          href={`/guides/${guide.slug}`}
+                          className="block group p-4 rounded-lg border border-gray-200 hover:border-primary-200 hover:bg-primary-50/40 transition-colors"
+                        >
+                          <p className="font-semibold text-gray-900 group-hover:text-primary-600">
+                            {guide.title}
+                          </p>
+                          <p className="text-sm text-gray-600 mt-1">
+                            {guide.excerpt}
+                          </p>
+                          <span className="text-xs text-gray-500 mt-2 inline-block">
+                            {guideReadingTime(guide)} min read →
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+                    <Link
+                      href="/guides"
+                      className="inline-block mt-4 text-sm font-medium text-primary-600 hover:text-primary-700"
+                    >
+                      All AI tool guides →
+                    </Link>
+                  </div>
+                )}
 
                 {/* FAQ */}
                 <div className="bg-white rounded-xl shadow-sm p-6 mb-6">

@@ -1,4 +1,3 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Header, Footer, ToolCard, CategoryNav, AdSlot } from '@/components';
 import {
@@ -9,18 +8,20 @@ import {
   getAllTags,
   getComparisons,
   getFreeTools,
+  getAllGuides,
 } from '@/lib/data';
+import { guideReadingTime } from '@/data/guide-types';
+import { pageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: {
-    absolute: 'AI Tools Directory - Find the Best AI Tools for Your Needs',
-  },
-  description:
-    'Discover and compare curated AI tools across chatbots, image generation, video, audio, coding, writing, design, research, marketing and productivity categories.',
-  alternates: {
-    canonical: '/',
-  },
-};
+const TOOL_COUNT = getAllTools().length;
+const CATEGORY_COUNT = getAllCategories().length;
+
+export const metadata = pageMetadata({
+  title: 'AI Tools Directory - Find the Best AI Tools for Your Needs',
+  description: `Discover and compare ${TOOL_COUNT} curated AI tools across ${CATEGORY_COUNT} categories — chatbots, image generation, video, coding, writing and more — plus guides and comparisons.`,
+  path: '/',
+  useTemplate: false,
+});
 
 export default function Home() {
   const featuredTools = getFeaturedTools();
@@ -30,6 +31,7 @@ export default function Home() {
   const totalTags = getAllTags().length;
   const comparisons = getComparisons();
   const freeToolCount = getFreeTools().length;
+  const guides = getAllGuides().slice(0, 6);
 
   return (
     <>
@@ -63,6 +65,9 @@ export default function Home() {
                   View Featured
                 </Link>
               </div>
+              <p className="mt-6 text-sm text-gray-500">
+                Independent editorial directory · No paid rankings · Supported by display ads
+              </p>
             </div>
           </div>
         </section>
@@ -207,6 +212,48 @@ export default function Home() {
               >
                 Free AI Tools →
               </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* Guides */}
+        <section className="py-12">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex items-center justify-between mb-8">
+              <div>
+                <h2 className="text-3xl font-bold text-gray-900">
+                  AI Tool Guides
+                </h2>
+                <p className="text-gray-600 mt-2">
+                  Practical buying advice and workflow tutorials from our editors
+                </p>
+              </div>
+              <Link
+                href="/guides"
+                className="text-primary-600 hover:text-primary-700 font-medium whitespace-nowrap"
+              >
+                View all guides →
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {guides.map((guide) => (
+                <Link
+                  key={guide.slug}
+                  href={`/guides/${guide.slug}`}
+                  className="group bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow p-6 border border-gray-100 flex flex-col"
+                >
+                  <span className="inline-block self-start px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-primary-50 text-primary-700 uppercase tracking-wide mb-3">
+                    {guide.topic}
+                  </span>
+                  <h3 className="text-lg font-bold text-gray-900 group-hover:text-primary-600 mb-2 leading-snug">
+                    {guide.title}
+                  </h3>
+                  <p className="text-sm text-gray-600 flex-grow">{guide.excerpt}</p>
+                  <span className="mt-4 text-xs text-gray-500">
+                    {guideReadingTime(guide)} min read →
+                  </span>
+                </Link>
+              ))}
             </div>
           </div>
         </section>

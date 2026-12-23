@@ -2,6 +2,9 @@ import { AITool, Category, CategoryInfo, Comparison } from '@/types';
 import toolsData from '@/data/tools.json';
 import categoriesData from '@/data/categories.json';
 import comparisonsData from '@/data/comparisons.json';
+import { GUIDES } from '@/data/guides';
+import { Guide } from '@/data/guide-types';
+import { CATEGORY_COPY, CategoryCopy } from '@/data/category-copy';
 
 export function getAllTools(): AITool[] {
   return toolsData as AITool[];
@@ -131,4 +134,34 @@ export function getComparisonBySlug(slug: string): Comparison | undefined {
 
 export function getComparisonsForTool(toolId: string): Comparison[] {
   return getComparisons().filter((c) => c.a.id === toolId || c.b.id === toolId);
+}
+
+export function getAllGuides(): Guide[] {
+  return GUIDES;
+}
+
+export function getGuideBySlug(slug: string): Guide | undefined {
+  return GUIDES.find((guide) => guide.slug === slug);
+}
+
+export function getGuidesForTool(tool: AITool, limit: number = 3): Guide[] {
+  const byTool = GUIDES.filter((guide) => guide.toolIds.includes(tool.id));
+  const byCategory = GUIDES.filter(
+    (guide) =>
+      !guide.toolIds.includes(tool.id) && guide.categoryIds.includes(tool.category)
+  );
+  return [...byTool, ...byCategory].slice(0, limit);
+}
+
+export function getGuidesForCategory(categoryId: string, limit: number = 3): Guide[] {
+  const primary = GUIDES.filter((guide) => guide.categoryIds[0] === categoryId);
+  const secondary = GUIDES.filter(
+    (guide) =>
+      guide.categoryIds[0] !== categoryId && guide.categoryIds.includes(categoryId)
+  );
+  return [...primary, ...secondary].slice(0, limit);
+}
+
+export function getCategoryCopy(categoryId: string): CategoryCopy | undefined {
+  return CATEGORY_COPY[categoryId];
 }

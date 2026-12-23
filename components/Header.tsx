@@ -21,12 +21,24 @@ export default function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
+          <nav className="hidden lg:flex items-center space-x-6">
             <Link
               href="/categories"
               className="text-gray-600 hover:text-gray-900 font-medium"
             >
               Categories
+            </Link>
+            <Link
+              href="/guides"
+              className="text-gray-600 hover:text-gray-900 font-medium"
+            >
+              Guides
+            </Link>
+            <Link
+              href="/compare"
+              className="text-gray-600 hover:text-gray-900 font-medium"
+            >
+              Compare
             </Link>
             <Link
               href="/trending"
@@ -43,13 +55,13 @@ export default function Header() {
           </nav>
 
           {/* Search Bar */}
-          <div className="hidden md:flex flex-1 max-w-lg mx-8">
+          <div className="hidden lg:flex flex-1 max-w-xs xl:max-w-md mx-4 xl:mx-6">
             <SearchBar />
           </div>
 
           {/* Mobile menu button */}
           <button
-            className="md:hidden p-2 rounded-lg hover:bg-gray-100"
+            className="lg:hidden p-2 rounded-lg hover:bg-gray-100"
             aria-label="Toggle menu"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
@@ -79,18 +91,36 @@ export default function Header() {
         </div>
 
         {/* Mobile Search */}
-        <div className="md:hidden pb-3">
+        <div className="lg:hidden pb-3">
           <SearchBar />
         </div>
 
         {/* Mobile Navigation */}
         {mobileMenuOpen && (
-          <nav className="md:hidden py-4 border-t border-gray-200">
+          <nav className="lg:hidden py-4 border-t border-gray-200">
             <Link
               href="/categories"
               className="block py-2 text-gray-600 hover:text-gray-900"
             >
               Categories
+            </Link>
+            <Link
+              href="/guides"
+              className="block py-2 text-gray-600 hover:text-gray-900"
+            >
+              Guides
+            </Link>
+            <Link
+              href="/compare"
+              className="block py-2 text-gray-600 hover:text-gray-900"
+            >
+              Compare
+            </Link>
+            <Link
+              href="/free-ai-tools"
+              className="block py-2 text-gray-600 hover:text-gray-900"
+            >
+              Free AI Tools
             </Link>
             <Link
               href="/trending"
@@ -103,6 +133,18 @@ export default function Header() {
               className="block py-2 text-gray-600 hover:text-gray-900"
             >
               New Tools
+            </Link>
+            <Link
+              href="/about"
+              className="block py-2 text-gray-600 hover:text-gray-900"
+            >
+              About
+            </Link>
+            <Link
+              href="/contact"
+              className="block py-2 text-gray-600 hover:text-gray-900"
+            >
+              Contact
             </Link>
           </nav>
         )}

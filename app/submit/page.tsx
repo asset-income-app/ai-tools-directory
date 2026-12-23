@@ -1,17 +1,16 @@
 import type { Metadata } from 'next';
 import { Header, Footer } from '@/components';
 import { GITHUB_REPO } from '@/lib/site';
+import { pageMetadata } from '@/lib/seo';
 
 const NEW_ISSUE_URL = `${GITHUB_REPO}/issues/new`;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Submit a Tool',
   description:
-    'How to suggest a new AI tool for the directory, or report corrections to an existing listing.',
-  alternates: {
-    canonical: '/submit/',
-  },
-};
+    'How to suggest a new AI tool for the directory, or report corrections to an existing listing. Listings are editorial — no paid placement.',
+  path: '/submit/',
+});
 
 export default function SubmitPage() {
   return (

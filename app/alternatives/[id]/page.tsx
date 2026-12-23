@@ -7,8 +7,11 @@ import {
   getToolById,
   getAlternatives,
   getCategoryById,
+  getGuidesForTool,
 } from '@/lib/data';
 import { absUrl } from '@/lib/site';
+import { pageMetadata, DEFAULT_OG_IMAGE, OgImage } from '@/lib/seo';
+import { guideReadingTime } from '@/data/guide-types';
 import {
   PRICING_LABELS,
   PRICING_BADGE,
@@ -41,23 +44,17 @@ export async function generateMetadata({
     .slice(0, 3)
     .map((a) => a.name)
     .join(', ')}.`;
+  const image: OgImage = tool.imageUrl
+    ? { url: absUrl(tool.imageUrl), width: 800, height: 450, alt: tool.name }
+    : DEFAULT_OG_IMAGE;
 
-  return {
-    title: `${tool.name} Alternatives: ${alternatives.length} Best Options Compared`,
+  return pageMetadata({
+    title: `${tool.name} Alternatives: ${alternatives.length} Options Compared`,
     description,
-    alternates: {
-      canonical: `/alternatives/${tool.id}/`,
-    },
-    openGraph: {
-      type: 'website',
-      title: `${tool.name} Alternatives — AI Tools Directory`,
-      description,
-      url: absUrl(`/alternatives/${tool.id}/`),
-      images: tool.imageUrl
-        ? [{ url: absUrl(tool.imageUrl), width: 800, height: 450, alt: tool.name }]
-        : [],
-    },
-  };
+    path: `/alternatives/${tool.id}/`,
+    useTemplate: false,
+    image,
+  });
 }
 
 function buildAlternativeFaqs(
@@ -130,6 +127,7 @@ export default function AlternativesPage({ params }: AlternativesPageProps) {
   const alternatives = getAlternatives(tool, 8);
   const faqs = buildAlternativeFaqs(tool, alternatives, categoryName);
   const priceSummary = describePricingMix(alternatives);
+  const guides = getGuidesForTool(tool, 3);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -364,6 +362,30 @@ export default function AlternativesPage({ params }: AlternativesPageProps) {
                 </p>
               </div>
             </div>
+
+            {guides.length > 0 && (
+              <div className="bg-white rounded-xl shadow-sm p-6 md:p-8 mb-6">
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                  Further reading
+                </h2>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  {guides.map((guide) => (
+                    <Link
+                      key={guide.slug}
+                      href={`/guides/${guide.slug}`}
+                      className="block group p-4 rounded-lg border border-gray-200 hover:border-primary-200 hover:bg-primary-50/40 transition-colors"
+                    >
+                      <p className="font-semibold text-gray-900 group-hover:text-primary-600 leading-snug">
+                        {guide.title}
+                      </p>
+                      <span className="text-xs text-gray-500 mt-2 inline-block">
+                        {guideReadingTime(guide)} min read →
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
 
             <div className="bg-white rounded-xl shadow-sm p-6 md:p-8">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">

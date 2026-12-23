@@ -3,23 +3,16 @@ import Link from 'next/link';
 import { Header, Footer, AdSlot } from '@/components';
 import { getComparisons, getCategoryById } from '@/lib/data';
 import { absUrl } from '@/lib/site';
+import { pageMetadata } from '@/lib/seo';
 import { PRICING_LABELS, PRICING_BADGE } from '@/lib/pricing';
 
-export const metadata: Metadata = {
-  title: 'AI Tool Comparisons: Side-by-Side Picks for 2026',
-  description:
-    'Head-to-head AI tool comparisons — pricing, categories, key features and which option to choose. Compare ChatGPT vs Claude, Midjourney vs DALL-E 3, GitHub Copilot vs Cursor and more.',
-  alternates: {
-    canonical: '/compare/',
-  },
-  openGraph: {
-    type: 'website',
-    title: 'AI Tool Comparisons — AI Tools Directory',
-    description:
-      'Head-to-head AI tool comparisons: pricing, features and which option to choose.',
-    url: absUrl('/compare/'),
-  },
-};
+const COMPARISON_COUNT = getComparisons().length;
+
+export const metadata: Metadata = pageMetadata({
+  title: 'AI Tool Comparisons: Side-by-Side Picks',
+  description: `${COMPARISON_COUNT} head-to-head AI tool comparisons — pricing, features and use cases for ChatGPT vs Claude, Midjourney vs DALL-E 3, Copilot vs Cursor and more.`,
+  path: '/compare/',
+});
 
 export default function CompareHubPage() {
   const comparisons = getComparisons();

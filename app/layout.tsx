@@ -1,14 +1,16 @@
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
-import Script from 'next/script';
 import './globals.css';
-import { SITE_URL, SITE_NAME, ADSENSE_CLIENT } from '@/lib/site';
+import { SITE_URL, SITE_NAME } from '@/lib/site';
+import { getAllTools, getAllCategories } from '@/lib/data';
 
 const inter = Inter({ subsets: ['latin'] });
 
+const TOOL_COUNT = getAllTools().length;
+const CATEGORY_COUNT = getAllCategories().length;
+
 const DEFAULT_TITLE = 'AI Tools Directory - Find the Best AI Tools for Your Needs';
-const DEFAULT_DESCRIPTION =
-  'Discover and compare 121 curated AI tools across 14 categories — chatbots, image generation, video, audio, coding assistants, writing, design, research, marketing, productivity and more.';
+const DEFAULT_DESCRIPTION = `Discover and compare ${TOOL_COUNT} curated AI tools across ${CATEGORY_COUNT} categories — chatbots, image generation, video, coding, writing and more — plus buying guides and comparisons.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -82,14 +84,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        {ADSENSE_CLIENT && (
-          <Script
-            async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
-            crossOrigin="anonymous"
-            strategy="afterInteractive"
-          />
-        )}
         {children}
         <script
           type="application/ld+json"

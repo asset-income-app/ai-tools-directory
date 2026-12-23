@@ -1,11 +1,17 @@
 import { MetadataRoute } from 'next';
-import { getAllTools, getAllCategories, getComparisons } from '@/lib/data';
+import {
+  getAllTools,
+  getAllCategories,
+  getComparisons,
+  getAllGuides,
+} from '@/lib/data';
 import { absUrl } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const tools = getAllTools();
   const categories = getAllCategories();
   const comparisons = getComparisons();
+  const guides = getAllGuides();
   const now = new Date();
 
   // Tool pages
@@ -40,6 +46,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
+  // Guide pages
+  const guidePages = guides.map((guide) => ({
+    url: absUrl(`/guides/${guide.slug}/`),
+    lastModified: new Date(guide.dateModified),
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  }));
+
   // Static pages
   const staticPages = [
     {
@@ -49,22 +63,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: absUrl('/categories/'),
+      url: absUrl('/guides/'),
       lastModified: now,
       changeFrequency: 'weekly' as const,
       priority: 0.9,
     },
     {
-      url: absUrl('/trending/'),
+      url: absUrl('/categories/'),
       lastModified: now,
       changeFrequency: 'weekly' as const,
-      priority: 0.7,
-    },
-    {
-      url: absUrl('/new/'),
-      lastModified: now,
-      changeFrequency: 'weekly' as const,
-      priority: 0.7,
+      priority: 0.9,
     },
     {
       url: absUrl('/compare/'),
@@ -79,10 +87,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: absUrl('/trending/'),
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.7,
+    },
+    {
+      url: absUrl('/new/'),
+      lastModified: now,
+      changeFrequency: 'weekly' as const,
+      priority: 0.7,
+    },
+    {
       url: absUrl('/about/'),
       lastModified: now,
       changeFrequency: 'monthly' as const,
-      priority: 0.4,
+      priority: 0.5,
     },
     {
       url: absUrl('/contact/'),
@@ -102,10 +122,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'yearly' as const,
       priority: 0.2,
     },
+    {
+      url: absUrl('/terms/'),
+      lastModified: now,
+      changeFrequency: 'yearly' as const,
+      priority: 0.2,
+    },
   ];
 
   return [
     ...staticPages,
+    ...guidePages,
     ...categoryPages,
     ...toolPages,
     ...comparisonPages,

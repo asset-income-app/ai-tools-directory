@@ -9,8 +9,11 @@ import {
   getComparisonsForTool,
   getAlternatives,
   getCategoryById,
+  getGuidesForTool,
 } from '@/lib/data';
 import { absUrl, withBase } from '@/lib/site';
+import { pageMetadata, DEFAULT_OG_IMAGE, OgImage } from '@/lib/seo';
+import { guideReadingTime } from '@/data/guide-types';
 import { PRICING_LABELS, PRICING_BADGE } from '@/lib/pricing';
 import { buildPricingAnswer, ToolFaq } from '@/lib/tool-content';
 import { AITool } from '@/types';
@@ -38,30 +41,17 @@ export async function generateMetadata({
   const title = `${a.name} vs ${b.name}: Which Is Better for You?`;
   const description = `Compare ${a.name} vs ${b.name} side by side: pricing (${PRICING_LABELS[a.pricing]} vs ${PRICING_LABELS[b.pricing]}), category, key features, shared tags and which tool fits your workflow.`;
   const image = a.imageUrl ?? b.imageUrl;
+  const ogImage: OgImage = image
+    ? { url: absUrl(image), width: 800, height: 450, alt: `${a.name} vs ${b.name}` }
+    : DEFAULT_OG_IMAGE;
 
-  return {
+  return pageMetadata({
     title,
     description,
-    alternates: {
-      canonical: `/compare/${comparison.slug}/`,
-    },
-    openGraph: {
-      type: 'website',
-      title: `${a.name} vs ${b.name} — AI Tools Directory`,
-      description,
-      url: absUrl(`/compare/${comparison.slug}/`),
-      images: image
-        ? [
-            {
-              url: absUrl(image),
-              width: 800,
-              height: 450,
-              alt: `${a.name} vs ${b.name}`,
-            },
-          ]
-        : [],
-    },
-  };
+    path: `/compare/${comparison.slug}/`,
+    useTemplate: false,
+    image: ogImage,
+  });
 }
 
 function lowerFirst(text: string): string {
@@ -415,6 +405,15 @@ export default function ComparePage({ params }: ComparePageProps) {
         arr.findIndex((x) => x.slug === c.slug) === index
     )
     .slice(0, 6);
+
+  const relatedGuides = [
+    ...getGuidesForTool(a, 3),
+    ...getGuidesForTool(b, 3),
+  ]
+    .filter(
+      (g, index, arr) => arr.findIndex((x) => x.slug === g.slug) === index
+    )
+    .slice(0, 3);
 
   const pageUrl = absUrl(`/compare/${comparison.slug}/`);
 
@@ -799,6 +798,31 @@ export default function ComparePage({ params }: ComparePageProps) {
                 ))}
               </div>
             </div>
+
+            {/* Related guides */}
+            {relatedGuides.length > 0 && (
+              <div className="bg-white rounded-xl shadow-sm p-6 md:p-8 mb-10">
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                  Related guides
+                </h2>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  {relatedGuides.map((guide) => (
+                    <Link
+                      key={guide.slug}
+                      href={`/guides/${guide.slug}`}
+                      className="block group p-4 rounded-lg border border-gray-200 hover:border-primary-200 hover:bg-primary-50/40 transition-colors"
+                    >
+                      <p className="font-semibold text-gray-900 group-hover:text-primary-600 leading-snug">
+                        {guide.title}
+                      </p>
+                      <span className="text-xs text-gray-500 mt-2 inline-block">
+                        {guideReadingTime(guide)} min read →
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* Related comparisons */}
             {related.length > 0 && (

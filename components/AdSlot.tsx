@@ -24,15 +24,15 @@ export default function AdSlot({
   const slotId = slot || process.env.NEXT_PUBLIC_ADSENSE_SLOT || '';
 
   useEffect(() => {
-    if (!client) return;
+    if (!client || !slotId) return;
     try {
       (window.adsbygoogle = window.adsbygoogle || []).push({});
     } catch {
       // ad blocker or script not loaded yet
     }
-  }, [client]);
+  }, [client, slotId]);
 
-  if (!client) return null;
+  if (!client || !slotId) return null;
 
   return (
     <div className={wrapperClassName}>

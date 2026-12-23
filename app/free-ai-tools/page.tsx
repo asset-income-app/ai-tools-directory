@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Header, Footer, ToolCard, AdSlot } from '@/components';
 import { getFreeTools, getAllCategories } from '@/lib/data';
 import { absUrl } from '@/lib/site';
+import { pageMetadata } from '@/lib/seo';
 import { PRICING_BADGE, PRICING_LABELS } from '@/lib/pricing';
 import { ToolFaq } from '@/lib/tool-content';
 import { AITool, CategoryInfo } from '@/types';
@@ -11,21 +12,13 @@ export function generateMetadata(): Metadata {
   const freeTools = getFreeTools();
   const freeCount = freeTools.filter((t) => t.pricing === 'free').length;
   const freemiumCount = freeTools.length - freeCount;
-  const description = `${freeCount} completely free AI tools and ${freemiumCount} freemium tools with a free plan, across image generation, video, writing, coding, productivity and more — with pricing and links to official sites.`;
+  const description = `${freeCount} completely free AI tools and ${freemiumCount} freemium tools with a free plan across image, video, writing, coding and productivity — with links to official sites.`;
 
-  return {
+  return pageMetadata({
     title: `Free AI Tools: ${freeCount} Free & ${freemiumCount} Freemium Options`,
     description,
-    alternates: {
-      canonical: '/free-ai-tools/',
-    },
-    openGraph: {
-      type: 'website',
-      title: 'Free AI Tools — AI Tools Directory',
-      description,
-      url: absUrl('/free-ai-tools/'),
-    },
-  };
+    path: '/free-ai-tools/',
+  });
 }
 
 export default function FreeToolsPage() {
@@ -248,7 +241,14 @@ export default function FreeToolsPage() {
                 ))}
               </div>
               <p className="text-sm text-gray-500 mt-6">
-                Also see our{' '}
+                New to free plans? Read our guide to{' '}
+                <Link
+                  href="/guides/free-vs-freemium-vs-paid-ai-tools"
+                  className="text-primary-600 hover:text-primary-700 font-medium"
+                >
+                  free, freemium and paid AI tools
+                </Link>
+                . Also see our{' '}
                 <Link
                   href="/compare"
                   className="text-primary-600 hover:text-primary-700 font-medium"
