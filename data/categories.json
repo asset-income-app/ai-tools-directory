@@ -1,0 +1,107 @@
+[
+  {
+    "id": "text-generation",
+    "name": "Text Generation",
+    "description": "AI-powered tools for generating articles, stories, and written content",
+    "icon": "📝",
+    "slug": "text-generation"
+  },
+  {
+    "id": "image-generation",
+    "name": "Image Generation",
+    "description": "Create stunning images, artwork, and visual content with AI",
+    "icon": "🎨",
+    "slug": "image-generation"
+  },
+  {
+    "id": "video-generation",
+    "name": "Video Generation",
+    "description": "Produce videos, animations, and motion graphics using AI",
+    "icon": "🎬",
+    "slug": "video-generation"
+  },
+  {
+    "id": "audio-generation",
+    "name": "Audio Generation",
+    "description": "Generate music, voiceovers, and sound effects with AI",
+    "icon": "🎵",
+    "slug": "audio-generation"
+  },
+  {
+    "id": "code-assistant",
+    "name": "Code Assistant",
+    "description": "AI-powered coding helpers, code generators, and debuggers",
+    "icon": "💻",
+    "slug": "code-assistant"
+  },
+  {
+    "id": "writing-assistant",
+    "name": "Writing Assistant",
+    "description": "Grammar checkers, style editors, and writing enhancement tools",
+    "icon": "✍️",
+    "slug": "writing-assistant"
+  },
+  {
+    "id": "design-tools",
+    "name": "Design Tools",
+    "description": "AI-assisted design applications for UI/UX, graphics, and more",
+    "icon": "🎨",
+    "slug": "design-tools"
+  },
+  {
+    "id": "chatbots",
+    "name": "Chatbots",
+    "description": "Conversational AI assistants and customer service bots",
+    "icon": "🤖",
+    "slug": "chatbots"
+  },
+  {
+    "id": "research-tools",
+    "name": "Research Tools",
+    "description": "AI-powered research assistants and data gathering tools",
+    "icon": "🔍",
+    "slug": "research-tools"
+  },
+  {
+    "id": "productivity",
+    "name": "Productivity",
+    "description": "AI tools to boost efficiency and automate workflows",
+    "icon": "⚡",
+    "slug": "productivity"
+  },
+  {
+    "id": "marketing",
+    "name": "Marketing",
+    "description": "AI-driven marketing, SEO, and content strategy tools",
+    "icon": "📈",
+    "slug": "marketing"
+  },
+  {
+    "id": "education",
+    "name": "Education",
+    "description": "AI-powered learning platforms and educational resources",
+    "icon": "📚",
+    "slug": "education"
+  },
+  {
+    "id": "data-analysis",
+    "name": "Data Analysis",
+    "description": "AI tools for data processing, analytics, and visualization",
+    "icon": "📊",
+    "slug": "data-analysis"
+  },
+  {
+    "id": "automation",
+    "name": "Automation",
+    "description": "AI automation platforms and workflow tools",
+    "icon": "🔄",
+    "slug": "automation"
+  },
+  {
+    "id": "other",
+    "name": "Other",
+    "description": "Other AI tools and applications",
+    "icon": "🔧",
+    "slug": "other"
+  }
+]
