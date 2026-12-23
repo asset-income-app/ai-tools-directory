@@ -235,7 +235,7 @@ export default function ToolPage({ params }: ToolPageProps) {
                 {/* Hero Image */}
                 {tool.imageUrl && (
                   <div className="bg-white rounded-xl shadow-sm overflow-hidden mb-6">
-                    <div className="relative h-72 sm:h-96">
+                    <div className="relative aspect-video">
                       <Image
                         src={withBase(tool.imageUrl)}
                         alt={tool.name}

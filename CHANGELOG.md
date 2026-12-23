@@ -37,5 +37,9 @@
 - `next.config.js`: optional `basePath` via `NEXT_PUBLIC_BASE_PATH` for GitHub Pages sub-path hosting
 - Docs rewritten for 121 tools / 14 categories and real env vars
 
+### Fixes after first deploy
+- Removed the manual `<head>` element from `app/layout.tsx` (AdSense script is now rendered via `next/script` in the body). The raw `<head>` caused a React hydration mismatch that made the whole root fall back to client rendering, wiping `<title>` and stylesheets intermittently
+- Tool hero image now uses a 16:9 `aspect-video` container so generated covers are not cropped
+
 ## 2025-07-24 — Initial import
 - Initial directory with tools data, category pages, search and static export config
