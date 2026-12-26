@@ -6,6 +6,7 @@ export interface AITool {
   category: Category;
   tags: string[];
   url: string;
+  affiliateUrl?: string;
   pricing: 'free' | 'freemium' | 'paid' | 'free-trial';
   features: string[];
   imageUrl?: string;

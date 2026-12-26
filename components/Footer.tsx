@@ -133,9 +133,15 @@ export default function Footer() {
         {/* Divider */}
         <div className="border-t border-gray-800 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-sm text-gray-400">
-              © {currentYear} AI Tools Directory. All rights reserved.
-            </p>
+            <div>
+              <p className="text-sm text-gray-400">
+                © {currentYear} AI Tools Directory. All rights reserved.
+              </p>
+              <p className="text-xs text-gray-500 mt-1">
+                Some outbound links are affiliate links — we may earn a
+                commission at no extra cost to you.
+              </p>
+            </div>
             <div className="flex space-x-4 mt-4 md:mt-0">
               <a
                 href={GITHUB_REPO}

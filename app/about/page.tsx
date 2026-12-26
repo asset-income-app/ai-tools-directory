@@ -149,17 +149,20 @@ export default function AboutPage() {
                 How we make money
               </h2>
               <p>
-                This site is supported by display advertising served by
-                third-party ad partners such as Google AdSense. Advertising
-                does not influence which tools we list, how they are described,
-                or which tools appear in a &ldquo;featured&rdquo; section —
-                those choices are editorial. We do not currently use affiliate
-                links; if that changes, we will disclose it clearly on the
-                relevant pages. See our{' '}
+                This site is free to use and is funded by display advertising
+                served by third-party ad partners, and by affiliate links. Some
+                outbound links to tools are affiliate links — for example, when
+                a tool offers an affiliate program we may join. If you sign up
+                or purchase through such a link, we may earn a commission at no
+                extra cost to you. Affiliate links are disclosed on the pages
+                where they appear. Advertising and affiliate relationships do
+                not influence which tools we list, how they are described, or
+                which tools appear in a &ldquo;featured&rdquo; section — those
+                choices are editorial. See our{' '}
                 <Link href="/privacy" className="text-primary-600 hover:text-primary-700">
                   Privacy Policy
                 </Link>{' '}
-                for how advertising cookies work.
+                for how advertising and affiliate tracking work.
               </p>
 
               <h2 className="text-xl font-semibold text-gray-900 pt-2">
@@ -167,10 +170,11 @@ export default function AboutPage() {
               </h2>
               <p>
                 We do not own or operate any of the listed tools, and we are not
-                affiliated with their makers unless stated otherwise. Prices,
-                features, and availability change often — always confirm the
-                current details on the official website before you buy. Product
-                names and logos are trademarks of their respective owners.
+                affiliated with their makers beyond participating in some
+                vendors&apos; affiliate programs. Prices, features, and
+                availability change often — always confirm the current details
+                on the official website before you buy. Product names and logos
+                are trademarks of their respective owners.
               </p>
 
               <h2 className="text-xl font-semibold text-gray-900 pt-2">

@@ -552,7 +552,7 @@ export const guidesB: Guide[] = [
       { type: 'h2', text: 'Editorial independence and how the site is funded' },
       {
         type: 'p',
-        text: `This site is free to use and is funded by display advertising, including Google AdSense. Advertisers and tool vendors have no influence over which tools are listed, what we write about them, or how they are ranked. We do not currently run affiliate links. If that ever changes, affected links will be disclosed clearly on the page.`,
+        text: `This site is free to use and is funded by display advertising and affiliate links. Some outbound links to tools are affiliate links: if you sign up through them, we may earn a commission at no extra cost to you. Advertisers, affiliate partners and tool vendors have no influence over which tools are listed, what we write about them, or how they are ranked, and affiliate links are disclosed on the pages where they appear.`,
       },
       { type: 'h2', text: 'AI-assisted content — and its limits' },
       {
@@ -567,7 +567,7 @@ export const guidesB: Guide[] = [
       { type: 'h2', text: 'What we are not' },
       {
         type: 'p',
-        text: `We do not own or operate any listed tool and are not affiliated with their makers. We have not necessarily tested every tool hands-on; our listings are based on official documentation and public information, clearly labelled as such. For purchasing decisions, treat this directory as a research starting point and confirm current details on the official website. See our [About](/about) page and [Terms of Use](/terms) for more.`,
+        text: `We do not own or operate any listed tool and are not affiliated with their makers beyond participating in some vendors’ affiliate programs. We have not necessarily tested every tool hands-on; our listings are based on official documentation and public information, clearly labelled as such. For purchasing decisions, treat this directory as a research starting point and confirm current details on the official website. See our [About](/about) page and [Terms of Use](/terms) for more.`,
       },
       {
         type: 'tip',
@@ -587,7 +587,7 @@ export const guidesB: Guide[] = [
       },
       {
         q: 'Does AI Tools Directory earn commission from tool links?',
-        a: `Not currently. The site is funded by display advertising. If affiliate links are introduced in the future, they will be disclosed on the relevant pages.`,
+        a: `Yes, in some cases. Some outbound links to tools are affiliate links: if you sign up through them, we may earn a commission at no extra cost to you. Affiliate relationships never affect which tools we list, how we describe them or how they are ranked, and they are disclosed on the pages where the links appear. The site is also funded by display advertising.`,
       },
       {
         q: 'How often are listings updated?',

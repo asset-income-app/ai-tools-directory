@@ -390,6 +390,7 @@
       "voiceover"
     ],
     "url": "https://elevenlabs.io",
+    "affiliateUrl": "https://try.elevenlabs.io/hlk61d3wit3e",
     "pricing": "freemium",
     "features": [
       "Voice cloning",
@@ -400,7 +401,7 @@
     "imageUrl": "/images/tools/eleven-labs.jpg",
     "featured": true,
     "dateAdded": "2024-01-28",
-    "lastUpdated": "2026-12-23"
+    "lastUpdated": "2026-12-26"
   },
   {
     "id": "murf-ai",

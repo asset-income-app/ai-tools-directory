@@ -10,6 +10,8 @@ import {
   getAlternatives,
   getCategoryById,
   getGuidesForTool,
+  getToolOutboundUrl,
+  getToolOutboundRel,
 } from '@/lib/data';
 import { absUrl, withBase } from '@/lib/site';
 import { pageMetadata, DEFAULT_OG_IMAGE, OgImage } from '@/lib/seo';
@@ -350,9 +352,9 @@ function ToolSummaryCard({ tool }: { tool: AITool }) {
         </ul>
         <div className="mt-auto flex flex-wrap gap-2">
           <a
-            href={tool.url}
+            href={getToolOutboundUrl(tool)}
             target="_blank"
-            rel="noopener noreferrer"
+            rel={getToolOutboundRel(tool)}
             className="inline-flex items-center px-4 py-2 bg-primary-600 text-white rounded-lg text-sm font-semibold hover:bg-primary-700 transition-colors"
           >
             Visit {tool.name} ↗
@@ -679,9 +681,9 @@ export default function ComparePage({ params }: ComparePageProps) {
                     </th>
                     <td className="px-4 py-3">
                       <a
-                        href={a.url}
+                        href={getToolOutboundUrl(a)}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel={getToolOutboundRel(a)}
                         className="text-primary-600 hover:text-primary-700 font-medium"
                       >
                         Visit {prettyUrl(a.url)} ↗
@@ -689,9 +691,9 @@ export default function ComparePage({ params }: ComparePageProps) {
                     </td>
                     <td className="px-4 py-3">
                       <a
-                        href={b.url}
+                        href={getToolOutboundUrl(b)}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel={getToolOutboundRel(b)}
                         className="text-primary-600 hover:text-primary-700 font-medium"
                       >
                         Visit {prettyUrl(b.url)} ↗
@@ -701,6 +703,18 @@ export default function ComparePage({ params }: ComparePageProps) {
                 </tbody>
               </table>
             </div>
+            {(a.affiliateUrl || b.affiliateUrl) && (
+              <p className="-mt-6 mb-10 text-xs leading-relaxed text-gray-500">
+                Some links on this page are affiliate links: if you sign up
+                through them, we may earn a commission at no extra cost to
+                you. It never affects how we compare or describe tools. See
+                our{' '}
+                <Link href="/about" className="underline hover:text-gray-700">
+                  About page
+                </Link>{' '}
+                for how the site is funded.
+              </p>
+            )}
 
             {/* Key differences */}
             <div className="bg-white rounded-xl shadow-sm p-6 md:p-8 mb-10">

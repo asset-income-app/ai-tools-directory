@@ -10,6 +10,8 @@ import {
   getCategoryById,
   getComparisonsForTool,
   getGuidesForTool,
+  getToolOutboundUrl,
+  getToolOutboundRel,
 } from '@/lib/data';
 import { absUrl, withBase } from '@/lib/site';
 import { buildPricingAnswer, ToolFaq } from '@/lib/tool-content';
@@ -321,9 +323,9 @@ export default function ToolPage({ params }: ToolPageProps) {
 
                   <div className="flex flex-wrap gap-3">
                     <a
-                      href={tool.url}
+                      href={getToolOutboundUrl(tool)}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel={getToolOutboundRel(tool)}
                       className="inline-flex items-center px-6 py-3 bg-primary-600 text-white rounded-lg font-semibold hover:bg-primary-700 transition-colors"
                     >
                       Visit Website
@@ -348,6 +350,20 @@ export default function ToolPage({ params }: ToolPageProps) {
                       See Alternatives
                     </Link>
                   </div>
+                  {tool.affiliateUrl && (
+                    <p className="mt-3 text-xs leading-relaxed text-gray-500">
+                      Affiliate link: if you sign up through the button above,
+                      we may earn a commission at no extra cost to you. It
+                      never affects how we list or describe tools. See our{' '}
+                      <Link
+                        href="/about"
+                        className="underline hover:text-gray-700"
+                      >
+                        About page
+                      </Link>{' '}
+                      for how the site is funded.
+                    </p>
+                  )}
                 </div>
 
                 {/* Features */}

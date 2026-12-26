@@ -8,6 +8,8 @@ import {
   getAlternatives,
   getCategoryById,
   getGuidesForTool,
+  getToolOutboundUrl,
+  getToolOutboundRel,
 } from '@/lib/data';
 import { absUrl } from '@/lib/site';
 import { pageMetadata, DEFAULT_OG_IMAGE, OgImage } from '@/lib/seo';
@@ -288,9 +290,9 @@ export default function AlternativesPage({ params }: AlternativesPageProps) {
                         </td>
                         <td className="px-4 py-3">
                           <a
-                            href={alt.url}
+                            href={getToolOutboundUrl(alt)}
                             target="_blank"
-                            rel="noopener noreferrer"
+                            rel={getToolOutboundRel(alt)}
                             className="text-primary-600 hover:text-primary-700 font-medium whitespace-nowrap"
                           >
                             Visit ↗
@@ -302,6 +304,17 @@ export default function AlternativesPage({ params }: AlternativesPageProps) {
                 </tbody>
               </table>
             </div>
+            {alternatives.some((alt) => alt.affiliateUrl) && (
+              <p className="-mt-6 mb-10 text-xs leading-relaxed text-gray-500">
+                Some links on this page are affiliate links: if you sign up
+                through them, we may earn a commission at no extra cost to
+                you. It never affects how we rank or describe tools. See our{' '}
+                <Link href="/about" className="underline hover:text-gray-700">
+                  About page
+                </Link>{' '}
+                for how the site is funded.
+              </p>
+            )}
 
             <h2 className="text-2xl font-bold text-gray-900 mb-4">
               Top {tool.name} alternatives in detail

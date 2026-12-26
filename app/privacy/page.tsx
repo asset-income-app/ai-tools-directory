@@ -4,12 +4,12 @@ import { Header, Footer } from '@/components';
 import { absUrl, CONTACT_EMAIL, SITE_URL } from '@/lib/site';
 import { pageMetadata } from '@/lib/seo';
 
-const LAST_UPDATED = 'December 23, 2026';
+const LAST_UPDATED = 'December 26, 2026';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Privacy Policy',
   description:
-    'Privacy policy for AI Tools Directory: what data is processed, how cookies and third-party advertising (Google AdSense) are used, and your privacy choices.',
+    'Privacy policy for AI Tools Directory: what data is processed, how cookies, third-party advertising and affiliate links work, and your privacy choices.',
   path: '/privacy/',
 });
 
@@ -22,7 +22,7 @@ const jsonLd = {
       url: absUrl('/privacy/'),
       description: 'Privacy Policy for AI Tools Directory.',
       isPartOf: { '@type': 'WebSite', name: 'AI Tools Directory', url: `${SITE_URL}/` },
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-26',
     },
     {
       '@type': 'BreadcrumbList',
@@ -55,7 +55,8 @@ export default function PrivacyPage() {
                 AI tools available at{' '}
                 <span className="break-all">{SITE_URL}/</span>. This policy
                 explains what information is processed when you visit the site,
-                how cookies and third-party advertising work here, and the
+                how cookies, third-party advertising and affiliate links work
+                here, and the
                 choices and rights you have.
               </p>
 
@@ -112,10 +113,11 @@ export default function PrivacyPage() {
                   you choose to include.
                 </li>
                 <li>
-                  <strong>Advertising-related data.</strong> Our advertising
-                  partners may process data such as cookie identifiers, IP
-                  address, approximate location, device and browser information
-                  to serve and measure ads, as described below.
+                  <strong>Advertising and affiliate-related data.</strong> Our
+                  advertising and affiliate partners may process data such as
+                  cookie identifiers, IP address, approximate location, device
+                  and browser information to serve and measure ads and to
+                  attribute referrals, as described below.
                 </li>
               </ul>
 
@@ -124,75 +126,88 @@ export default function PrivacyPage() {
               </h2>
               <p>
                 This site does not set first-party tracking cookies of its own.
-                However, third-party advertising partners — including Google —
-                may set and read cookies, web beacons and similar technologies
-                on your device when ads are displayed. These technologies help
-                deliver ads, limit repetition, measure ad performance and
-                prevent fraud.
+                However, third-party advertising and affiliate partners — such
+                as Monetag (ads) and PartnerStack (affiliate links) — may set
+                and read cookies, local storage, web beacons and similar
+                technologies in your browser when ads are displayed or when
+                you click certain outbound links. These technologies help
+                deliver ads, limit repetition, measure ad performance, prevent
+                fraud and attribute referrals.
               </p>
 
               <h2 className="text-xl font-semibold text-gray-900 pt-2">
-                Third-party advertising (Google AdSense)
+                Third-party advertising (Monetag)
               </h2>
               <p>
                 We display advertisements through third-party advertising
-                partners such as Google AdSense. Third-party vendors, including
-                Google, use cookies to serve ads based on your prior visits to
-                this website or other websites. Google&apos;s use of
-                advertising cookies enables it and its partners to serve ads to
-                you based on your visits to this site and/or other sites on the
-                Internet. Google may also use web beacons or similar
-                technologies to measure ad performance.
+                partners, currently Monetag, which serves in-page push ads
+                loaded from its script domains (such as nap5k.com). When ads
+                are displayed, Monetag and its partners may set and read
+                cookies and similar identifiers in your browser, and process
+                information such as your IP address, approximate location,
+                device and browser details and the pages you visit, in order to
+                deliver and measure ads, limit how often you see them and
+                prevent fraud. We do not control these technologies. For
+                details, see Monetag&apos;s privacy policy at{' '}
+                <a
+                  href="https://monetag.com/privacy-policy/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-600 hover:text-primary-700 break-all"
+                >
+                  monetag.com/privacy-policy
+                </a>
+                .
               </p>
               <p>
-                You can learn more about how Google uses information from sites
-                that use its services at{' '}
-                <a
-                  href="https://policies.google.com/technologies/partner-sites"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary-600 hover:text-primary-700 break-all"
-                >
-                  policies.google.com/technologies/partner-sites
-                </a>
-                . You can opt out of personalized advertising from Google at{' '}
-                <a
-                  href="https://www.google.com/settings/ads"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary-600 hover:text-primary-700 break-all"
-                >
-                  Google Ads Settings
-                </a>
-                . You can opt out of third-party vendors&apos; use of cookies
-                for personalized advertising at{' '}
-                <a
-                  href="https://optout.aboutads.info/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary-600 hover:text-primary-700 break-all"
-                >
-                  optout.aboutads.info
-                </a>{' '}
-                (US) or{' '}
-                <a
-                  href="https://www.youronlinechoices.eu/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary-600 hover:text-primary-700 break-all"
-                >
-                  youronlinechoices.eu
-                </a>{' '}
-                (Europe). If you opt out of personalized ads, you may still see
-                non-personalized ads based on the page you are viewing and your
-                approximate location.
+                You can control, block or delete cookies and similar data
+                through your browser settings, and you can block third-party
+                advertising scripts with an ad blocker or tracking-protection
+                settings. Blocking ads or cookies does not prevent you from
+                using the directory. Opting out of personalized advertising
+                does not necessarily stop ads from being shown — it means they
+                may be less relevant to you.
+              </p>
+
+              <h2 className="text-xl font-semibold text-gray-900 pt-2">
+                Affiliate links
+              </h2>
+              <p>
+                Some outbound links to tools on this site are affiliate links.
+                If you click one and sign up or purchase, the tool vendor may
+                pay us a commission. This never costs you extra and never
+                affects how we list, describe or rank tools. Affiliate links
+                are disclosed on the pages where they appear, and the visible
+                link text still points to the tool you are reading about.
               </p>
               <p>
-                Where required by law (for example in the European Economic
-                Area, the United Kingdom or Switzerland), a consent banner will
-                ask for your choices before personalized advertising cookies
-                are used, and you can change your choices at any time through
-                the privacy settings link shown on the site.
+                To attribute referrals, our affiliate network partner (currently
+                PartnerStack, which manages the ElevenLabs affiliate program)
+                and the tool vendor may set cookies or similar identifiers in
+                your browser and process limited technical data such as your IP
+                address, device and browser information, the referring page and
+                the time of the click. We do not receive the contents of your
+                account with the vendor; we only receive referral and
+                commission reports. Their handling of your data is governed by
+                their own privacy policies:{' '}
+                <a
+                  href="https://partnerstack.com/policies#privacy-policy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-600 hover:text-primary-700 break-all"
+                >
+                  PartnerStack Privacy Policy
+                </a>{' '}
+                and the relevant vendor&apos;s privacy policy (for example,{' '}
+                <a
+                  href="https://elevenlabs.io/privacy-policy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-600 hover:text-primary-700 break-all"
+                >
+                  ElevenLabs Privacy Policy
+                </a>
+                ).
               </p>
 
               <h2 className="text-xl font-semibold text-gray-900 pt-2">
@@ -209,10 +224,13 @@ export default function PrivacyPage() {
               </h2>
               <p>
                 Where the GDPR or UK GDPR applies, we rely on: (a) your consent
-                for advertising cookies and personalized ads, which you can
-                withdraw at any time; (b) our legitimate interests in operating
-                and securing the site and responding to messages you send us;
-                and (c) compliance with legal obligations where applicable.
+                where required for advertising and affiliate cookies set by our
+                third-party partners, which you can withdraw through your
+                browser settings or the partners&apos; own controls; (b) our
+                legitimate interests in operating and securing the site,
+                measuring aggregate advertising and affiliate performance, and
+                responding to messages you send us; and (c) compliance with
+                legal obligations where applicable.
               </p>
 
               <h2 className="text-xl font-semibold text-gray-900 pt-2">
@@ -226,13 +244,14 @@ export default function PrivacyPage() {
                 protection authority. California residents have the right to
                 know, delete, correct and opt out of the sale or sharing of
                 personal information; we do not sell personal information, and
-                you can opt out of the sharing of cookie data for personalized
-                advertising using the opt-out links above.
+                you can limit the sharing of cookie data for personalized
+                advertising through your browser settings and the partner
+                links above.
               </p>
               <p>
                 Because we hold almost no personal data ourselves, many
-                requests about advertising data are best directed to Google
-                using the settings above. For anything else, email us at{' '}
+                requests about advertising or affiliate data are best directed
+                to the partners named above. For anything else, email us at{' '}
                 <a
                   href={`mailto:${CONTACT_EMAIL}`}
                   className="text-primary-600 hover:text-primary-700 break-all"
@@ -250,16 +269,18 @@ export default function PrivacyPage() {
                 Correspondence you send us is kept only as long as needed to
                 handle your request and for a reasonable period afterwards for
                 record-keeping. Hosting logs are retained by GitHub according
-                to its own policies. Advertising data is retained by Google and
-                its partners according to their policies.
+                to its own policies. Advertising and affiliate data is
+                retained by our partners (such as Monetag and PartnerStack)
+                according to their policies.
               </p>
 
               <h2 className="text-xl font-semibold text-gray-900 pt-2">
                 International transfers
               </h2>
               <p>
-                Our hosting provider (GitHub) and advertising partners (such as
-                Google) operate globally, so information they process may be
+                Our hosting provider (GitHub) and advertising and affiliate
+                partners (such as Monetag and PartnerStack) operate globally,
+                so information they process may be
                 transferred to and stored in countries other than yours,
                 including the United States. Those providers maintain
                 safeguards such as standard contractual clauses as described in

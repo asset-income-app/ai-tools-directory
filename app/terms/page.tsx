@@ -20,7 +20,7 @@ const jsonLd = {
       url: absUrl('/terms/'),
       description: 'Terms of Use for AI Tools Directory.',
       isPartOf: { '@type': 'WebSite', name: 'AI Tools Directory', url: `${SITE_URL}/` },
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-26',
     },
     {
       '@type': 'BreadcrumbList',
@@ -43,7 +43,7 @@ export default function TermsPage() {
               Terms of Use
             </h1>
             <p className="text-sm text-gray-500 mb-8">
-              Last updated: December 23, 2026
+              Last updated: December 26, 2026
             </p>
 
             <div className="space-y-6 text-gray-700 leading-relaxed">
@@ -106,13 +106,18 @@ export default function TermsPage() {
                 Advertising
               </h2>
               <p>
-                The site is supported by display advertising, as explained in{' '}
+                The site is supported by display advertising and affiliate
+                links, as explained in our{' '}
                 <Link href="/privacy" className="text-primary-600 hover:text-primary-700">
                   Privacy Policy
                 </Link>
                 . Advertisements are served by third parties and do not
-                constitute an endorsement by us. Your dealings with any
-                advertiser are solely between you and that advertiser.
+                constitute an endorsement by us. Some outbound links to tools
+                are affiliate links: if you sign up or purchase through them,
+                we may earn a commission at no extra cost to you, and those
+                links are disclosed on the pages where they appear. Your
+                dealings with any advertiser or tool vendor are solely between
+                you and that party.
               </p>
 
               <h2 className="text-xl font-semibold text-gray-900 pt-2">

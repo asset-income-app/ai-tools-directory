@@ -15,6 +15,20 @@ export function getToolById(id: string): AITool | undefined {
   return tools.find((tool) => tool.id === id);
 }
 
+export function getToolOutboundUrl(
+  tool: Pick<AITool, 'url' | 'affiliateUrl'>
+): string {
+  return tool.affiliateUrl || tool.url;
+}
+
+export function getToolOutboundRel(
+  tool: Pick<AITool, 'affiliateUrl'>
+): string {
+  return tool.affiliateUrl
+    ? 'sponsored noopener noreferrer'
+    : 'noopener noreferrer';
+}
+
 export function getToolsByCategory(category: Category): AITool[] {
   const tools = getAllTools();
   return tools.filter((tool) => tool.category === category);
